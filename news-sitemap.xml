@@ -3,6 +3,162 @@
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9"
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/marokko-offerfeest-komend-jaar-nog-niet-geschrapt-zegt-regering</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-28T20:34:50.075Z</news:publication_date>
+      <news:title>Marokko: offerfeest komend jaar nog niet geschrapt, zegt regering</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/marokko-offerfeest-komend-jaar-nog-niet-geschrapt-zegt-regering-1795897967594.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/uitgezet-naar-marokko-acht-jaar-later-een-rekening-die-de-belgische-wet-kantelt</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-28T18:38:19.387Z</news:publication_date>
+      <news:title>Uitgezet naar Marokko, acht jaar later een rekening die de Belgische wet kantelt</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/uitgezet-naar-marokko-acht-jaar-later-een-rekening-die-de-belgische-wet-kantelt-1795890795807.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/gnaoua-muziek-klinkt-in-londen-twee-generaties-maalems-op-een-podium</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-28T16:57:15.750Z</news:publication_date>
+      <news:title>Gnaoua-muziek klinkt in Londen: twee generaties maâlems op één podium</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/gnaoua-muziek-klinkt-in-londen-twee-generaties-maalems-op-een-podium-1795883532581.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/marokkanen-in-italie-gemobiliseerd-om-in-marokko-te-investeren</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-28T16:37:14.645Z</news:publication_date>
+      <news:title>Marokkanen in Italië gemobiliseerd om in Marokko te investeren</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/marokkanen-in-italie-gemobiliseerd-om-in-marokko-te-investeren-1795883504889.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/spaanse-aardbeienvelden-in-huelva-nemen-712-marokkaanse-seizoenarbeiders-aan</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-28T16:05:54.115Z</news:publication_date>
+      <news:title>Spaanse aardbeienvelden in Huelva nemen 712 Marokkaanse seizoenarbeiders aan</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/spaanse-aardbeienvelden-in-huelva-nemen-712-marokkaanse-seizoenarbeiders-aan-1795881650152.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/marokkaanse-stuwdammen-voor-66-procent-gevuld-meer-dan-dubbele-van-vorig-jaar</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-28T15:58:31.921Z</news:publication_date>
+      <news:title>Marokkaanse stuwdammen voor 66 procent gevuld, meer dan dubbele van vorig jaar</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/marokkaanse-stuwdammen-voor-66-procent-gevuld-meer-dan-dubbele-van-vorig-jaar-1795880007843.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/ocp-verstevigt-positie-marokko-in-mondiale-meststofmarkt-tijdens-hormuz-crisis</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-28T15:50:25.632Z</news:publication_date>
+      <news:title>OCP verstevigt positie Marokko in mondiale meststofmarkt tijdens Hormuz-crisis</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/ocp-verstevigt-positie-marokko-in-mondiale-meststofmarkt-tijdens-hormuz-crisis-1795878319181.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/marokko-wil-hotelsector-laten-groeien-richting-wk-2030</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-28T15:38:30.741Z</news:publication_date>
+      <news:title>Marokko wil hotelsector laten groeien richting WK 2030</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/marokko-wil-hotelsector-laten-groeien-richting-wk-2030-1795879965755.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/yassir-zabiri-scoort-opnieuw-racing-santander-wint-bij-levante</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-28T15:30:24.049Z</news:publication_date>
+      <news:title>Yassir Zabiri scoort opnieuw: Racing Santander wint bij Levante</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/yassir-zabiri-scoort-opnieuw-racing-santander-wint-bij-levante-1795878234023.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/man-dreigt-na-34-jaar-uit-nederland-naar-marokko-te-worden-uitgezet</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-28T15:10:22.720Z</news:publication_date>
+      <news:title>Man dreigt na 34 jaar uit Nederland naar Marokko te worden uitgezet</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/man-dreigt-na-34-jaar-uit-nederland-naar-marokko-te-worden-uitgezet-1795878192294.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/nee-marokko-stapt-niet-over-naar-uefa-geruchten-na-cas-uitspraak-zijn-vals</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-28T15:07:24.851Z</news:publication_date>
+      <news:title>Nee, Marokko stapt niet over naar UEFA: geruchten na CAS-uitspraak zijn vals</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/nee-marokko-stapt-niet-over-naar-uefa-geruchten-na-cas-uitspraak-zijn-vals-1795878270331.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/spanje-dreigt-met-uitstap-wk-2030-wat-betekent-dat-voor-marokko</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-28T14:35:19.273Z</news:publication_date>
+      <news:title>Spanje dreigt met uitstap WK 2030, wat betekent dat voor Marokko?</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/spanje-dreigt-met-uitstap-wk-2030-wat-betekent-dat-voor-marokko-1795876362894.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/politieagent-dood-aangetroffen-in-tanger-onderzoek-naar-mogelijke-zelfdoding</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-28T13:34:19.828Z</news:publication_date>
+      <news:title>Politieagent dood aangetroffen in Tanger, onderzoek naar mogelijke zelfdoding</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/politieagent-dood-aangetroffen-in-tanger-onderzoek-naar-mogelijke-zelfdoding-1795872737657.jpg</image:loc></image:image>
+  </url>
+  <url>
     <loc>https://www.linkrsmarokko.com/nieuws/marokko-chili-hoe-laat-speelt-marokko-u17-op-het-wk-in-qatar</loc>
     <news:news>
       <news:publication>
@@ -313,89 +469,5 @@
       <news:title>Transavia-toestel wijkt twee woensdagen op rij uit naar Marrakech in plaats van Agadir</news:title>
     </news:news>
     <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/transavia-toestel-wijkt-twee-woensdagen-op-rij-uit-naar-marrakech-in-plaats-van--1795757545180.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/boussama-de-steenmoordenaar-uit-rabat-en-sale-ter-dood-veroordeeld-voor-veertien</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-26T16:37:48.031Z</news:publication_date>
-      <news:title>Boussama, de &apos;steenmoordenaar&apos; uit Rabat en Salé: ter dood veroordeeld voor veertien moorden</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/boussama-de-steenmoordenaar-uit-rabat-en-sale-ter-dood-veroordeeld-voor-veertien-1795710764578.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/hoe-spanje-zelf-de-deur-opende-voor-een-wk-finale-in-casablanca</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-26T15:08:47.531Z</news:publication_date>
-      <news:title>Hoe Spanje zelf de deur opende voor een WK-finale in Casablanca</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/hoe-spanje-zelf-de-deur-opende-voor-een-wk-finale-in-casablanca-1795705388827.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/spanjaard-opgepakt-in-chefchaouen-om-geheime-hasjwerkplaatsen</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-26T15:05:48.600Z</news:publication_date>
-      <news:title>Spanjaard opgepakt in Chefchaouen om geheime hasjwerkplaatsen</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/spanjaard-opgepakt-in-chefchaouen-om-geheime-hasjwerkplaatsen-1795705425394.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/regering-afschaffen-offerfeest-2026-nog-niet-aan-de-orde</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-26T14:38:13.079Z</news:publication_date>
-      <news:title>Regering: afschaffen offerfeest 2026 nog niet aan de orde</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/regering-afschaffen-offerfeest-2026-nog-niet-aan-de-orde-1795703564606.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/marokko-spanje-op-wk-onder-17-dit-is-de-opstelling-van-de-jonge-leeuwen</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-26T14:35:14.303Z</news:publication_date>
-      <news:title>Marokko-Spanje op WK onder 17: dit is de opstelling van de jonge Leeuwen</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/marokko-spanje-op-wk-onder-17-dit-is-de-opstelling-van-de-jonge-leeuwen-1795703590609.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/marokkaans-paspoort-blijft-sterkste-van-noord-afrika-in-henley-index</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-26T13:59:03.713Z</news:publication_date>
-      <news:title>Marokkaans paspoort blijft sterkste van Noord-Afrika in Henley-index</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/marokkaans-paspoort-blijft-sterkste-van-noord-afrika-in-henley-index-1795700039964.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/werkloosheid-marokko-op-9-5-procent-maar-echte-banencrisis-is-veel-groter</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-26T13:39:02.598Z</news:publication_date>
-      <news:title>Werkloosheid Marokko op 9,5 procent, maar echte banencrisis is veel groter</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/werkloosheid-marokko-op-9-5-procent-maar-echte-banencrisis-is-veel-groter-1795700000910.jpg</image:loc></image:image>
   </url>
 </urlset>
