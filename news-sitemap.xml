@@ -3,6 +3,54 @@
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9"
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/danser-zacaria-el-mahfoudi-versmelt-flamenco-met-marokkaanse-gnawa</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-29T08:37:24.912Z</news:publication_date>
+      <news:title>Danser Zacaria El Mahfoudi versmelt flamenco met Marokkaanse gnawa</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/danser-zacaria-el-mahfoudi-versmelt-flamenco-met-marokkaanse-gnawa-1795941143020.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/nieuw-megavrachtschip-ter-grootte-van-5500-auto-s-vaart-nu-al-naar-marokko</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-29T07:07:36.136Z</news:publication_date>
+      <news:title>Nieuw megavrachtschip ter grootte van 5500 auto&apos;s vaart nu al naar Marokko</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/nieuw-megavrachtschip-ter-grootte-van-5500-auto-s-vaart-nu-al-naar-marokko-1795935753856.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/van-marrakech-naar-de-nasa-het-parcours-van-wetenschapper-noura-ed-dahmany</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-29T06:57:57.246Z</news:publication_date>
+      <news:title>Van Marrakech naar de NASA: het parcours van wetenschapper Noura Ed-Dahmany</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/van-marrakech-naar-de-nasa-het-parcours-van-wetenschapper-noura-ed-dahmany-1795933974703.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/marokko-chili-op-wk-u17-marokkaanse-jeugd-naar-de-achtste-finales</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-29T06:37:56.226Z</news:publication_date>
+      <news:title>Marokko-Chili op WK U17: Marokkaanse jeugd naar de achtste finales</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/marokko-chili-op-wk-u17-marokkaanse-jeugd-naar-de-achtste-finales-1795933937001.jpg</image:loc></image:image>
+  </url>
+  <url>
     <loc>https://www.linkrsmarokko.com/nieuws/marokko-offerfeest-komend-jaar-nog-niet-geschrapt-zegt-regering</loc>
     <news:news>
       <news:publication>
@@ -409,65 +457,5 @@
       <news:title>Marokko grootste leverancier van sperziebonen aan Europa</news:title>
     </news:news>
     <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/marokko-grootste-leverancier-van-sperziebonen-aan-europa-1795779172891.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/parlementslid-stelt-landbouwminister-vragen-over-voorbereidingen-offerfeest</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-27T08:38:05.369Z</news:publication_date>
-      <news:title>Parlementslid stelt landbouwminister vragen over voorbereidingen Offerfeest</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/parlementslid-stelt-landbouwminister-vragen-over-voorbereidingen-offerfeest-1795768359736.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/eerste-kamer-vraagt-kabinet-of-marokko-het-uitleveringsverdrag-net-zo-uitlegt</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-27T07:28:42.810Z</news:publication_date>
-      <news:title>Eerste Kamer vraagt kabinet of Marokko het uitleveringsverdrag net zo uitlegt</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/eerste-kamer-vraagt-kabinet-of-marokko-het-uitleveringsverdrag-net-zo-uitlegt-1795763019699.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/vastgoed-in-marokko-wordt-duurder-voor-belgische-kopers</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-27T07:08:41.927Z</news:publication_date>
-      <news:title>Vastgoed in Marokko wordt duurder voor Belgische kopers</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/vastgoed-in-marokko-wordt-duurder-voor-belgische-kopers-1795762976655.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/eu-beperkt-invoer-marokkaanse-hybrides-tot-23-954-auto-s-in-200-dagen</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-27T06:58:25.740Z</news:publication_date>
-      <news:title>EU beperkt invoer Marokkaanse hybrides tot 23.954 auto&apos;s in 200 dagen</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/eu-beperkt-invoer-marokkaanse-hybrides-tot-23-954-auto-s-in-200-dagen-1795761198061.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/transavia-toestel-wijkt-twee-woensdagen-op-rij-uit-naar-marrakech-in-plaats-van-</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-27T05:34:27.481Z</news:publication_date>
-      <news:title>Transavia-toestel wijkt twee woensdagen op rij uit naar Marrakech in plaats van Agadir</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/transavia-toestel-wijkt-twee-woensdagen-op-rij-uit-naar-marrakech-in-plaats-van--1795757545180.jpg</image:loc></image:image>
   </url>
 </urlset>
