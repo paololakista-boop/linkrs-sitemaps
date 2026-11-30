@@ -3,6 +3,90 @@
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9"
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/marokkaanse-gevangenen-in-belgie-vragen-overbrenging-14-verzoeken-3-uitgevoerd</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-30T11:37:46.817Z</news:publication_date>
+      <news:title>Marokkaanse gevangenen in België vragen overbrenging: 14 verzoeken, 3 uitgevoerd</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/marokkaanse-gevangenen-in-belgie-vragen-overbrenging-14-verzoeken-3-uitgevoerd-1796038364586.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/nog-geld-tegoed-in-marokko-sinds-augustus-kun-je-kleine-vorderingen-niet-meer-in</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-30T10:37:42.241Z</news:publication_date>
+      <news:title>Nog geld tegoed in Marokko? Sinds augustus kun je kleine vorderingen niet meer in beroep aanvechten</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/nog-geld-tegoed-in-marokko-sinds-augustus-kun-je-kleine-vorderingen-niet-meer-in-1796034759777.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/ocp-vergroot-wereldwijd-marktaandeel-fosfaat-naar-32-procent-ondanks-zwavelcrisi</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-30T09:37:49.224Z</news:publication_date>
+      <news:title>OCP vergroot wereldwijd marktaandeel fosfaat naar 32 procent ondanks zwavelcrisis</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/ocp-vergroot-wereldwijd-marktaandeel-fosfaat-naar-32-procent-ondanks-zwavelcrisi-1796031167137.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/twee-marokkaanse-migranten-gevonden-onder-bus-van-anti-immigratiegroep-in-ceuta</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-30T08:37:47.773Z</news:publication_date>
+      <news:title>Twee Marokkaanse migranten gevonden onder bus van anti-immigratiegroep in Ceuta</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/twee-marokkaanse-migranten-gevonden-onder-bus-van-anti-immigratiegroep-in-ceuta-1796027565746.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/spanje-haalt-opnieuw-honderden-marokkaanse-seizoenarbeiders-weg-marokkaanse-boer</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-30T07:49:21.172Z</news:publication_date>
+      <news:title>Spanje haalt opnieuw honderden Marokkaanse seizoenarbeiders weg, Marokkaanse boeren zitten zonder handen</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/spanje-haalt-opnieuw-honderden-marokkaanse-seizoenarbeiders-weg-marokkaanse-boer-1796022255782.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/na-zeven-jaar-twee-marokkaanse-kinderen-mogen-eindelijk-naar-hun-moeder-in-neder</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-30T07:29:20.352Z</news:publication_date>
+      <news:title>Na zeven jaar: twee Marokkaanse kinderen mogen eindelijk naar hun moeder in Nederland</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/na-zeven-jaar-twee-marokkaanse-kinderen-mogen-eindelijk-naar-hun-moeder-in-neder-1796022210254.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/marokkaanse-stuwdammen-voor-65-9-procent-gevuld-meer-dan-dubbel-zoveel-als-vorig</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-30T07:09:18.979Z</news:publication_date>
+      <news:title>Marokkaanse stuwdammen voor 65,9 procent gevuld, meer dan dubbel zoveel als vorig jaar</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/marokkaanse-stuwdammen-voor-65-9-procent-gevuld-meer-dan-dubbel-zoveel-als-vorig-1796022171696.jpg</image:loc></image:image>
+  </url>
+  <url>
     <loc>https://www.linkrsmarokko.com/nieuws/minderjarig-naar-sebta-gezwommen-als-spionage-verdachte-terug-naar-marokko</loc>
     <news:news>
       <news:publication>
@@ -397,89 +481,5 @@
       <news:title>Politieagent dood aangetroffen in Tanger, onderzoek naar mogelijke zelfdoding</news:title>
     </news:news>
     <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/politieagent-dood-aangetroffen-in-tanger-onderzoek-naar-mogelijke-zelfdoding-1795872737657.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/marokko-chili-hoe-laat-speelt-marokko-u17-op-het-wk-in-qatar</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-28T11:37:58.645Z</news:publication_date>
-      <news:title>Marokko-Chili: hoe laat speelt Marokko U17 op het WK in Qatar?</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/marokko-chili-hoe-laat-speelt-marokko-u17-op-het-wk-in-qatar-1795865549021.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/bootramp-bij-canarische-eilanden-zeker-14-migranten-omgekomen</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-28T11:34:59.417Z</news:publication_date>
-      <news:title>Bootramp bij Canarische Eilanden: zeker 14 migranten omgekomen</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/bootramp-bij-canarische-eilanden-zeker-14-migranten-omgekomen-1795865576863.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/kickbokser-jamal-ben-saddik-veroordeeld-tot-4-jaar-cel-voor-cocaine-in-antwerpse</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-28T10:34:38.210Z</news:publication_date>
-      <news:title>Kickbokser Jamal Ben Saddik veroordeeld tot 4 jaar cel voor cocaïne in Antwerpse haven</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/kickbokser-jamal-ben-saddik-veroordeeld-tot-4-jaar-cel-voor-cocaine-in-antwerpse-1795861956566.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/nieuw-medisch-attest-voor-verblijf-in-belgie-wat-marokkanen-moeten-weten</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-28T09:37:57.059Z</news:publication_date>
-      <news:title>Nieuw medisch attest voor verblijf in België: wat Marokkanen moeten weten</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/nieuw-medisch-attest-voor-verblijf-in-belgie-wat-marokkanen-moeten-weten-1795858374200.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/novemberregen-brengt-marokkaanse-boeren-weer-hoop-zaaigoed-ontkiemt-en-akkers-wo</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-28T07:08:01.197Z</news:publication_date>
-      <news:title>Novemberregen brengt Marokkaanse boeren weer hoop: zaaigoed ontkiemt en akkers worden uitgebreid</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/novemberregen-brengt-marokkaanse-boeren-weer-hoop-zaaigoed-ontkiemt-en-akkers-wo-1795849377744.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/marokkaanse-media-gaven-partijen-bijna-349-uur-zendtijd-rond-verkiezingen</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-28T06:58:14.897Z</news:publication_date>
-      <news:title>Marokkaanse media gaven partijen bijna 349 uur zendtijd rond verkiezingen</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/marokkaanse-media-gaven-partijen-bijna-349-uur-zendtijd-rond-verkiezingen-1795847592108.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/vogue-reist-naar-atlasgebergte-voor-amazigh-tapijtweefster-malika-oubzou-36</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-28T06:38:13.877Z</news:publication_date>
-      <news:title>Vogue reist naar Atlasgebergte voor Amazigh-tapijtweefster Malika Oubzou (36)</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/vogue-reist-naar-atlasgebergte-voor-amazigh-tapijtweefster-malika-oubzou-36-1795847555349.jpg</image:loc></image:image>
   </url>
 </urlset>
