@@ -3,6 +3,78 @@
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9"
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/minderjarig-naar-sebta-gezwommen-als-spionage-verdachte-terug-naar-marokko</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-29T23:34:35.420Z</news:publication_date>
+      <news:title>Minderjarig naar Sebta gezwommen, als spionage-verdachte terug naar Marokko</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/minderjarig-naar-sebta-gezwommen-als-spionage-verdachte-terug-naar-marokko-1795995152695.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/rechts-wint-spaanse-verkiezingen-pp-en-vox-halen-samen-absolute-meerderheid</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-29T22:34:35.162Z</news:publication_date>
+      <news:title>Rechts wint Spaanse verkiezingen: PP en Vox halen samen absolute meerderheid</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/rechts-wint-spaanse-verkiezingen-pp-en-vox-halen-samen-absolute-meerderheid-1795991552336.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/marokkaans-elftal-voor-mensen-met-dwerggroei-wordt-vicewereldkampioen-in-temara</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-29T21:34:34.592Z</news:publication_date>
+      <news:title>Marokkaans elftal voor mensen met dwerggroei wordt vicewereldkampioen in Témara</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/marokkaans-elftal-voor-mensen-met-dwerggroei-wordt-vicewereldkampioen-in-temara-1795987951913.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/marokko-chili-marokkaanse-u17-jaagt-maandag-op-wk-ticket-in-qatar</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-29T20:38:14.692Z</news:publication_date>
+      <news:title>Marokko-Chili: Marokkaanse U17 jaagt maandag op WK-ticket in Qatar</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/marokko-chili-marokkaanse-u17-jaagt-maandag-op-wk-ticket-in-qatar-1795984390919.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/marokko-chili-hoe-laat-kijken-naar-de-wk-wedstrijd-onder-17</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-29T20:35:13.446Z</news:publication_date>
+      <news:title>Marokko-Chili: hoe laat kijken naar de WK-wedstrijd onder 17?</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/marokko-chili-hoe-laat-kijken-naar-de-wk-wedstrijd-onder-17-1795984363033.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/china-schrapt-invoerheffingen-op-marokkaanse-producten-dit-verandert-voor-export</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-29T19:58:44.976Z</news:publication_date>
+      <news:title>China schrapt invoerheffingen op Marokkaanse producten: dit verandert voor exporteurs</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/china-schrapt-invoerheffingen-op-marokkaanse-producten-dit-verandert-voor-export-1795980818297.jpg</image:loc></image:image>
+  </url>
+  <url>
     <loc>https://www.linkrsmarokko.com/nieuws/marokko-chili-op-wk-u17-hoe-laat-en-waar-kun-je-kijken</loc>
     <news:news>
       <news:publication>
@@ -409,41 +481,5 @@
       <news:title>Vogue reist naar Atlasgebergte voor Amazigh-tapijtweefster Malika Oubzou (36)</news:title>
     </news:news>
     <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/vogue-reist-naar-atlasgebergte-voor-amazigh-tapijtweefster-malika-oubzou-36-1795847555349.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/canada-handhaaft-verbod-op-hoofddoek-voor-leraren-in-quebec</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-27T22:58:00.741Z</news:publication_date>
-      <news:title>Canada handhaaft verbod op hoofddoek voor leraren in Quebec</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/canada-handhaaft-verbod-op-hoofddoek-voor-leraren-in-quebec-1795818778046.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/marokko-tegen-chili-in-wk-u17-hoe-laat-en-waar-kijken</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-27T22:37:59.927Z</news:publication_date>
-      <news:title>Marokko tegen Chili in WK U17: hoe laat en waar kijken?</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/marokko-tegen-chili-in-wk-u17-hoe-laat-en-waar-kijken-1795818732817.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/marokkaans-elftal-voor-mensen-met-dwerggroei-naar-wk-finale-na-7-2-tegen-bolivia</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-27T21:35:08.603Z</news:publication_date>
-      <news:title>Marokkaans elftal voor mensen met dwerggroei naar WK-finale na 7-2 tegen Bolivia</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/marokkaans-elftal-voor-mensen-met-dwerggroei-naar-wk-finale-na-7-2-tegen-bolivia-1795815138463.jpg</image:loc></image:image>
   </url>
 </urlset>
