@@ -3,6 +3,186 @@
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9"
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/marokkaanse-chef-moha-quach-wint-eerste-michelinster-in-spanje</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02T16:38:31.596Z</news:publication_date>
+      <news:title>Marokkaanse chef Moha Quach wint eerste Michelinster in Spanje</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/marokkaanse-chef-moha-quach-wint-eerste-michelinster-in-spanje-1796229206426.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/marokko-brazilie-u17-achtste-finale-op-het-wk-in-doha-revanche-voor-vorig-jaar</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02T16:35:30.279Z</news:publication_date>
+      <news:title>Marokko-Brazilië U17: achtste finale op het WK in Doha, revanche voor vorig jaar</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/marokko-brazilie-u17-achtste-finale-op-het-wk-in-doha-revanche-voor-vorig-jaar-1796229182682.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/ceuta-vangt-3-840-minderjarigen-op-en-wacht-op-antwoord-uit-marokko</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02T15:49:43.196Z</news:publication_date>
+      <news:title>Ceuta vangt 3.840 minderjarigen op en wacht op antwoord uit Marokko</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/ceuta-vangt-3-840-minderjarigen-op-en-wacht-op-antwoord-uit-marokko-1796223875948.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/afrikaanse-ballon-d-or-2026-marokko-en-senegal-strijden-opnieuw</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02T15:29:42.181Z</news:publication_date>
+      <news:title>Afrikaanse Ballon d&apos;Or 2026: Marokko en Senegal strijden opnieuw</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/afrikaanse-ballon-d-or-2026-marokko-en-senegal-strijden-opnieuw-1796223836525.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/marokkanen-opnieuw-grootste-groep-nieuwe-belgen-in-2025</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02T14:38:51.523Z</news:publication_date>
+      <news:title>Marokkanen opnieuw grootste groep nieuwe Belgen in 2025</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/marokkanen-opnieuw-grootste-groep-nieuwe-belgen-in-2025-1796222028708.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/brazilie-begint-voorbereiding-op-wk-duel-tegen-marokko-u17-in-doha</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02T14:35:50.496Z</news:publication_date>
+      <news:title>Brazilië begint voorbereiding op WK-duel tegen Marokko U17 in Doha</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/brazilie-begint-voorbereiding-op-wk-duel-tegen-marokko-u17-in-doha-1796221993499.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/maersk-hapag-lloyd-en-cma-cgm-breiden-routes-via-tanger-med-uit-vrachtverkeer-st</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02T10:37:37.863Z</news:publication_date>
+      <news:title>Maersk, Hapag-Lloyd en CMA CGM breiden routes via Tanger Med uit, vrachtverkeer stijgt 7 procent</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/maersk-hapag-lloyd-en-cma-cgm-breiden-routes-via-tanger-med-uit-vrachtverkeer-st-1796207553980.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/fitch-dochter-voorziet-4-procent-groei-voor-marokko-in-2027-hoger-dan-de-central</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02T08:37:50.992Z</news:publication_date>
+      <news:title>Fitch-dochter voorziet 4 procent groei voor Marokko in 2027, hoger dan de centrale bank</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/fitch-dochter-voorziet-4-procent-groei-voor-marokko-in-2027-hoger-dan-de-central-1796200368204.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/ourika-tunnel-tussen-marrakech-en-ouarzazate-moet-er-voor-2027-komen</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02T07:28:17.120Z</news:publication_date>
+      <news:title>Ourika-tunnel tussen Marrakech en Ouarzazate moet er voor 2027 komen</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/ourika-tunnel-tussen-marrakech-en-ouarzazate-moet-er-voor-2027-komen-1796194993700.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/ali-b-jarenlang-gefilmd-voor-documentaire-pas-nu-brief-aan-slachtoffers</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02T07:08:16.022Z</news:publication_date>
+      <news:title>Ali B jarenlang gefilmd voor documentaire, pas nu brief aan slachtoffers</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/ali-b-jarenlang-gefilmd-voor-documentaire-pas-nu-brief-aan-slachtoffers-1796194947709.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/nederlands-rapport-marokkanen-stuiten-op-achterstand-in-onderwijs-werk-en-taal</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02T06:38:20.252Z</news:publication_date>
+      <news:title>Nederlands rapport: Marokkanen stuiten op achterstand in onderwijs, werk en taal</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/nederlands-rapport-marokkanen-stuiten-op-achterstand-in-onderwijs-werk-en-taal-1796193148705.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/vacaturebarometer-december-2026</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02T04:21:39.348Z</news:publication_date>
+      <news:title>Vacaturebarometer december 2026: 43 vacatures, mediaan 14.250 dirham netto</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/vacaturebarometer-december-2026-1796185298585.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/fifa-bezoekt-agadir-om-gereedheid-voor-wk-2030-te-keuren</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-01T22:37:46.991Z</news:publication_date>
+      <news:title>FIFA bezoekt Agadir om gereedheid voor WK 2030 te keuren</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/fifa-bezoekt-agadir-om-gereedheid-voor-wk-2030-te-keuren-1796164362456.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/uitslag-marokko-venezuela-vrouwen-atlasleeuwinnen-winnen-met-3-1</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-01T21:58:04.367Z</news:publication_date>
+      <news:title>Uitslag Marokko-Venezuela vrouwen: Atlasleeuwinnen winnen met 3-1</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/uitslag-marokko-venezuela-vrouwen-atlasleeuwinnen-winnen-met-3-1-1796160781230.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/marokko-brazilie-op-wk-onder-17-hoe-laat-en-waar-kun-je-kijken</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-01T21:38:03.245Z</news:publication_date>
+      <news:title>Marokko-Brazilië op WK Onder 17: hoe laat en waar kun je kijken?</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/marokko-brazilie-op-wk-onder-17-hoe-laat-en-waar-kun-je-kijken-1796160755221.jpg</image:loc></image:image>
+  </url>
+  <url>
     <loc>https://www.linkrsmarokko.com/nieuws/hypotheekfraude-van-24-miljoen-euro-vermoedelijk-brein-zit-in-marokko</loc>
     <news:news>
       <news:publication>
@@ -325,149 +505,5 @@
       <news:title>FIFA-delegatie inspecteert voetbalstadions van Fez voor WK 2030</news:title>
     </news:news>
     <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/fifa-delegatie-inspecteert-voetbalstadions-van-fez-voor-wk-2030-1796059942814.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/negen-op-tien-marokkanen-willen-betere-voorbereiding-op-natuurrampen-na-aardbevi</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-30T13:58:31.829Z</news:publication_date>
-      <news:title>Negen op tien Marokkanen willen betere voorbereiding op natuurrampen na aardbeving Al Haouz</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/negen-op-tien-marokkanen-willen-betere-voorbereiding-op-natuurrampen-na-aardbevi-1796045605087.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/offerfeest-2027-in-gevaar-schapenstapel-pas-over-jaren-hersteld</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-30T12:37:31.593Z</news:publication_date>
-      <news:title>Offerfeest 2027 in gevaar? Schapenstapel pas over jaren hersteld</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/offerfeest-2027-in-gevaar-schapenstapel-pas-over-jaren-hersteld-1796041949905.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/marokkaanse-gevangenen-in-belgie-vragen-overbrenging-14-verzoeken-3-uitgevoerd</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-30T11:37:46.817Z</news:publication_date>
-      <news:title>Marokkaanse gevangenen in België vragen overbrenging: 14 verzoeken, 3 uitgevoerd</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/marokkaanse-gevangenen-in-belgie-vragen-overbrenging-14-verzoeken-3-uitgevoerd-1796038364586.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/nog-geld-tegoed-in-marokko-sinds-augustus-kun-je-kleine-vorderingen-niet-meer-in</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-30T10:37:42.241Z</news:publication_date>
-      <news:title>Nog geld tegoed in Marokko? Sinds augustus kun je kleine vorderingen niet meer in beroep aanvechten</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/nog-geld-tegoed-in-marokko-sinds-augustus-kun-je-kleine-vorderingen-niet-meer-in-1796034759777.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/ocp-vergroot-wereldwijd-marktaandeel-fosfaat-naar-32-procent-ondanks-zwavelcrisi</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-30T09:37:49.224Z</news:publication_date>
-      <news:title>OCP vergroot wereldwijd marktaandeel fosfaat naar 32 procent ondanks zwavelcrisis</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/ocp-vergroot-wereldwijd-marktaandeel-fosfaat-naar-32-procent-ondanks-zwavelcrisi-1796031167137.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/twee-marokkaanse-migranten-gevonden-onder-bus-van-anti-immigratiegroep-in-ceuta</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-30T08:37:47.773Z</news:publication_date>
-      <news:title>Twee Marokkaanse migranten gevonden onder bus van anti-immigratiegroep in Ceuta</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/twee-marokkaanse-migranten-gevonden-onder-bus-van-anti-immigratiegroep-in-ceuta-1796027565746.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/spanje-haalt-opnieuw-honderden-marokkaanse-seizoenarbeiders-weg-marokkaanse-boer</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-30T07:49:21.172Z</news:publication_date>
-      <news:title>Spanje haalt opnieuw honderden Marokkaanse seizoenarbeiders weg, Marokkaanse boeren zitten zonder handen</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/spanje-haalt-opnieuw-honderden-marokkaanse-seizoenarbeiders-weg-marokkaanse-boer-1796022255782.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/na-zeven-jaar-twee-marokkaanse-kinderen-mogen-eindelijk-naar-hun-moeder-in-neder</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-30T07:29:20.352Z</news:publication_date>
-      <news:title>Na zeven jaar: twee Marokkaanse kinderen mogen eindelijk naar hun moeder in Nederland</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/na-zeven-jaar-twee-marokkaanse-kinderen-mogen-eindelijk-naar-hun-moeder-in-neder-1796022210254.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/marokkaanse-stuwdammen-voor-65-9-procent-gevuld-meer-dan-dubbel-zoveel-als-vorig</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-30T07:09:18.979Z</news:publication_date>
-      <news:title>Marokkaanse stuwdammen voor 65,9 procent gevuld, meer dan dubbel zoveel als vorig jaar</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/marokkaanse-stuwdammen-voor-65-9-procent-gevuld-meer-dan-dubbel-zoveel-als-vorig-1796022171696.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/minderjarig-naar-sebta-gezwommen-als-spionage-verdachte-terug-naar-marokko</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-29T23:34:35.420Z</news:publication_date>
-      <news:title>Minderjarig naar Sebta gezwommen, als spionage-verdachte terug naar Marokko</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/minderjarig-naar-sebta-gezwommen-als-spionage-verdachte-terug-naar-marokko-1795995152695.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/rechts-wint-spaanse-verkiezingen-pp-en-vox-halen-samen-absolute-meerderheid</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-29T22:34:35.162Z</news:publication_date>
-      <news:title>Rechts wint Spaanse verkiezingen: PP en Vox halen samen absolute meerderheid</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/rechts-wint-spaanse-verkiezingen-pp-en-vox-halen-samen-absolute-meerderheid-1796048852885.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/marokkaans-elftal-voor-mensen-met-dwerggroei-wordt-vicewereldkampioen-in-temara</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-29T21:34:34.592Z</news:publication_date>
-      <news:title>Marokkaans elftal voor mensen met dwerggroei wordt vicewereldkampioen in Témara</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/marokkaans-elftal-voor-mensen-met-dwerggroei-wordt-vicewereldkampioen-in-temara-1795987951913.jpg</image:loc></image:image>
   </url>
 </urlset>
