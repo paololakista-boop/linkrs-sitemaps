@@ -3,6 +3,294 @@
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9"
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/marokkaan-wacht-vijftien-maanden-op-verblijfskaart-en-dreigt-baan-te-verliezen</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-03T19:37:37.168Z</news:publication_date>
+      <news:title>Marokkaan wacht vijftien maanden op verblijfskaart en dreigt baan te verliezen</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/marokkaan-wacht-vijftien-maanden-op-verblijfskaart-en-dreigt-baan-te-verliezen-1796326354907.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/uitslag-marokko-brazilie-u17-atlasleeuwtjes-verliezen-met-0-2-en-zijn-uitgeschak</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-03T18:35:47.986Z</news:publication_date>
+      <news:title>Uitslag Marokko-Brazilië U17: Atlasleeuwtjes verliezen met 0-2 en zijn uitgeschakeld</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/uitslag-marokko-brazilie-u17-atlasleeuwtjes-verliezen-met-0-2-en-zijn-uitgeschak-1796322820617.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/marokko-opent-inschrijving-voor-hadj-loterij-2028-dit-zijn-de-data-en-voorwaarde</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-03T17:37:31.199Z</news:publication_date>
+      <news:title>Marokko opent inschrijving voor hadj-loterij 2028: dit zijn de data en voorwaarden</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/marokko-opent-inschrijving-voor-hadj-loterij-2028-dit-zijn-de-data-en-voorwaarde-1796319148646.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/minder-diaspora-via-tanger-med-tijdens-operatie-marhaba-2026</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-03T15:37:38.936Z</news:publication_date>
+      <news:title>Minder diaspora via Tanger Med tijdens Operatie Marhaba 2026</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/minder-diaspora-via-tanger-med-tijdens-operatie-marhaba-2026-1796311956028.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/weduwen-en-weduwnaars-krijgen-vanaf-2027-volledig-pensioen-van-overleden-partner</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-03T14:58:26.267Z</news:publication_date>
+      <news:title>Weduwen en weduwnaars krijgen vanaf 2027 volledig pensioen van overleden partner</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/weduwen-en-weduwnaars-krijgen-vanaf-2027-volledig-pensioen-van-overleden-partner-1796308403517.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/zwitserland-weert-honderden-marokkanen-inreisverbod-geldt-vaak-voor-hele-schenge</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-03T14:38:25.446Z</news:publication_date>
+      <news:title>Zwitserland weert honderden Marokkanen: inreisverbod geldt vaak voor hele Schengenzone</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/zwitserland-weert-honderden-marokkanen-inreisverbod-geldt-vaak-voor-hele-schenge-1796308364300.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/hogesnelheidstrein-kenitra-marrakech-en-15-nieuwe-ram-toestellen-dit-plant-marok</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-03T13:58:16.672Z</news:publication_date>
+      <news:title>Hogesnelheidstrein Kénitra-Marrakech en 15 nieuwe RAM-toestellen: dit plant Marokko voor 2027</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/hogesnelheidstrein-kenitra-marrakech-en-15-nieuwe-ram-toestellen-dit-plant-marok-1796304793175.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/internationale-stabilisatiemacht-voor-gaza-wil-binnen-60-dagen-500-militairen-in</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-03T13:38:15.796Z</news:publication_date>
+      <news:title>Internationale stabilisatiemacht voor Gaza wil binnen 60 dagen 500 militairen inzetten, ook Marokko levert bijdrage</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/internationale-stabilisatiemacht-voor-gaza-wil-binnen-60-dagen-500-militairen-in-1796304758882.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/spanje-worstelt-met-11-stadions-voor-wk-2030-marokko-loopt-voorop</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-03T11:38:14.226Z</news:publication_date>
+      <news:title>Spanje worstelt met 11 stadions voor WK 2030, Marokko loopt voorop</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/spanje-worstelt-met-11-stadions-voor-wk-2030-marokko-loopt-voorop-1796297591425.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/tamwilcom-opent-loket-voor-marokkanen-in-het-buitenland-die-willen-investeren</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-03T10:37:26.942Z</news:publication_date>
+      <news:title>Tamwilcom opent loket voor Marokkanen in het buitenland die willen investeren</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/tamwilcom-opent-loket-voor-marokkanen-in-het-buitenland-die-willen-investeren-1796293945196.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/hoe-goud-olie-en-de-dollar-je-portemonnee-in-marokko-raken</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-03T09:45:12.009Z</news:publication_date>
+      <news:title>Hoe goud, olie en de dollar je portemonnee in Marokko raken</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/hoe-goud-olie-en-de-dollar-je-portemonnee-in-marokko-raken-1796290809890.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/marokko-kiest-in-2027-laftit-maakt-data-van-de-verkiezingen-bekend</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-03T08:37:46.779Z</news:publication_date>
+      <news:title>Marokko kiest in 2027: Laftit maakt data van de verkiezingen bekend</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/marokko-kiest-in-2027-laftit-maakt-data-van-de-verkiezingen-bekend-1796286763717.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/marokkaanse-diplomaat-presenteert-plan-van-vier-pijlers-voor-sahara-na-vertrek-m</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-03T07:28:56.077Z</news:publication_date>
+      <news:title>Marokkaanse diplomaat presenteert plan van vier pijlers voor Sahara na vertrek MINURSO</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/marokkaanse-diplomaat-presenteert-plan-van-vier-pijlers-voor-sahara-na-vertrek-m-1796281433329.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/marokko-klimt-op-vn-ranglijst-maar-ongelijkheid-blijft-een-pijnpunt</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-03T07:08:54.855Z</news:publication_date>
+      <news:title>Marokko klimt op VN-ranglijst, maar ongelijkheid blijft een pijnpunt</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/marokko-klimt-op-vn-ranglijst-maar-ongelijkheid-blijft-een-pijnpunt-1796281392037.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/brussel-houdt-uitgaven-aan-marokko-voor-migratie-geheim</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-03T06:37:45.559Z</news:publication_date>
+      <news:title>Brussel houdt uitgaven aan Marokko voor migratie geheim</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/brussel-houdt-uitgaven-aan-marokko-voor-migratie-geheim-1796279560718.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/aziz-akhannouch-stopt-met-politiek-en-stapt-op-als-burgemeester-van-agadir</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-03T00:34:23.466Z</news:publication_date>
+      <news:title>Aziz Akhannouch stopt met politiek en stapt op als burgemeester van Agadir</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/aziz-akhannouch-stopt-met-politiek-en-stapt-op-als-burgemeester-van-agadir-1796307026235.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/marokko-verslaat-mauritanie-en-staat-in-halve-finale-beach-soccer-afrika-cup</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02T22:34:18.186Z</news:publication_date>
+      <news:title>Marokko verslaat Mauritanië en staat in halve finale beach soccer Afrika Cup</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/marokko-verslaat-mauritanie-en-staat-in-halve-finale-beach-soccer-afrika-cup-1796250736213.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/yassine-bounou-verkozen-tot-beste-doelman-van-afrika-bij-caf-awards-2026</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02T21:42:52.899Z</news:publication_date>
+      <news:title>Yassine Bounou verkozen tot beste doelman van Afrika bij CAF Awards 2026</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/yassine-bounou-verkozen-tot-beste-doelman-van-afrika-bij-caf-awards-2026-1796247169627.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/marokko-uitgeroepen-tot-beste-nationale-ploeg-van-afrika-in-2026</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02T21:34:52.062Z</news:publication_date>
+      <news:title>Marokko uitgeroepen tot beste nationale ploeg van Afrika in 2026</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/marokko-uitgeroepen-tot-beste-nationale-ploeg-van-afrika-in-2026-1796247144679.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/britse-investeerder-dpi-haalt-miljard-dollar-op-en-zet-marokko-voorop</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02T20:58:20.646Z</news:publication_date>
+      <news:title>Britse investeerder DPI haalt miljard dollar op en zet Marokko voorop</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/britse-investeerder-dpi-haalt-miljard-dollar-op-en-zet-marokko-voorop-1796243596828.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/parlementslid-vraagt-duidelijkheid-over-offerfeest-2027</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02T20:38:19.526Z</news:publication_date>
+      <news:title>Parlementslid vraagt duidelijkheid over Offerfeest 2027</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/parlementslid-vraagt-duidelijkheid-over-offerfeest-2027-1796243552048.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/marokkaanse-oud-gendarme-vrijgesproken-na-dodelijk-schot-bij-overval-wapenwinkel</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02T19:58:39.152Z</news:publication_date>
+      <news:title>Marokkaanse oud-gendarme vrijgesproken na dodelijk schot bij overval wapenwinkel Frankrijk</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/marokkaanse-oud-gendarme-vrijgesproken-na-dodelijk-schot-bij-overval-wapenwinkel-1796240014658.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/marokkaanse-u20-wint-prijs-voor-jeugdvoetbal-bij-caf-awards-2026</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02T19:38:38.087Z</news:publication_date>
+      <news:title>Marokkaanse U20 wint prijs voor jeugdvoetbal bij CAF Awards 2026</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/marokkaanse-u20-wint-prijs-voor-jeugdvoetbal-bij-caf-awards-2026-1796239962689.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/ruim-150-marokkanen-verlaten-ceuta-op-een-dag-na-verkiezingswinst-van-rechts</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02T18:59:09.279Z</news:publication_date>
+      <news:title>Ruim 150 Marokkanen verlaten Ceuta op één dag na verkiezingswinst van rechts</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/ruim-150-marokkanen-verlaten-ceuta-op-een-dag-na-verkiezingswinst-van-rechts-1796236442174.jpg</image:loc></image:image>
+  </url>
+  <url>
     <loc>https://www.linkrsmarokko.com/nieuws/marokkaanse-chef-moha-quach-wint-eerste-michelinster-in-spanje</loc>
     <news:news>
       <news:publication>
@@ -193,317 +481,5 @@
       <news:title>Hypotheekfraude van 24 miljoen euro: vermoedelijk brein zit in Marokko</news:title>
     </news:news>
     <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/hypotheekfraude-van-24-miljoen-euro-vermoedelijk-brein-zit-in-marokko-1796157151588.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/marokkaanse-militairen-naar-gaza-in-eerste-internationale-stabilisatiemacht</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-01T17:34:49.475Z</news:publication_date>
-      <news:title>Marokkaanse militairen naar Gaza in eerste internationale stabilisatiemacht</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/marokkaanse-militairen-naar-gaza-in-eerste-internationale-stabilisatiemacht-1796146366889.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/operatie-marhaba-2026-3-1-miljoen-reizigers-over-zee-minister-wil-vroeger-beginn</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-01T16:37:58.308Z</news:publication_date>
-      <news:title>Operatie Marhaba 2026: 3,1 miljoen reizigers over zee, minister wil vroeger beginnen</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/operatie-marhaba-2026-3-1-miljoen-reizigers-over-zee-minister-wil-vroeger-beginn-1796142743704.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/bootramp-voor-kust-mauritanie-zeker-honderd-migranten-omgekomen</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-01T16:34:59.278Z</news:publication_date>
-      <news:title>Bootramp voor kust Mauritanië: zeker honderd migranten omgekomen</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/bootramp-voor-kust-mauritanie-zeker-honderd-migranten-omgekomen-1796142776581.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/waterstanden-marokkaanse-stuwdammen-al-wahda-zakt-agdz-stijgt</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-01T15:48:46.036Z</news:publication_date>
-      <news:title>Waterstanden Marokkaanse stuwdammen: Al Wahda zakt, Agdz stijgt</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/waterstanden-marokkaanse-stuwdammen-al-wahda-zakt-agdz-stijgt-1796137421771.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/spaanse-uitkering-imv-en-werken-in-marokko-hoe-melilla-de-grens-oversteekt</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-01T15:37:36.205Z</news:publication_date>
-      <news:title>Spaanse uitkering IMV en werken in Marokko: hoe Melilla de grens oversteekt</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/spaanse-uitkering-imv-en-werken-in-marokko-hoe-melilla-de-grens-oversteekt-1796139154557.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/marokkaans-vlechtwerk-van-halfagras-op-unesco-lijst-voor-bedreigd-erfgoed</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-01T15:28:45.239Z</news:publication_date>
-      <news:title>Marokkaans vlechtwerk van halfagras op UNESCO-lijst voor bedreigd erfgoed</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/marokkaans-vlechtwerk-van-halfagras-op-unesco-lijst-voor-bedreigd-erfgoed-1796137390501.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/bentayeb-loopt-kuitbeenbreuk-op-anderlecht-woest-na-tackle-tegen-antwerp</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-01T15:08:44.050Z</news:publication_date>
-      <news:title>Bentayeb loopt kuitbeenbreuk op: Anderlecht woest na tackle tegen Antwerp</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/bentayeb-loopt-kuitbeenbreuk-op-anderlecht-woest-na-tackle-tegen-antwerp-1796137356564.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/antwerpse-drugscrimineel-de-algerijn-krijgt-twintig-jaar-cel-in-marokko</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-01T12:58:38.068Z</news:publication_date>
-      <news:title>Antwerpse drugscrimineel &apos;De Algerijn&apos; krijgt twintig jaar cel in Marokko</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/antwerpse-drugscrimineel-de-algerijn-krijgt-twintig-jaar-cel-in-marokko-1796128411289.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/getrouwd-in-marokko-dit-verandert-er-voor-je-huwelijksakte</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-01T11:37:36.216Z</news:publication_date>
-      <news:title>Getrouwd in Marokko? Dit verandert er voor je huwelijksakte</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/getrouwd-in-marokko-dit-verandert-er-voor-je-huwelijksakte-1796124754508.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/spaans-rechts-en-de-angst-voor-migratie-wat-het-betekent-voor-de-band-met-marokk</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-01T10:37:27.925Z</news:publication_date>
-      <news:title>Spaans rechts en de angst voor migratie: wat het betekent voor de band met Marokko</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/spaans-rechts-en-de-angst-voor-migratie-wat-het-betekent-voor-de-band-met-marokk-1796121146039.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/marokkaanse-leraar-loopt-mee-met-leerling-en-ontdekt-waarom-die-altijd-te-laat-i</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-01T09:57:45.598Z</news:publication_date>
-      <news:title>Marokkaanse leraar loopt mee met leerling en ontdekt waarom die altijd te laat is</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/marokkaanse-leraar-loopt-mee-met-leerling-en-ontdekt-waarom-die-altijd-te-laat-i-1796117562676.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/wisselkoers-euro-dirham-vandaag-hoeveel-is-1-euro-waard</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-01T09:37:44.605Z</news:publication_date>
-      <news:title>Wisselkoers euro dirham vandaag: hoeveel is 1 euro waard?</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/wisselkoers-euro-dirham-vandaag-hoeveel-is-1-euro-waard-1796117528818.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/marokko-wil-in-2030-meer-dan-de-helft-van-zijn-stroom-groen-opwekken-technologie</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-01T07:28:15.089Z</news:publication_date>
-      <news:title>Marokko wil in 2030 meer dan de helft van zijn stroom groen opwekken, technologie is de sleutel</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/marokko-wil-in-2030-meer-dan-de-helft-van-zijn-stroom-groen-opwekken-technologie-1796108591874.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/piramidespelen-in-marokko-zijn-de-deelnemers-slachtoffer-of-medeplichtig</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-01T07:08:14.000Z</news:publication_date>
-      <news:title>Piramidespelen in Marokko: zijn de deelnemers slachtoffer of medeplichtig?</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/piramidespelen-in-marokko-zijn-de-deelnemers-slachtoffer-of-medeplichtig-1796108548352.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/volkswagen-leunt-op-batterijfabriek-in-kenitra-voor-europese-productie</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-01T06:37:31.672Z</news:publication_date>
-      <news:title>Volkswagen leunt op batterijfabriek in Kenitra voor Europese productie</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/volkswagen-leunt-op-batterijfabriek-in-kenitra-voor-europese-productie-1796106749110.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/rayane-bounida-maakt-indruk-bij-ajax-twee-goals-en-een-8</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-30T23:08:17.278Z</news:publication_date>
-      <news:title>Rayane Bounida maakt indruk bij Ajax: twee goals en een 8</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/rayane-bounida-maakt-indruk-bij-ajax-twee-goals-en-een-8-1796079794899.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/brandstofprijzen-marokko-dalen-vanaf-1-december-diesel-ruim-een-dirham-goedkoper</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-30T21:34:49.714Z</news:publication_date>
-      <news:title>Brandstofprijzen Marokko dalen vanaf 1 december: diesel ruim een dirham goedkoper</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/brandstofprijzen-marokko-dalen-vanaf-1-december-diesel-ruim-een-dirham-goedkoper-1796074366869.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/walid-regragui-kandidaat-als-trainer-bij-stade-rennais</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-30T21:28:05.961Z</news:publication_date>
-      <news:title>Walid Regragui kandidaat als trainer bij Stade Rennais</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/walid-regragui-kandidaat-als-trainer-bij-stade-rennais-1796071378081.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/lerares-geschorst-om-tacosvideo-in-klaslokaal-ministerie-zoekt-milde-oplossing</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-30T20:48:01.027Z</news:publication_date>
-      <news:title>Lerares geschorst om tacosvideo in klaslokaal: ministerie zoekt milde oplossing</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/lerares-geschorst-om-tacosvideo-in-klaslokaal-ministerie-zoekt-milde-oplossing-1796071310199.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/marokko-en-israel-tekenen-militair-samenwerkingsplan-voor-2027</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-30T20:45:00.248Z</news:publication_date>
-      <news:title>Marokko en Israël tekenen militair samenwerkingsplan voor 2027</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/marokko-en-israel-tekenen-militair-samenwerkingsplan-voor-2027-1796071270864.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/marokkaanse-export-groeit-met-11-4-auto-en-luchtvaart-trekken-de-kar</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-30T20:37:45.827Z</news:publication_date>
-      <news:title>Marokkaanse export groeit met 11,4%, auto en luchtvaart trekken de kar</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/marokkaanse-export-groeit-met-11-4-auto-en-luchtvaart-trekken-de-kar-1796070762387.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/marokko-u17-wint-met-4-1-van-chili-en-staat-in-achtste-finales-wk</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-30T20:34:44.795Z</news:publication_date>
-      <news:title>Marokko U17 wint met 4-1 van Chili en staat in achtste finales WK</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/marokko-u17-wint-met-4-1-van-chili-en-staat-in-achtste-finales-wk-1796070730371.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/meer-dan-150-marokkanen-in-een-dag-terug-vanuit-ceuta-naar-marokko</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-30T19:34:40.331Z</news:publication_date>
-      <news:title>Meer dan 150 Marokkanen in één dag terug vanuit Ceuta naar Marokko</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/meer-dan-150-marokkanen-in-een-dag-terug-vanuit-ceuta-naar-marokko-1796067158002.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/haca-zo-verliep-de-media-aandacht-voor-de-marokkaanse-verkiezingen-van-2026</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-30T18:58:35.599Z</news:publication_date>
-      <news:title>HACA: zo verliep de media-aandacht voor de Marokkaanse verkiezingen van 2026</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/haca-zo-verliep-de-media-aandacht-voor-de-marokkaanse-verkiezingen-van-2026-1796063612830.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/marokkanen-in-buitenland-maakten-in-tien-maanden-bijna-116-8-miljard-dirham-over</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-30T18:38:34.675Z</news:publication_date>
-      <news:title>Marokkanen in buitenland maakten in tien maanden bijna 116,8 miljard dirham over</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/marokkanen-in-buitenland-maakten-in-tien-maanden-bijna-116-8-miljard-dirham-over-1796063563601.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/fifa-delegatie-inspecteert-voetbalstadions-van-fez-voor-wk-2030</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-30T17:38:11.471Z</news:publication_date>
-      <news:title>FIFA-delegatie inspecteert voetbalstadions van Fez voor WK 2030</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/fifa-delegatie-inspecteert-voetbalstadions-van-fez-voor-wk-2030-1796059942814.jpg</image:loc></image:image>
   </url>
 </urlset>
