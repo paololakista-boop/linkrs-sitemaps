@@ -3,6 +3,78 @@
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9"
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/marokkaanse-chef-moha-quach-pakt-als-eerste-een-michelinster-in-spanje</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-04T08:19:12.954Z</news:publication_date>
+      <news:title>Marokkaanse chef Moha Quach pakt als eerste een Michelinster in Spanje</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/marokkaanse-chef-moha-quach-pakt-als-eerste-een-michelinster-in-spanje-1796372050780.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/marokkaanse-luchthavens-krijgen-100-miljoen-euro-voor-digitalisering-met-e-gates</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-04T07:28:34.176Z</news:publication_date>
+      <news:title>Marokkaanse luchthavens krijgen 100 miljoen euro voor digitalisering met e-gates</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/marokkaanse-luchthavens-krijgen-100-miljoen-euro-voor-digitalisering-met-e-gates-1796367809670.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/marokkaanse-tomaten-in-europa-nieuwe-ruzie-over-concurrentie-en-prijzen</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-04T07:08:32.978Z</news:publication_date>
+      <news:title>Marokkaanse tomaten in Europa: nieuwe ruzie over concurrentie en prijzen</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/marokkaanse-tomaten-in-europa-nieuwe-ruzie-over-concurrentie-en-prijzen-1796367767636.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/doodstraf-bevestigd-voor-dertiger-na-gezinsdrama-in-marokko-opa-101-gedood-met-s</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-04T06:37:22.054Z</news:publication_date>
+      <news:title>Doodstraf bevestigd voor dertiger na gezinsdrama in Marokko: opa (101) gedood met sikkel</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/doodstraf-bevestigd-voor-dertiger-na-gezinsdrama-in-marokko-opa-101-gedood-met-s-1796365938531.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/fransman-opgepakt-in-marrakech-deed-zich-voor-als-interpol-agent</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-03T23:27:58.957Z</news:publication_date>
+      <news:title>Fransman opgepakt in Marrakech: deed zich voor als Interpol-agent</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/fransman-opgepakt-in-marrakech-deed-zich-voor-als-interpol-agent-1796338976041.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/hamdallah-topscorer-aller-tijden-in-saoedische-competitie</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-03T23:07:57.831Z</news:publication_date>
+      <news:title>Hamdallah topscorer aller tijden in Saoedische competitie</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/hamdallah-topscorer-aller-tijden-in-saoedische-competitie-1796338949905.jpg</image:loc></image:image>
+  </url>
+  <url>
     <loc>https://www.linkrsmarokko.com/nieuws/marokkaan-wacht-vijftien-maanden-op-verblijfskaart-en-dreigt-baan-te-verliezen</loc>
     <news:news>
       <news:publication>
@@ -373,113 +445,5 @@
       <news:title>Maersk, Hapag-Lloyd en CMA CGM breiden routes via Tanger Med uit, vrachtverkeer stijgt 7 procent</news:title>
     </news:news>
     <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/maersk-hapag-lloyd-en-cma-cgm-breiden-routes-via-tanger-med-uit-vrachtverkeer-st-1796207553980.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/fitch-dochter-voorziet-4-procent-groei-voor-marokko-in-2027-hoger-dan-de-central</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-02T08:37:50.992Z</news:publication_date>
-      <news:title>Fitch-dochter voorziet 4 procent groei voor Marokko in 2027, hoger dan de centrale bank</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/fitch-dochter-voorziet-4-procent-groei-voor-marokko-in-2027-hoger-dan-de-central-1796200368204.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/ourika-tunnel-tussen-marrakech-en-ouarzazate-moet-er-voor-2027-komen</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-02T07:28:17.120Z</news:publication_date>
-      <news:title>Ourika-tunnel tussen Marrakech en Ouarzazate moet er voor 2027 komen</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/ourika-tunnel-tussen-marrakech-en-ouarzazate-moet-er-voor-2027-komen-1796194993700.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/ali-b-jarenlang-gefilmd-voor-documentaire-pas-nu-brief-aan-slachtoffers</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-02T07:08:16.022Z</news:publication_date>
-      <news:title>Ali B jarenlang gefilmd voor documentaire, pas nu brief aan slachtoffers</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/ali-b-jarenlang-gefilmd-voor-documentaire-pas-nu-brief-aan-slachtoffers-1796194947709.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/nederlands-rapport-marokkanen-stuiten-op-achterstand-in-onderwijs-werk-en-taal</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-02T06:38:20.252Z</news:publication_date>
-      <news:title>Nederlands rapport: Marokkanen stuiten op achterstand in onderwijs, werk en taal</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/nederlands-rapport-marokkanen-stuiten-op-achterstand-in-onderwijs-werk-en-taal-1796193148705.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/vacaturebarometer-december-2026</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-02T04:21:39.348Z</news:publication_date>
-      <news:title>Vacaturebarometer december 2026: 43 vacatures, mediaan 14.250 dirham netto</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/vacaturebarometer-december-2026-1796185298585.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/fifa-bezoekt-agadir-om-gereedheid-voor-wk-2030-te-keuren</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-01T22:37:46.991Z</news:publication_date>
-      <news:title>FIFA bezoekt Agadir om gereedheid voor WK 2030 te keuren</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/fifa-bezoekt-agadir-om-gereedheid-voor-wk-2030-te-keuren-1796164362456.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/uitslag-marokko-venezuela-vrouwen-atlasleeuwinnen-winnen-met-3-1</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-01T21:58:04.367Z</news:publication_date>
-      <news:title>Uitslag Marokko-Venezuela vrouwen: Atlasleeuwinnen winnen met 3-1</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/uitslag-marokko-venezuela-vrouwen-atlasleeuwinnen-winnen-met-3-1-1796160781230.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/marokko-brazilie-op-wk-onder-17-hoe-laat-en-waar-kun-je-kijken</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-01T21:38:03.245Z</news:publication_date>
-      <news:title>Marokko-Brazilië op WK Onder 17: hoe laat en waar kun je kijken?</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/marokko-brazilie-op-wk-onder-17-hoe-laat-en-waar-kun-je-kijken-1796160755221.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/hypotheekfraude-van-24-miljoen-euro-vermoedelijk-brein-zit-in-marokko</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-01T20:34:34.482Z</news:publication_date>
-      <news:title>Hypotheekfraude van 24 miljoen euro: vermoedelijk brein zit in Marokko</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/hypotheekfraude-van-24-miljoen-euro-vermoedelijk-brein-zit-in-marokko-1796157151588.jpg</image:loc></image:image>
   </url>
 </urlset>
