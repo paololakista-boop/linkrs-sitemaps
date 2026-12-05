@@ -3,6 +3,30 @@
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9"
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/hakimi-wint-afrikaanse-gouden-bal-cijfers-caf-tonen-ruime-voorsprong</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-04T21:54:17.726Z</news:publication_date>
+      <news:title>Hakimi wint Afrikaanse Gouden Bal: cijfers CAF tonen ruime voorsprong</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/hakimi-wint-afrikaanse-gouden-bal-cijfers-caf-tonen-ruime-voorsprong-1796421134818.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/waarom-marokko-wel-troepen-naar-gaza-stuurt-en-veel-andere-landen-niet</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-04T21:23:57.872Z</news:publication_date>
+      <news:title>Waarom Marokko wel troepen naar Gaza stuurt en veel andere landen niet</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/waarom-marokko-wel-troepen-naar-gaza-stuurt-en-veel-andere-landen-niet-1796419136157.jpg</image:loc></image:image>
+  </url>
+  <url>
     <loc>https://www.linkrsmarokko.com/nieuws/nederlandse-asielopvang-coa-baas-wil-einde-aan-weigeren-van-veiligelanders-uit-m</loc>
     <news:news>
       <news:publication>
@@ -421,89 +445,5 @@
       <news:title>Brussel houdt uitgaven aan Marokko voor migratie geheim</news:title>
     </news:news>
     <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/brussel-houdt-uitgaven-aan-marokko-voor-migratie-geheim-1796279560718.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/aziz-akhannouch-stopt-met-politiek-en-stapt-op-als-burgemeester-van-agadir</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-03T00:34:23.466Z</news:publication_date>
-      <news:title>Aziz Akhannouch stopt met politiek en stapt op als burgemeester van Agadir</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/aziz-akhannouch-stopt-met-politiek-en-stapt-op-als-burgemeester-van-agadir-1796307026235.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/marokko-verslaat-mauritanie-en-staat-in-halve-finale-beach-soccer-afrika-cup</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-02T22:34:18.186Z</news:publication_date>
-      <news:title>Marokko verslaat Mauritanië en staat in halve finale beach soccer Afrika Cup</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/marokko-verslaat-mauritanie-en-staat-in-halve-finale-beach-soccer-afrika-cup-1796250736213.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/yassine-bounou-verkozen-tot-beste-doelman-van-afrika-bij-caf-awards-2026</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-02T21:42:52.899Z</news:publication_date>
-      <news:title>Yassine Bounou verkozen tot beste doelman van Afrika bij CAF Awards 2026</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/yassine-bounou-verkozen-tot-beste-doelman-van-afrika-bij-caf-awards-2026-1796247169627.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/marokko-uitgeroepen-tot-beste-nationale-ploeg-van-afrika-in-2026</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-02T21:34:52.062Z</news:publication_date>
-      <news:title>Marokko uitgeroepen tot beste nationale ploeg van Afrika in 2026</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/marokko-uitgeroepen-tot-beste-nationale-ploeg-van-afrika-in-2026-1796247144679.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/britse-investeerder-dpi-haalt-miljard-dollar-op-en-zet-marokko-voorop</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-02T20:58:20.646Z</news:publication_date>
-      <news:title>Britse investeerder DPI haalt miljard dollar op en zet Marokko voorop</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/britse-investeerder-dpi-haalt-miljard-dollar-op-en-zet-marokko-voorop-1796243596828.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/parlementslid-vraagt-duidelijkheid-over-offerfeest-2027</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-02T20:38:19.526Z</news:publication_date>
-      <news:title>Parlementslid vraagt duidelijkheid over Offerfeest 2027</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/parlementslid-vraagt-duidelijkheid-over-offerfeest-2027-1796243552048.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/marokkaanse-oud-gendarme-vrijgesproken-na-dodelijk-schot-bij-overval-wapenwinkel</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-02T19:58:39.152Z</news:publication_date>
-      <news:title>Marokkaanse oud-gendarme vrijgesproken na dodelijk schot bij overval wapenwinkel Frankrijk</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/marokkaanse-oud-gendarme-vrijgesproken-na-dodelijk-schot-bij-overval-wapenwinkel-1796240014658.jpg</image:loc></image:image>
   </url>
 </urlset>
