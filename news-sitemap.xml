@@ -3,6 +3,78 @@
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9"
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/hajj-2028-inschrijven-kan-van-14-tot-25-december-2026</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-05T11:37:34.646Z</news:publication_date>
+      <news:title>Hajj 2028: inschrijven kan van 14 tot 25 december 2026</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/hajj-2028-inschrijven-kan-van-14-tot-25-december-2026-1796470351532.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/turkse-citrusexport-naar-rusland-stokt-marokko-kan-het-gat-vullen</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-05T09:38:17.045Z</news:publication_date>
+      <news:title>Turkse citrusexport naar Rusland stokt, Marokko kan het gat vullen</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/turkse-citrusexport-naar-rusland-stokt-marokko-kan-het-gat-vullen-1796463159610.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/acht-marokkaanse-restaurants-in-wereldranglijst-la-liste-2027</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-05T07:08:37.126Z</news:publication_date>
+      <news:title>Acht Marokkaanse restaurants in wereldranglijst La Liste 2027</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/acht-marokkaanse-restaurants-in-wereldranglijst-la-liste-2027-1796454214112.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/utrechtse-zorgondernemers-opgepakt-in-onderzoek-naar-zorgfraude-van-25-miljoen-e</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-05T07:05:36.188Z</news:publication_date>
+      <news:title>Utrechtse zorgondernemers opgepakt in onderzoek naar zorgfraude van 25 miljoen euro</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/utrechtse-zorgondernemers-opgepakt-in-onderzoek-naar-zorgfraude-van-25-miljoen-e-1796454171166.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/nordine-stak-op-zijn-21e-de-zee-over-nu-leidt-hij-de-jeugdopleiding-van-een-ital</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-05T06:58:10.106Z</news:publication_date>
+      <news:title>Nordine stak op zijn 21e de zee over, nu leidt hij de jeugdopleiding van een Italiaanse club</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/nordine-stak-op-zijn-21e-de-zee-over-nu-leidt-hij-de-jeugdopleiding-van-een-ital-1796452386795.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/marokko-stelt-strenge-eisen-aan-dadelimport-vlak-voor-ramadan</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-05T06:38:09.059Z</news:publication_date>
+      <news:title>Marokko stelt strenge eisen aan dadelimport vlak voor ramadan</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/marokko-stelt-strenge-eisen-aan-dadelimport-vlak-voor-ramadan-1796452348050.jpg</image:loc></image:image>
+  </url>
+  <url>
     <loc>https://www.linkrsmarokko.com/nieuws/hakimi-wint-afrikaanse-gouden-bal-cijfers-caf-tonen-ruime-voorsprong</loc>
     <news:news>
       <news:publication>
@@ -361,89 +433,5 @@
       <news:title>Internationale stabilisatiemacht voor Gaza wil binnen 60 dagen 500 militairen inzetten, ook Marokko levert bijdrage</news:title>
     </news:news>
     <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/internationale-stabilisatiemacht-voor-gaza-wil-binnen-60-dagen-500-militairen-in-1796304758882.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/spanje-worstelt-met-11-stadions-voor-wk-2030-marokko-loopt-voorop</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-03T11:38:14.226Z</news:publication_date>
-      <news:title>Spanje worstelt met 11 stadions voor WK 2030, Marokko loopt voorop</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/spanje-worstelt-met-11-stadions-voor-wk-2030-marokko-loopt-voorop-1796297591425.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/tamwilcom-opent-loket-voor-marokkanen-in-het-buitenland-die-willen-investeren</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-03T10:37:26.942Z</news:publication_date>
-      <news:title>Tamwilcom opent loket voor Marokkanen in het buitenland die willen investeren</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/tamwilcom-opent-loket-voor-marokkanen-in-het-buitenland-die-willen-investeren-1796293945196.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/hoe-goud-olie-en-de-dollar-je-portemonnee-in-marokko-raken</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-03T09:45:12.009Z</news:publication_date>
-      <news:title>Hoe goud, olie en de dollar je portemonnee in Marokko raken</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/hoe-goud-olie-en-de-dollar-je-portemonnee-in-marokko-raken-1796290809890.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/marokko-kiest-in-2027-laftit-maakt-data-van-de-verkiezingen-bekend</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-03T08:37:46.779Z</news:publication_date>
-      <news:title>Marokko kiest in 2027: Laftit maakt data van de verkiezingen bekend</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/marokko-kiest-in-2027-laftit-maakt-data-van-de-verkiezingen-bekend-1796286763717.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/marokkaanse-diplomaat-presenteert-plan-van-vier-pijlers-voor-sahara-na-vertrek-m</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-03T07:28:56.077Z</news:publication_date>
-      <news:title>Marokkaanse diplomaat presenteert plan van vier pijlers voor Sahara na vertrek MINURSO</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/marokkaanse-diplomaat-presenteert-plan-van-vier-pijlers-voor-sahara-na-vertrek-m-1796281433329.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/marokko-klimt-op-vn-ranglijst-maar-ongelijkheid-blijft-een-pijnpunt</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-03T07:08:54.855Z</news:publication_date>
-      <news:title>Marokko klimt op VN-ranglijst, maar ongelijkheid blijft een pijnpunt</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/marokko-klimt-op-vn-ranglijst-maar-ongelijkheid-blijft-een-pijnpunt-1796281392037.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/brussel-houdt-uitgaven-aan-marokko-voor-migratie-geheim</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-03T06:37:45.559Z</news:publication_date>
-      <news:title>Brussel houdt uitgaven aan Marokko voor migratie geheim</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/brussel-houdt-uitgaven-aan-marokko-voor-migratie-geheim-1796279560718.jpg</image:loc></image:image>
   </url>
 </urlset>
