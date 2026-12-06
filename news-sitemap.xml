@@ -3,6 +3,90 @@
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9"
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/redouan-yagoub-van-tikkertje-in-marokko-tot-wereldkampioen-in-nederland</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T11:58:33.274Z</news:publication_date>
+      <news:title>Redouan Yagoub: van tikkertje in Marokko tot wereldkampioen in Nederland</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/redouan-yagoub-van-tikkertje-in-marokko-tot-wereldkampioen-in-nederland-1796556810383.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/nawal-farih-stapt-naar-de-politie-na-kwetsend-bericht-over-miskraam</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T11:38:32.318Z</news:publication_date>
+      <news:title>Nawal Farih stapt naar de politie na kwetsend bericht over miskraam</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/nawal-farih-stapt-naar-de-politie-na-kwetsend-bericht-over-miskraam-1796556768504.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/dirham-verliest-verder-terrein-tegenover-dollar-en-euro</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T10:58:15.740Z</news:publication_date>
+      <news:title>Dirham verliest verder terrein tegenover dollar en euro</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/dirham-verliest-verder-terrein-tegenover-dollar-en-euro-1796553192063.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/buitenlandse-investeringen-in-marokko-breken-opnieuw-records-in-2026</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T10:38:14.585Z</news:publication_date>
+      <news:title>Buitenlandse investeringen in Marokko breken opnieuw records in 2026</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/buitenlandse-investeringen-in-marokko-breken-opnieuw-records-in-2026-1796553154244.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/spaanse-haven-algeciras-blijft-draaischijf-voor-textielafval-richting-marokko</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T07:37:48.795Z</news:publication_date>
+      <news:title>Spaanse haven Algeciras blijft draaischijf voor textielafval richting Marokko</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/spaanse-haven-algeciras-blijft-draaischijf-voor-textielafval-richting-marokko-1796542366732.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/grote-reisorganisaties-schrappen-dromedarisritten-in-marokko</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T07:28:37.989Z</news:publication_date>
+      <news:title>Grote reisorganisaties schrappen dromedarisritten in Marokko</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/grote-reisorganisaties-schrappen-dromedarisritten-in-marokko-1796540611954.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/marokkaanse-voetbalvrouwen-verliezen-met-4-0-van-frankrijk</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T06:57:52.323Z</news:publication_date>
+      <news:title>Marokkaanse voetbalvrouwen verliezen met 4-0 van Frankrijk</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/marokkaanse-voetbalvrouwen-verliezen-met-4-0-van-frankrijk-1796538766222.jpg</image:loc></image:image>
+  </url>
+  <url>
     <loc>https://www.linkrsmarokko.com/nieuws/marokkaanse-ontwerpster-sliep-dakloos-in-milaan-nu-toont-ze-haar-werk-op-de-fash</loc>
     <news:news>
       <news:publication>
@@ -385,89 +469,5 @@
       <news:title>Marokko roept veehouders bijeen over kudde en Offerfeest</news:title>
     </news:news>
     <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/marokko-roept-veehouders-bijeen-over-kudde-en-offerfeest-1796387559616.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/vlees-in-marokko-blijft-duur-pas-in-januari-lichte-daling-verwacht</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-04T11:58:23.286Z</news:publication_date>
-      <news:title>Vlees in Marokko blijft duur, pas in januari lichte daling verwacht</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/vlees-in-marokko-blijft-duur-pas-in-januari-lichte-daling-verwacht-1796383997109.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/europese-tip-zet-marokkaanse-financiele-waakhond-op-scherp-17-namen-in-hawala-on</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-04T10:38:12.510Z</news:publication_date>
-      <news:title>Europese tip zet Marokkaanse financiële waakhond op scherp: 17 namen in hawala-onderzoek</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/europese-tip-zet-marokkaanse-financiele-waakhond-op-scherp-17-namen-in-hawala-on-1796380390401.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/marokkanen-grootste-groep-nieuwe-belgen-in-2025-ruim-6-500-naturalisaties</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-04T10:35:11.659Z</news:publication_date>
-      <news:title>Marokkanen grootste groep nieuwe Belgen in 2025: ruim 6.500 naturalisaties</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/marokkanen-grootste-groep-nieuwe-belgen-in-2025-ruim-6-500-naturalisaties-1796380346685.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/marokkaanse-chef-moha-quach-pakt-als-eerste-een-michelinster-in-spanje</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-04T08:19:12.954Z</news:publication_date>
-      <news:title>Marokkaanse chef Moha Quach pakt als eerste een Michelinster in Spanje</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/marokkaanse-chef-moha-quach-pakt-als-eerste-een-michelinster-in-spanje-1796372050780.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/marokkaanse-luchthavens-krijgen-100-miljoen-euro-voor-digitalisering-met-e-gates</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-04T07:28:34.176Z</news:publication_date>
-      <news:title>Marokkaanse luchthavens krijgen 100 miljoen euro voor digitalisering met e-gates</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/marokkaanse-luchthavens-krijgen-100-miljoen-euro-voor-digitalisering-met-e-gates-1796367809670.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/marokkaanse-tomaten-in-europa-nieuwe-ruzie-over-concurrentie-en-prijzen</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-04T07:08:32.978Z</news:publication_date>
-      <news:title>Marokkaanse tomaten in Europa: nieuwe ruzie over concurrentie en prijzen</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/marokkaanse-tomaten-in-europa-nieuwe-ruzie-over-concurrentie-en-prijzen-1796367767636.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/doodstraf-bevestigd-voor-dertiger-na-gezinsdrama-in-marokko-opa-101-gedood-met-s</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-04T06:37:22.054Z</news:publication_date>
-      <news:title>Doodstraf bevestigd voor dertiger na gezinsdrama in Marokko: opa (101) gedood met sikkel</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/doodstraf-bevestigd-voor-dertiger-na-gezinsdrama-in-marokko-opa-101-gedood-met-s-1796365938531.jpg</image:loc></image:image>
   </url>
 </urlset>
