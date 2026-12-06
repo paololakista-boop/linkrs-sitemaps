@@ -470,28 +470,4 @@
     </news:news>
     <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/doodstraf-bevestigd-voor-dertiger-na-gezinsdrama-in-marokko-opa-101-gedood-met-s-1796365938531.jpg</image:loc></image:image>
   </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/fransman-opgepakt-in-marrakech-deed-zich-voor-als-interpol-agent</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-03T23:27:58.957Z</news:publication_date>
-      <news:title>Fransman opgepakt in Marrakech: deed zich voor als Interpol-agent</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/fransman-opgepakt-in-marrakech-deed-zich-voor-als-interpol-agent-1796338976041.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/hamdallah-topscorer-aller-tijden-in-saoedische-competitie</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-03T23:07:57.831Z</news:publication_date>
-      <news:title>Hamdallah topscorer aller tijden in Saoedische competitie</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/hamdallah-topscorer-aller-tijden-in-saoedische-competitie-1796338949905.jpg</image:loc></image:image>
-  </url>
 </urlset>
