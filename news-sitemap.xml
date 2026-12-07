@@ -3,6 +3,138 @@
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9"
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/zwitserland-marokkanen-tweede-nationaliteit-met-meeste-inreisverboden</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T13:37:46.790Z</news:publication_date>
+      <news:title>Zwitserland: Marokkanen tweede nationaliteit met meeste inreisverboden</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/zwitserland-marokkanen-tweede-nationaliteit-met-meeste-inreisverboden-1796650363055.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/marokkaans-consulaat-in-toulouse-houdt-open-dag-op-12-december</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T12:38:04.507Z</news:publication_date>
+      <news:title>Marokkaans consulaat in Toulouse houdt open dag op 12 december</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/marokkaans-consulaat-in-toulouse-houdt-open-dag-op-12-december-1796646756381.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/voetballer-sindou-yeo-26-overleden-na-onwel-worden-tijdens-wedstrijd-in-marokko</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T12:35:05.513Z</news:publication_date>
+      <news:title>Voetballer Sindou Yeo (26) overleden na onwel worden tijdens wedstrijd in Marokko</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/voetballer-sindou-yeo-26-overleden-na-onwel-worden-tijdens-wedstrijd-in-marokko-1796646782486.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/amerikaans-tapijtmerk-betaalt-marokkaanse-weefsters-tot-vier-keer-meer</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T11:38:20.573Z</news:publication_date>
+      <news:title>Amerikaans tapijtmerk betaalt Marokkaanse weefsters tot vier keer meer</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/amerikaans-tapijtmerk-betaalt-marokkaanse-weefsters-tot-vier-keer-meer-1796643162525.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/twee-jonge-marokkanen-vermist-in-ceuta-families-vragen-om-hulp</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T11:35:22.246Z</news:publication_date>
+      <news:title>Twee jonge Marokkanen vermist in Ceuta: families vragen om hulp</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/twee-jonge-marokkanen-vermist-in-ceuta-families-vragen-om-hulp-1796643198488.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/overmakingen-marokkanen-in-buitenland-stijgen-13-2-procent-in-2026</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T10:37:45.204Z</news:publication_date>
+      <news:title>Overmakingen Marokkanen in buitenland stijgen 13,2 procent in 2026</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/overmakingen-marokkanen-in-buitenland-stijgen-13-2-procent-in-2026-1796639562724.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/dirham-verliest-0-8-tegen-de-dollar-stabiel-tegenover-euro</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T09:37:48.790Z</news:publication_date>
+      <news:title>Dirham verliest 0,8% tegen de dollar, stabiel tegenover euro</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/dirham-verliest-0-8-tegen-de-dollar-stabiel-tegenover-euro-1796635966157.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/spanje-houdt-marokkaanse-bankrekeningen-in-het-vizier-van-de-fiscus</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T08:37:40.092Z</news:publication_date>
+      <news:title>Spanje houdt Marokkaanse bankrekeningen in het vizier van de fiscus</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/spanje-houdt-marokkaanse-bankrekeningen-in-het-vizier-van-de-fiscus-1796632358273.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/marokko-wordt-de-motor-van-het-vliegverkeer-tussen-noord-afrika-en-europa</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T07:28:34.056Z</news:publication_date>
+      <news:title>Marokko wordt de motor van het vliegverkeer tussen Noord-Afrika en Europa</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/marokko-wordt-de-motor-van-het-vliegverkeer-tussen-noord-afrika-en-europa-1796627011126.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/coa-wil-af-van-weigering-gemeenten-mogen-marokkaanse-asielzoekers-niet-langer-ui</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T07:08:33.271Z</news:publication_date>
+      <news:title>COA wil af van weigering: gemeenten mogen Marokkaanse asielzoekers niet langer uitsluiten</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/coa-wil-af-van-weigering-gemeenten-mogen-marokkaanse-asielzoekers-niet-langer-ui-1796626964382.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/marokkanen-grootste-groep-niet-eu-werknemers-op-de-belgische-arbeidsmarkt</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T06:38:11.819Z</news:publication_date>
+      <news:title>Marokkanen grootste groep niet-EU-werknemers op de Belgische arbeidsmarkt</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/marokkanen-grootste-groep-niet-eu-werknemers-op-de-belgische-arbeidsmarkt-1796625141454.jpg</image:loc></image:image>
+  </url>
+  <url>
     <loc>https://www.linkrsmarokko.com/nieuws/ezzalzouli-matchwinnaar-bij-bizarre-6-5-zege-van-betis-op-atletico</loc>
     <news:news>
       <news:publication>
@@ -373,101 +505,5 @@
       <news:title>Marokko krijgt 11 procent van alle wapenleveringen aan Afrika, VS en Israël grootste leveranciers</news:title>
     </news:news>
     <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/marokko-krijgt-11-procent-van-alle-wapenleveringen-aan-afrika-vs-en-israel-groot-1796482955748.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/marokko-frankrijk-vrouwen-hoe-laat-en-waar-kun-je-kijken</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-05T13:34:40.595Z</news:publication_date>
-      <news:title>Marokko-Frankrijk vrouwen: hoe laat en waar kun je kijken?</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/marokko-frankrijk-vrouwen-hoe-laat-en-waar-kun-je-kijken-1796477557695.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/peiling-helft-van-de-spanjaarden-ziet-marokko-als-bedreiging</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-05T12:37:44.633Z</news:publication_date>
-      <news:title>Peiling: helft van de Spanjaarden ziet Marokko als bedreiging</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/peiling-helft-van-de-spanjaarden-ziet-marokko-als-bedreiging-1796473962346.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/hajj-2028-inschrijven-kan-van-14-tot-25-december-2026</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-05T11:37:34.646Z</news:publication_date>
-      <news:title>Hajj 2028: inschrijven kan van 14 tot 25 december 2026</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/hajj-2028-inschrijven-kan-van-14-tot-25-december-2026-1796470351532.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/turkse-citrusexport-naar-rusland-stokt-marokko-kan-het-gat-vullen</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-05T09:38:17.045Z</news:publication_date>
-      <news:title>Turkse citrusexport naar Rusland stokt, Marokko kan het gat vullen</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/turkse-citrusexport-naar-rusland-stokt-marokko-kan-het-gat-vullen-1796463159610.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/acht-marokkaanse-restaurants-in-wereldranglijst-la-liste-2027</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-05T07:08:37.126Z</news:publication_date>
-      <news:title>Acht Marokkaanse restaurants in wereldranglijst La Liste 2027</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/acht-marokkaanse-restaurants-in-wereldranglijst-la-liste-2027-1796454214112.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/utrechtse-zorgondernemers-opgepakt-in-onderzoek-naar-zorgfraude-van-25-miljoen-e</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-05T07:05:36.188Z</news:publication_date>
-      <news:title>Utrechtse zorgondernemers opgepakt in onderzoek naar zorgfraude van 25 miljoen euro</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/utrechtse-zorgondernemers-opgepakt-in-onderzoek-naar-zorgfraude-van-25-miljoen-e-1796454171166.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/nordine-stak-op-zijn-21e-de-zee-over-nu-leidt-hij-de-jeugdopleiding-van-een-ital</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-05T06:58:10.106Z</news:publication_date>
-      <news:title>Nordine stak op zijn 21e de zee over, nu leidt hij de jeugdopleiding van een Italiaanse club</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/nordine-stak-op-zijn-21e-de-zee-over-nu-leidt-hij-de-jeugdopleiding-van-een-ital-1796452386795.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/marokko-stelt-strenge-eisen-aan-dadelimport-vlak-voor-ramadan</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-05T06:38:09.059Z</news:publication_date>
-      <news:title>Marokko stelt strenge eisen aan dadelimport vlak voor ramadan</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/marokko-stelt-strenge-eisen-aan-dadelimport-vlak-voor-ramadan-1796452348050.jpg</image:loc></image:image>
   </url>
 </urlset>
