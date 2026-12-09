@@ -3,6 +3,54 @@
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9"
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/spanje-levert-verdachte-uit-na-methanolramp-met-twintig-doden-in-marokko</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T20:01:25.712Z</news:publication_date>
+      <news:title>Spanje levert verdachte uit na methanolramp met twintig doden in Marokko</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/spanje-levert-verdachte-uit-na-methanolramp-met-twintig-doden-in-marokko-1796759783077.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/marokkaanse-kamervoorzitter-touizi-vloekt-tijdens-begrotingsdebat-video-gaat-vir</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T18:38:10.641Z</news:publication_date>
+      <news:title>Marokkaanse Kamervoorzitter Touizi vloekt tijdens begrotingsdebat, video gaat viraal</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/marokkaanse-kamervoorzitter-touizi-vloekt-tijdens-begrotingsdebat-video-gaat-vir-1796754788132.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/marokkaanse-krijgt-franse-nationaliteit-niet-vanwege-afwijzing-gemengde-huwelijk</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T17:58:16.204Z</news:publication_date>
+      <news:title>Marokkaanse krijgt Franse nationaliteit niet vanwege afwijzing gemengde huwelijken</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/marokkaanse-krijgt-franse-nationaliteit-niet-vanwege-afwijzing-gemengde-huwelijk-1796751193168.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/eigenaar-city-club-jonathan-harroch-in-eerste-aanleg-tot-negen-jaar-cel-veroorde</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T17:38:15.365Z</news:publication_date>
+      <news:title>Eigenaar City Club Jonathan Harroch in eerste aanleg tot negen jaar cel veroordeeld</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/eigenaar-city-club-jonathan-harroch-in-eerste-aanleg-tot-negen-jaar-cel-veroorde-1796751151997.jpg</image:loc></image:image>
+  </url>
+  <url>
     <loc>https://www.linkrsmarokko.com/nieuws/wanneer-begint-ramadan-2027-in-marokko-dit-zeggen-de-astronomische-berekeningen</loc>
     <news:news>
       <news:publication>
@@ -385,89 +433,5 @@
       <news:title>Marokkanen grootste groep niet-EU-werknemers op de Belgische arbeidsmarkt</news:title>
     </news:news>
     <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/marokkanen-grootste-groep-niet-eu-werknemers-op-de-belgische-arbeidsmarkt-1796625141454.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/ezzalzouli-matchwinnaar-bij-bizarre-6-5-zege-van-betis-op-atletico</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T00:34:29.748Z</news:publication_date>
-      <news:title>Ezzalzouli matchwinnaar bij bizarre 6-5-zege van Betis op Atlético</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/ezzalzouli-matchwinnaar-bij-bizarre-6-5-zege-van-betis-op-atletico-1796603547456.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/marokko-oefent-tegen-koeweit-in-aanloop-naar-wk-zaalvoetbal-2027</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-06T21:37:15.721Z</news:publication_date>
-      <news:title>Marokko oefent tegen Koeweit in aanloop naar WK zaalvoetbal 2027</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/marokko-oefent-tegen-koeweit-in-aanloop-naar-wk-zaalvoetbal-2027-1796592734201.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/van-doorreisland-naar-thuis-afrikaanse-migranten-willen-zich-in-marokko-vestigen</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-06T20:37:43.773Z</news:publication_date>
-      <news:title>Van doorreisland naar thuis: Afrikaanse migranten willen zich in Marokko vestigen</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/van-doorreisland-naar-thuis-afrikaanse-migranten-willen-zich-in-marokko-vestigen-1796589160471.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/negen-doden-bij-busongeluk-tussen-guelmim-en-tiznit</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-06T19:34:25.133Z</news:publication_date>
-      <news:title>Negen doden bij busongeluk tussen Guelmim en Tiznit</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/negen-doden-bij-busongeluk-tussen-guelmim-en-tiznit-1796585542701.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/marokko-tegen-senegal-in-finale-beachsoccer-afrika-cup-zo-laat-begint-het</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-06T18:34:35.913Z</news:publication_date>
-      <news:title>Marokko tegen Senegal in finale beachsoccer Afrika Cup: zo laat begint het</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/marokko-tegen-senegal-in-finale-beachsoccer-afrika-cup-zo-laat-begint-het-1796581953808.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/marokko-bezit-het-leeuwendeel-van-de-israelische-bluebird-drones-in-afrika</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-06T17:10:47.343Z</news:publication_date>
-      <news:title>Marokko bezit het leeuwendeel van de Israëlische BlueBird-drones in Afrika</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/marokko-bezit-het-leeuwendeel-van-de-israelische-bluebird-drones-in-afrika-1796575543872.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/marokkaanse-werkgevers-willen-dat-in-marokko-gebouwde-elektrische-auto-s-als-eur</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-06T16:50:46.206Z</news:publication_date>
-      <news:title>Marokkaanse werkgevers willen dat in Marokko gebouwde elektrische auto&apos;s als Europees tellen</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/marokkaanse-werkgevers-willen-dat-in-marokko-gebouwde-elektrische-auto-s-als-eur-1796575503628.jpg</image:loc></image:image>
   </url>
 </urlset>
