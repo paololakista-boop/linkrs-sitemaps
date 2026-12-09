@@ -3,6 +3,114 @@
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9"
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/mazraoui-mag-weg-bij-manchester-united-ac-milan-fenerbahce-en-juventus-azen-op-m</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T12:58:06.212Z</news:publication_date>
+      <news:title>Mazraoui mag weg bij Manchester United: AC Milan, Fenerbahçe en Juventus azen op Marokkaan</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/mazraoui-mag-weg-bij-manchester-united-ac-milan-fenerbahce-en-juventus-azen-op-m-1796819582630.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/fatima-ezzahra-el-mansouri-in-forbes-lijst-van-100-machtigste-vrouwen-ter-wereld</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T12:38:05.152Z</news:publication_date>
+      <news:title>Fatima Ezzahra El Mansouri in Forbes-lijst van 100 machtigste vrouwen ter wereld</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/fatima-ezzahra-el-mansouri-in-forbes-lijst-van-100-machtigste-vrouwen-ter-wereld-1796819550720.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/vlucht-naar-al-hoceima-cirkelt-80-minuten-landt-uiteindelijk-in-casablanca</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T10:34:37.697Z</news:publication_date>
+      <news:title>Vlucht naar Al Hoceima cirkelt 80 minuten, landt uiteindelijk in Casablanca</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/vlucht-naar-al-hoceima-cirkelt-80-minuten-landt-uiteindelijk-in-casablanca-1796812355523.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/studie-75-procent-van-migranten-in-spanje-ervaart-discriminatie</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T09:38:14.068Z</news:publication_date>
+      <news:title>Studie: 75 procent van migranten in Spanje ervaart discriminatie</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/studie-75-procent-van-migranten-in-spanje-ervaart-discriminatie-1796808757515.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/algerije-doodt-marokkaanse-drugssmokkelaar-bij-grens-spanning-loopt-op</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T09:35:14.899Z</news:publication_date>
+      <news:title>Algerije doodt Marokkaanse &apos;drugssmokkelaar&apos; bij grens, spanning loopt op</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/algerije-doodt-marokkaanse-drugssmokkelaar-bij-grens-spanning-loopt-op-1796808791979.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/frankrijk-en-italie-willen-verplicht-made-in-morocco-op-producten-in-europa</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T08:38:10.766Z</news:publication_date>
+      <news:title>Frankrijk en Italië willen verplicht &apos;Made in Morocco&apos; op producten in Europa</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/frankrijk-en-italie-willen-verplicht-made-in-morocco-op-producten-in-europa-1796805187367.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/marokkanen-potten-recordbedrag-aan-contant-geld-op-73-miljard-dirham-extra-in-ee</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T07:49:11.016Z</news:publication_date>
+      <news:title>Marokkanen potten recordbedrag aan contant geld op: 73 miljard dirham extra in één jaar</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/marokkanen-potten-recordbedrag-aan-contant-geld-op-73-miljard-dirham-extra-in-ee-1796799844009.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/marokko-42e-op-wereldwijde-index-voor-duurzame-toerismebestemmingen</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T07:37:43.758Z</news:publication_date>
+      <news:title>Marokko 42e op wereldwijde index voor duurzame toerismebestemmingen</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/marokko-42e-op-wereldwijde-index-voor-duurzame-toerismebestemmingen-1796801560235.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/marokko-trekt-200-miljoen-dirham-uit-om-wetenschappers-uit-de-diaspora-terug-te-</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T07:29:10.180Z</news:publication_date>
+      <news:title>Marokko trekt 200 miljoen dirham uit om wetenschappers uit de diaspora terug te halen</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/marokko-trekt-200-miljoen-dirham-uit-om-wetenschappers-uit-de-diaspora-terug-te--1796799800747.jpg</image:loc></image:image>
+  </url>
+  <url>
     <loc>https://www.linkrsmarokko.com/nieuws/spanje-levert-verdachte-uit-na-methanolramp-met-twintig-doden-in-marokko</loc>
     <news:news>
       <news:publication>
@@ -277,161 +385,5 @@
       <news:title>Marokkaan doodgeschoten aan grens met Algerije, Algerijnse media tonen lichaam</news:title>
     </news:news>
     <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/marokkaan-doodgeschoten-aan-grens-met-algerije-algerijnse-media-tonen-lichaam-1796672275206.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/nieuwe-veerboot-marhaba-seaways-vaart-vanaf-vrijdag-tussen-algeciras-en-tanger-m</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T14:58:48.945Z</news:publication_date>
-      <news:title>Nieuwe veerboot Marhaba Seaways vaart vanaf vrijdag tussen Algeciras en Tanger Med</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/nieuwe-veerboot-marhaba-seaways-vaart-vanaf-vrijdag-tussen-algeciras-en-tanger-m-1796654024882.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/toeslagenonderzoek-geen-discriminatie-maar-turkse-en-marokkaanse-nederlanders-va</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T14:38:47.702Z</news:publication_date>
-      <news:title>Toeslagenonderzoek: geen discriminatie, maar Turkse en Marokkaanse Nederlanders vaker gecontroleerd</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/toeslagenonderzoek-geen-discriminatie-maar-turkse-en-marokkaanse-nederlanders-va-1796653982043.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/zwitserland-marokkanen-tweede-nationaliteit-met-meeste-inreisverboden</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T13:37:46.790Z</news:publication_date>
-      <news:title>Zwitserland: Marokkanen tweede nationaliteit met meeste inreisverboden</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/zwitserland-marokkanen-tweede-nationaliteit-met-meeste-inreisverboden-1796650363055.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/marokkaans-consulaat-in-toulouse-houdt-open-dag-op-12-december</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T12:38:04.507Z</news:publication_date>
-      <news:title>Marokkaans consulaat in Toulouse houdt open dag op 12 december</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/marokkaans-consulaat-in-toulouse-houdt-open-dag-op-12-december-1796646756381.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/voetballer-sindou-yeo-26-overleden-na-onwel-worden-tijdens-wedstrijd-in-marokko</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T12:35:05.513Z</news:publication_date>
-      <news:title>Voetballer Sindou Yeo (26) overleden na onwel worden tijdens wedstrijd in Marokko</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/voetballer-sindou-yeo-26-overleden-na-onwel-worden-tijdens-wedstrijd-in-marokko-1796646782486.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/amerikaans-tapijtmerk-betaalt-marokkaanse-weefsters-tot-vier-keer-meer</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T11:38:20.573Z</news:publication_date>
-      <news:title>Amerikaans tapijtmerk betaalt Marokkaanse weefsters tot vier keer meer</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/amerikaans-tapijtmerk-betaalt-marokkaanse-weefsters-tot-vier-keer-meer-1796643162525.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/twee-jonge-marokkanen-vermist-in-ceuta-families-vragen-om-hulp</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T11:35:22.246Z</news:publication_date>
-      <news:title>Twee jonge Marokkanen vermist in Ceuta: families vragen om hulp</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/twee-jonge-marokkanen-vermist-in-ceuta-families-vragen-om-hulp-1796643198488.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/overmakingen-marokkanen-in-buitenland-stijgen-13-2-procent-in-2026</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T10:37:45.204Z</news:publication_date>
-      <news:title>Overmakingen Marokkanen in buitenland stijgen 13,2 procent in 2026</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/overmakingen-marokkanen-in-buitenland-stijgen-13-2-procent-in-2026-1796639562724.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/dirham-verliest-0-8-tegen-de-dollar-stabiel-tegenover-euro</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T09:37:48.790Z</news:publication_date>
-      <news:title>Dirham verliest 0,8% tegen de dollar, stabiel tegenover euro</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/dirham-verliest-0-8-tegen-de-dollar-stabiel-tegenover-euro-1796635966157.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/spanje-houdt-marokkaanse-bankrekeningen-in-het-vizier-van-de-fiscus</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T08:37:40.092Z</news:publication_date>
-      <news:title>Spanje houdt Marokkaanse bankrekeningen in het vizier van de fiscus</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/spanje-houdt-marokkaanse-bankrekeningen-in-het-vizier-van-de-fiscus-1796632358273.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/marokko-wordt-de-motor-van-het-vliegverkeer-tussen-noord-afrika-en-europa</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T07:28:34.056Z</news:publication_date>
-      <news:title>Marokko wordt de motor van het vliegverkeer tussen Noord-Afrika en Europa</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/marokko-wordt-de-motor-van-het-vliegverkeer-tussen-noord-afrika-en-europa-1796627011126.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/coa-wil-af-van-weigering-gemeenten-mogen-marokkaanse-asielzoekers-niet-langer-ui</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T07:08:33.271Z</news:publication_date>
-      <news:title>COA wil af van weigering: gemeenten mogen Marokkaanse asielzoekers niet langer uitsluiten</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/coa-wil-af-van-weigering-gemeenten-mogen-marokkaanse-asielzoekers-niet-langer-ui-1796626964382.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/marokkanen-grootste-groep-niet-eu-werknemers-op-de-belgische-arbeidsmarkt</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T06:38:11.819Z</news:publication_date>
-      <news:title>Marokkanen grootste groep niet-EU-werknemers op de Belgische arbeidsmarkt</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/marokkanen-grootste-groep-niet-eu-werknemers-op-de-belgische-arbeidsmarkt-1796625141454.jpg</image:loc></image:image>
   </url>
 </urlset>
