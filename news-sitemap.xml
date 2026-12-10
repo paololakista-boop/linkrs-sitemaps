@@ -3,6 +3,210 @@
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9"
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/rijden-in-spanje-met-een-marokkaans-rijbewijs-wat-klopt-er-van-de-kritiek</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T19:37:50.885Z</news:publication_date>
+      <news:title>Rijden in Spanje met een Marokkaans rijbewijs: wat klopt er van de kritiek?</news:title>
+    </news:news>
+    <image:image><image:loc>https://static.yabiladi.com/files/articles/1c589153ed914a2bd4539aec2c11655420261210190727150.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/marocleaks-vs-zette-marokko-onder-druk-over-mensenrechten-in-de-westelijke-sahar</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T18:38:36.242Z</news:publication_date>
+      <news:title>Marocleaks: VS zette Marokko onder druk over mensenrechten in de Westelijke Sahara</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/marocleaks-vs-zette-marokko-onder-druk-over-mensenrechten-in-de-westelijke-sahar-1796927613794.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/zwitserland-en-marokko-tekenen-akkoord-over-terugkeer-van-migranten</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T17:37:37.108Z</news:publication_date>
+      <news:title>Zwitserland en Marokko tekenen akkoord over terugkeer van migranten</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/zwitserland-en-marokko-tekenen-akkoord-over-terugkeer-van-migranten-1796923954962.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/marokkaanse-postbodes-controleren-aan-huis-of-franse-gepensioneerden-nog-leven</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T16:37:55.778Z</news:publication_date>
+      <news:title>Marokkaanse postbodes controleren aan huis of Franse gepensioneerden nog leven</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/marokkaanse-postbodes-controleren-aan-huis-of-franse-gepensioneerden-nog-leven-1796920373148.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/ramadan-2027-in-marokko-wanneer-begint-het-vasten-en-wanneer-is-het-suikerfeest</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T15:08:15.479Z</news:publication_date>
+      <news:title>Ramadan 2027 in Marokko: wanneer begint het vasten en wanneer is het Suikerfeest?</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/ramadan-2027-in-marokko-wanneer-begint-het-vasten-en-wanneer-is-het-suikerfeest-1796914992846.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/marokko-geeft-tot-2500-dirham-subsidie-voor-satellietinternet-op-het-platteland</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T14:38:12.712Z</news:publication_date>
+      <news:title>Marokko geeft tot 2500 dirham subsidie voor satellietinternet op het platteland</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/marokko-geeft-tot-2500-dirham-subsidie-voor-satellietinternet-op-het-platteland-1796913163297.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/spaanse-politie-verdenkt-marokko-van-rol-in-migratiecrisis-ceuta</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T14:35:13.549Z</news:publication_date>
+      <news:title>Spaanse politie verdenkt Marokko van rol in migratiecrisis Ceuta</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/spaanse-politie-verdenkt-marokko-van-rol-in-migratiecrisis-ceuta-1796913190236.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/geminiden-boven-marokko-dit-weekend-tot-50-vallende-sterren-per-uur</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T13:58:29.576Z</news:publication_date>
+      <news:title>Geminiden boven Marokko: dit weekend tot 50 vallende sterren per uur</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/geminiden-boven-marokko-dit-weekend-tot-50-vallende-sterren-per-uur-1796909606286.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/barcelona-houdt-marokkaanse-ajax-aanvaller-rayane-bounida-in-de-gaten</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T13:38:28.442Z</news:publication_date>
+      <news:title>Barcelona houdt Marokkaanse Ajax-aanvaller Rayane Bounida in de gaten</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/barcelona-houdt-marokkaanse-ajax-aanvaller-rayane-bounida-in-de-gaten-1796909575079.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/paspoort-en-geboorteakte-bij-het-marokkaanse-consulaat-dit-verandert-er</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T12:38:03.651Z</news:publication_date>
+      <news:title>Paspoort en geboorteakte bij het Marokkaanse consulaat: dit verandert er</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/paspoort-en-geboorteakte-bij-het-marokkaanse-consulaat-dit-verandert-er-1796905981385.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/vastgoed-in-marokko-gekocht-zonder-registratie-verjaarde-boetes-vervallen</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T11:59:15.679Z</news:publication_date>
+      <news:title>Vastgoed in Marokko gekocht zonder registratie? Verjaarde boetes vervallen</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/vastgoed-in-marokko-gekocht-zonder-registratie-verjaarde-boetes-vervallen-1796902448306.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/rajab-1448-begint-vrijdag-11-december-in-marokko</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T10:38:26.135Z</news:publication_date>
+      <news:title>Rajab 1448 begint vrijdag 11 december in Marokko</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/rajab-1448-begint-vrijdag-11-december-in-marokko-1796898762899.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/ruim-18-000-marokkanen-vonden-in-2025-via-overheid-werk-in-het-buitenland</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T09:38:01.115Z</news:publication_date>
+      <news:title>Ruim 18.000 Marokkanen vonden in 2025 via overheid werk in het buitenland</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/ruim-18-000-marokkanen-vonden-in-2025-via-overheid-werk-in-het-buitenland-1796895178331.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/portier-van-discotheek-op-mallorca-veroordeeld-voor-weigeren-van-drie-jongeren-o</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T08:58:44.873Z</news:publication_date>
+      <news:title>Portier van discotheek op Mallorca veroordeeld voor weigeren van drie jongeren om Marokkaanse afkomst</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/portier-van-discotheek-op-mallorca-veroordeeld-voor-weigeren-van-drie-jongeren-o-1796891620495.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/marokko-en-turkije-bundelen-krachten-tegen-nieuwe-europese-autoregels</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T08:38:43.945Z</news:publication_date>
+      <news:title>Marokko en Turkije bundelen krachten tegen nieuwe Europese autoregels</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/marokko-en-turkije-bundelen-krachten-tegen-nieuwe-europese-autoregels-1796891577014.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/adelheid-roosen-maakt-in-rabat-theater-met-wijkbewoners-de-rauwe-pracht-die-we-z</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T07:49:15.804Z</news:publication_date>
+      <news:title>Adelheid Roosen maakt in Rabat theater met wijkbewoners: &apos;De rauwe pracht die we zijn&apos;</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/adelheid-roosen-maakt-in-rabat-theater-met-wijkbewoners-de-rauwe-pracht-die-we-z-1796886248666.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/dit-zochten-marokkanen-het-vaakst-op-google-in-2026-wk-examens-en-ai</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T07:09:10.829Z</news:publication_date>
+      <news:title>Dit zochten Marokkanen het vaakst op Google in 2026: WK, examens en AI</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/dit-zochten-marokkanen-het-vaakst-op-google-in-2026-wk-examens-en-ai-1796886162230.jpg</image:loc></image:image>
+  </url>
+  <url>
     <loc>https://www.linkrsmarokko.com/nieuws/marokkaanse-aanvaller-bentaib-maanden-uit-de-roulatie-bij-anderlecht</loc>
     <news:news>
       <news:publication>
@@ -217,209 +421,5 @@
       <news:title>Marokko trekt 200 miljoen dirham uit om wetenschappers uit de diaspora terug te halen</news:title>
     </news:news>
     <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/marokko-trekt-200-miljoen-dirham-uit-om-wetenschappers-uit-de-diaspora-terug-te--1796799800747.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/spanje-levert-verdachte-uit-na-methanolramp-met-twintig-doden-in-marokko</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08T20:01:25.712Z</news:publication_date>
-      <news:title>Spanje levert verdachte uit na methanolramp met twintig doden in Marokko</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/spanje-levert-verdachte-uit-na-methanolramp-met-twintig-doden-in-marokko-1796759783077.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/marokkaanse-kamervoorzitter-touizi-vloekt-tijdens-begrotingsdebat-video-gaat-vir</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08T18:38:10.641Z</news:publication_date>
-      <news:title>Marokkaanse Kamervoorzitter Touizi vloekt tijdens begrotingsdebat, video gaat viraal</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/marokkaanse-kamervoorzitter-touizi-vloekt-tijdens-begrotingsdebat-video-gaat-vir-1796754788132.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/marokkaanse-krijgt-franse-nationaliteit-niet-vanwege-afwijzing-gemengde-huwelijk</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08T17:58:16.204Z</news:publication_date>
-      <news:title>Marokkaanse krijgt Franse nationaliteit niet vanwege afwijzing gemengde huwelijken</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/marokkaanse-krijgt-franse-nationaliteit-niet-vanwege-afwijzing-gemengde-huwelijk-1796751193168.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/eigenaar-city-club-jonathan-harroch-in-eerste-aanleg-tot-negen-jaar-cel-veroorde</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08T17:38:15.365Z</news:publication_date>
-      <news:title>Eigenaar City Club Jonathan Harroch in eerste aanleg tot negen jaar cel veroordeeld</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/eigenaar-city-club-jonathan-harroch-in-eerste-aanleg-tot-negen-jaar-cel-veroorde-1796751151997.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/wanneer-begint-ramadan-2027-in-marokko-dit-zeggen-de-astronomische-berekeningen</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08T15:37:54.230Z</news:publication_date>
-      <news:title>Wanneer begint ramadan 2027 in Marokko? Dit zeggen de astronomische berekeningen</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/wanneer-begint-ramadan-2027-in-marokko-dit-zeggen-de-astronomische-berekeningen-1796743971231.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/china-levert-voor-het-eerst-kerosine-aan-marokko-40-000-ton-onderweg</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08T15:28:53.978Z</news:publication_date>
-      <news:title>China levert voor het eerst kerosine aan Marokko: 40.000 ton onderweg</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/china-levert-voor-het-eerst-kerosine-aan-marokko-40-000-ton-onderweg-1796742203682.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/casablanca-en-tanger-op-nieuwe-cruiseroute-door-westelijke-middellandse-zee</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08T15:08:53.241Z</news:publication_date>
-      <news:title>Casablanca en Tanger op nieuwe cruiseroute door westelijke Middellandse Zee</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/casablanca-en-tanger-op-nieuwe-cruiseroute-door-westelijke-middellandse-zee-1796742161250.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/marokko-verslaat-koeweit-met-6-0-in-oefeninterland-futsal</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08T13:37:46.028Z</news:publication_date>
-      <news:title>Marokko verslaat Koeweit met 6-0 in oefeninterland futsal</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/marokko-verslaat-koeweit-met-6-0-in-oefeninterland-futsal-1796736762875.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/nieuw-made-in-europe-label-dreigt-marokkaanse-auto-industrie-buitenspel-te-zette</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08T12:38:38.269Z</news:publication_date>
-      <news:title>Nieuw &apos;Made in Europe&apos;-label dreigt Marokkaanse auto-industrie buitenspel te zetten</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/nieuw-made-in-europe-label-dreigt-marokkaanse-auto-industrie-buitenspel-te-zette-1796733163181.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/marokko-waarschuwt-spaarders-zo-werken-financiele-oplichters</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08T12:35:39.387Z</news:publication_date>
-      <news:title>Marokko waarschuwt spaarders: zo werken financiële oplichters</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/marokko-waarschuwt-spaarders-zo-werken-financiele-oplichters-1796733216381.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/easyjet-blunder-met-geldig-paspoort-kost-koppel-vakantie-in-marrakech</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08T11:38:11.510Z</news:publication_date>
-      <news:title>EasyJet-blunder met geldig paspoort kost koppel vakantie in Marrakech</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/easyjet-blunder-met-geldig-paspoort-kost-koppel-vakantie-in-marrakech-1796729589158.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/duitse-ambassade-wachttijd-voor-gezinshereniging-in-rabat-loopt-op-tot-21-maande</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08T10:58:38.389Z</news:publication_date>
-      <news:title>Duitse ambassade: wachttijd voor gezinshereniging in Rabat loopt op tot 21 maanden</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/duitse-ambassade-wachttijd-voor-gezinshereniging-in-rabat-loopt-op-tot-21-maande-1796726014039.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/nouhaila-benzina-speelt-tegen-frankrijk-met-hoofddoek-en-weer-barst-het-debat-lo</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08T10:38:37.167Z</news:publication_date>
-      <news:title>Nouhaila Benzina speelt tegen Frankrijk met hoofddoek, en weer barst het debat los</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/nouhaila-benzina-speelt-tegen-frankrijk-met-hoofddoek-en-weer-barst-het-debat-lo-1796725976914.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/marokko-keurt-begroting-2027-goed-smartphones-duurder-steun-voor-huizenbouw-op-h</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08T09:38:12.297Z</news:publication_date>
-      <news:title>Marokko keurt begroting 2027 goed: smartphones duurder, steun voor huizenbouw op het platteland</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/marokko-keurt-begroting-2027-goed-smartphones-duurder-steun-voor-huizenbouw-op-h-1796722358794.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/nomaden-in-zuiden-van-marokko-sporen-vermist-vee-op-via-whatsapp</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08T07:28:23.655Z</news:publication_date>
-      <news:title>Nomaden in zuiden van Marokko sporen vermist vee op via WhatsApp</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/nomaden-in-zuiden-van-marokko-sporen-vermist-vee-op-via-whatsapp-1796713401017.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/schapen-verkopen-buiten-officiele-markten-kan-in-marokko-straks-50-000-dirham-bo</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08T07:08:22.696Z</news:publication_date>
-      <news:title>Schapen verkopen buiten officiële markten kan in Marokko straks 50.000 dirham boete kosten</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/schapen-verkopen-buiten-officiele-markten-kan-in-marokko-straks-50-000-dirham-bo-1796713368098.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/moskee-sevilla-wil-marokkaans-paviljoen-omvormen-tot-islamitisch-centrum</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08T06:58:06.760Z</news:publication_date>
-      <news:title>Moskee Sevilla wil Marokkaans paviljoen omvormen tot islamitisch centrum</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/moskee-sevilla-wil-marokkaans-paviljoen-omvormen-tot-islamitisch-centrum-1796711580720.jpg</image:loc></image:image>
   </url>
 </urlset>
