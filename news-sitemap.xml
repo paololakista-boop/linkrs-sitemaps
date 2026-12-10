@@ -3,6 +3,114 @@
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9"
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/marokkaanse-aanvaller-bentaib-maanden-uit-de-roulatie-bij-anderlecht</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T22:35:22.486Z</news:publication_date>
+      <news:title>Marokkaanse aanvaller Bentaib maanden uit de roulatie bij Anderlecht</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/marokkaanse-aanvaller-bentaib-maanden-uit-de-roulatie-bij-anderlecht-1796855595256.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/geen-discriminatie-bij-kinderopvangtoeslag-voor-turkse-en-marokkaanse-gezinnen-w</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T21:38:38.511Z</news:publication_date>
+      <news:title>Geen discriminatie bij kinderopvangtoeslag voor Turkse en Marokkaanse gezinnen, wel meer controles</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/geen-discriminatie-bij-kinderopvangtoeslag-voor-turkse-en-marokkaanse-gezinnen-w-1796851961878.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/begroting-2027-marokko-lagere-inkomstenbelasting-strengere-regels-voor-bedrijven</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T20:37:38.452Z</news:publication_date>
+      <news:title>Begroting 2027 Marokko: lagere inkomstenbelasting, strengere regels voor bedrijven</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/begroting-2027-marokko-lagere-inkomstenbelasting-strengere-regels-voor-bedrijven-1796848356221.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/spanje-bestudeert-treinverbinding-tussen-andalusie-en-de-geplande-tunnel-naar-ma</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T19:37:45.605Z</news:publication_date>
+      <news:title>Spanje bestudeert treinverbinding tussen Andalusië en de geplande tunnel naar Marokko</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/spanje-bestudeert-treinverbinding-tussen-andalusie-en-de-geplande-tunnel-naar-ma-1796844761768.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/hoe-whatsapp-het-leven-van-nomaden-in-de-marokkaanse-woestijn-verandert</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T17:58:32.649Z</news:publication_date>
+      <news:title>Hoe WhatsApp het leven van nomaden in de Marokkaanse woestijn verandert</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/hoe-whatsapp-het-leven-van-nomaden-in-de-marokkaanse-woestijn-verandert-1796837604589.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/lerares-in-oost-vlaanderen-definitief-ontslagen-om-hoofddoek</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T16:08:25.324Z</news:publication_date>
+      <news:title>Lerares in Oost-Vlaanderen definitief ontslagen om hoofddoek</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/lerares-in-oost-vlaanderen-definitief-ontslagen-om-hoofddoek-1796832203494.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/56-traditionele-marokkaanse-kinderspelletjes-bewaard-in-nieuw-online-archief</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T15:49:51.968Z</news:publication_date>
+      <news:title>56 traditionele Marokkaanse kinderspelletjes bewaard in nieuw online archief</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/56-traditionele-marokkaanse-kinderspelletjes-bewaard-in-nieuw-online-archief-1796828688058.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/marokko-stelt-export-van-tomaten-en-uien-uit-tot-na-de-ramadan</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T15:29:51.185Z</news:publication_date>
+      <news:title>Marokko stelt export van tomaten en uien uit tot na de ramadan</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/marokko-stelt-export-van-tomaten-en-uien-uit-tot-na-de-ramadan-1796828655387.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/niet-kashmir-maar-marokko-inspireerde-de-klassieker-van-led-zeppelin</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T15:09:50.292Z</news:publication_date>
+      <news:title>Niet Kashmir maar Marokko inspireerde de klassieker van Led Zeppelin</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/niet-kashmir-maar-marokko-inspireerde-de-klassieker-van-led-zeppelin-1796828622400.jpg</image:loc></image:image>
+  </url>
+  <url>
     <loc>https://www.linkrsmarokko.com/nieuws/mazraoui-mag-weg-bij-manchester-united-ac-milan-fenerbahce-en-juventus-azen-op-m</loc>
     <news:news>
       <news:publication>
@@ -313,77 +421,5 @@
       <news:title>Moskee Sevilla wil Marokkaans paviljoen omvormen tot islamitisch centrum</news:title>
     </news:news>
     <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/moskee-sevilla-wil-marokkaans-paviljoen-omvormen-tot-islamitisch-centrum-1796711580720.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/marokkaanse-voetbalvrouwen-in-pot-4-bij-loting-wk-2027</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T23:08:10.779Z</news:publication_date>
-      <news:title>Marokkaanse voetbalvrouwen in pot 4 bij loting WK 2027</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/marokkaanse-voetbalvrouwen-in-pot-4-bij-loting-wk-2027-1796684587853.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/aanslag-op-ouderlijk-huis-antwerpse-drugsbaas-troy-in-berchem</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T22:00:38.064Z</news:publication_date>
-      <news:title>Aanslag op ouderlijk huis Antwerpse drugsbaas &apos;Troy&apos; in Berchem</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/aanslag-op-ouderlijk-huis-antwerpse-drugsbaas-troy-in-berchem-1796678134034.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/najib-amhali-brengt-na-vijftien-jaar-eindelijk-zijn-film-skeer-uit</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T21:40:37.356Z</news:publication_date>
-      <news:title>Najib Amhali brengt na vijftien jaar eindelijk zijn film Skeer uit</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/najib-amhali-brengt-na-vijftien-jaar-eindelijk-zijn-film-skeer-uit-1796678096738.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/marokko-scheldt-oude-wegenbelasting-kwijt-voor-oudere-auto-s-betaal-alleen-2026</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T21:20:36.470Z</news:publication_date>
-      <news:title>Marokko scheldt oude wegenbelasting kwijt voor oudere auto&apos;s: &apos;Betaal alleen 2026&apos;</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/marokko-scheldt-oude-wegenbelasting-kwijt-voor-oudere-auto-s-betaal-alleen-2026-1796678060837.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/man-moet-nederland-verlaten-voor-marokko-ook-zonder-dat-de-rechter-het-zo-opschr</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T19:42:56.891Z</news:publication_date>
-      <news:title>Man moet Nederland verlaten voor Marokko, ook zonder dat de rechter het zo opschreef</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/man-moet-nederland-verlaten-voor-marokko-ook-zonder-dat-de-rechter-het-zo-opschr-1796672243991.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/marokkaan-doodgeschoten-aan-grens-met-algerije-algerijnse-media-tonen-lichaam</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T19:39:57.866Z</news:publication_date>
-      <news:title>Marokkaan doodgeschoten aan grens met Algerije, Algerijnse media tonen lichaam</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/marokkaan-doodgeschoten-aan-grens-met-algerije-algerijnse-media-tonen-lichaam-1796672275206.jpg</image:loc></image:image>
   </url>
 </urlset>
