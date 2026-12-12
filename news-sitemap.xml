@@ -3,6 +3,126 @@
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9"
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/marokkaanse-auto-industrie-vreest-uitsluiting-door-nieuwe-eu-regels</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T19:37:48.731Z</news:publication_date>
+      <news:title>Marokkaanse auto-industrie vreest uitsluiting door nieuwe EU-regels</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/marokkaanse-auto-industrie-vreest-uitsluiting-door-nieuwe-eu-regels-1797017566323.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/wk-vrouwenvoetbal-2027-marokko-in-groep-b-met-engeland-colombia-en-denemarken</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T18:38:03.113Z</news:publication_date>
+      <news:title>WK vrouwenvoetbal 2027: Marokko in groep B met Engeland, Colombia en Denemarken</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/wk-vrouwenvoetbal-2027-marokko-in-groep-b-met-engeland-colombia-en-denemarken-1797013981366.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/vastgoedsector-marokko-presenteert-routekaart-2026-2035-focus-op-meer-woningen-e</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T17:58:46.396Z</news:publication_date>
+      <news:title>Vastgoedsector Marokko presenteert routekaart 2026-2035: focus op meer woningen en duidelijkere regels</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/vastgoedsector-marokko-presenteert-routekaart-2026-2035-focus-op-meer-woningen-e-1797010422973.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/franse-kerstboekingen-naar-marokko-stijgen-32-procent-spanje-verliest-terrein</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T17:38:45.590Z</news:publication_date>
+      <news:title>Franse kerstboekingen naar Marokko stijgen 32 procent, Spanje verliest terrein</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/franse-kerstboekingen-naar-marokko-stijgen-32-procent-spanje-verliest-terrein-1797010375308.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/casablanca-celstraf-voor-drie-taxichauffeurs-na-aanval-op-russische-diplomaat</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T15:49:08.609Z</news:publication_date>
+      <news:title>Casablanca: celstraf voor drie taxichauffeurs na aanval op Russische diplomaat</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/casablanca-celstraf-voor-drie-taxichauffeurs-na-aanval-op-russische-diplomaat-1797001444698.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/vox-eist-uitzetting-migranten-zonder-arbeidscontract-in-spaanse-formatie</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T15:29:07.895Z</news:publication_date>
+      <news:title>Vox eist uitzetting migranten zonder arbeidscontract in Spaanse formatie</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/vox-eist-uitzetting-migranten-zonder-arbeidscontract-in-spaanse-formatie-1797001405814.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/rapper-stormy-naar-casablanca-met-wereldtournee-desperado</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T15:09:06.899Z</news:publication_date>
+      <news:title>Rapper Stormy naar Casablanca met wereldtournee &apos;Desperado&apos;</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/rapper-stormy-naar-casablanca-met-wereldtournee-desperado-1797001371378.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/mbappe-en-vinicius-poseren-met-marokkaanse-vlag-na-zege-real-madrid-op-arsenal</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T13:58:27.602Z</news:publication_date>
+      <news:title>Mbappé en Vinícius poseren met Marokkaanse vlag na zege Real Madrid op Arsenal</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/mbappe-en-vinicius-poseren-met-marokkaanse-vlag-na-zege-real-madrid-op-arsenal-1796996002609.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/marokkaans-futsalteam-voor-het-eerst-in-mondiale-top-vijf</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T13:38:26.435Z</news:publication_date>
+      <news:title>Marokkaans futsalteam voor het eerst in mondiale top vijf</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/marokkaans-futsalteam-voor-het-eerst-in-mondiale-top-vijf-1796995956472.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/gadi-eisenkot-eerste-israelische-premier-van-marokkaanse-afkomst</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T12:34:59.433Z</news:publication_date>
+      <news:title>Gadi Eisenkot: eerste Israëlische premier van Marokkaanse afkomst</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/gadi-eisenkot-eerste-israelische-premier-van-marokkaanse-afkomst-1796992372990.jpg</image:loc></image:image>
+  </url>
+  <url>
     <loc>https://www.linkrsmarokko.com/nieuws/prijs-van-schapenvlees-in-marokko-schommelt-na-gerucht-over-afgelast-offerfeest</loc>
     <news:news>
       <news:publication>
@@ -313,137 +433,5 @@
       <news:title>Dit zochten Marokkanen het vaakst op Google in 2026: WK, examens en AI</news:title>
     </news:news>
     <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/dit-zochten-marokkanen-het-vaakst-op-google-in-2026-wk-examens-en-ai-1796886162230.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/marokkaanse-aanvaller-bentaib-maanden-uit-de-roulatie-bij-anderlecht</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09T22:35:22.486Z</news:publication_date>
-      <news:title>Marokkaanse aanvaller Bentaib maanden uit de roulatie bij Anderlecht</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/marokkaanse-aanvaller-bentaib-maanden-uit-de-roulatie-bij-anderlecht-1796855595256.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/geen-discriminatie-bij-kinderopvangtoeslag-voor-turkse-en-marokkaanse-gezinnen-w</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09T21:38:38.511Z</news:publication_date>
-      <news:title>Geen discriminatie bij kinderopvangtoeslag voor Turkse en Marokkaanse gezinnen, wel meer controles</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/geen-discriminatie-bij-kinderopvangtoeslag-voor-turkse-en-marokkaanse-gezinnen-w-1796851961878.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/begroting-2027-marokko-lagere-inkomstenbelasting-strengere-regels-voor-bedrijven</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09T20:37:38.452Z</news:publication_date>
-      <news:title>Begroting 2027 Marokko: lagere inkomstenbelasting, strengere regels voor bedrijven</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/begroting-2027-marokko-lagere-inkomstenbelasting-strengere-regels-voor-bedrijven-1796848356221.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/spanje-bestudeert-treinverbinding-tussen-andalusie-en-de-geplande-tunnel-naar-ma</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09T19:37:45.605Z</news:publication_date>
-      <news:title>Spanje bestudeert treinverbinding tussen Andalusië en de geplande tunnel naar Marokko</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/spanje-bestudeert-treinverbinding-tussen-andalusie-en-de-geplande-tunnel-naar-ma-1796844761768.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/hoe-whatsapp-het-leven-van-nomaden-in-de-marokkaanse-woestijn-verandert</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09T17:58:32.649Z</news:publication_date>
-      <news:title>Hoe WhatsApp het leven van nomaden in de Marokkaanse woestijn verandert</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/hoe-whatsapp-het-leven-van-nomaden-in-de-marokkaanse-woestijn-verandert-1796837604589.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/lerares-in-oost-vlaanderen-definitief-ontslagen-om-hoofddoek</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09T16:08:25.324Z</news:publication_date>
-      <news:title>Lerares in Oost-Vlaanderen definitief ontslagen om hoofddoek</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/lerares-in-oost-vlaanderen-definitief-ontslagen-om-hoofddoek-1796832203494.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/56-traditionele-marokkaanse-kinderspelletjes-bewaard-in-nieuw-online-archief</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09T15:49:51.968Z</news:publication_date>
-      <news:title>56 traditionele Marokkaanse kinderspelletjes bewaard in nieuw online archief</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/56-traditionele-marokkaanse-kinderspelletjes-bewaard-in-nieuw-online-archief-1796828688058.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/marokko-stelt-export-van-tomaten-en-uien-uit-tot-na-de-ramadan</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09T15:29:51.185Z</news:publication_date>
-      <news:title>Marokko stelt export van tomaten en uien uit tot na de ramadan</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/marokko-stelt-export-van-tomaten-en-uien-uit-tot-na-de-ramadan-1796828655387.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/niet-kashmir-maar-marokko-inspireerde-de-klassieker-van-led-zeppelin</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09T15:09:50.292Z</news:publication_date>
-      <news:title>Niet Kashmir maar Marokko inspireerde de klassieker van Led Zeppelin</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/niet-kashmir-maar-marokko-inspireerde-de-klassieker-van-led-zeppelin-1796828622400.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/mazraoui-mag-weg-bij-manchester-united-ac-milan-fenerbahce-en-juventus-azen-op-m</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09T12:58:06.212Z</news:publication_date>
-      <news:title>Mazraoui mag weg bij Manchester United: AC Milan, Fenerbahçe en Juventus azen op Marokkaan</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/mazraoui-mag-weg-bij-manchester-united-ac-milan-fenerbahce-en-juventus-azen-op-m-1796819582630.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/fatima-ezzahra-el-mansouri-in-forbes-lijst-van-100-machtigste-vrouwen-ter-wereld</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09T12:38:05.152Z</news:publication_date>
-      <news:title>Fatima Ezzahra El Mansouri in Forbes-lijst van 100 machtigste vrouwen ter wereld</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/fatima-ezzahra-el-mansouri-in-forbes-lijst-van-100-machtigste-vrouwen-ter-wereld-1796819550720.jpg</image:loc></image:image>
   </url>
 </urlset>
