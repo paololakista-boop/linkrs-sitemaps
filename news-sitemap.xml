@@ -3,6 +3,90 @@
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9"
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/staking-luchtverkeer-belgie-bedreigt-vluchten-naar-marokko-tot-9-januari</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-13T08:34:56.769Z</news:publication_date>
+      <news:title>Staking luchtverkeer België bedreigt vluchten naar Marokko tot 9 januari</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/staking-luchtverkeer-belgie-bedreigt-vluchten-naar-marokko-tot-9-januari-1797150774018.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/watermeloenteelt-in-zagora-slurpt-grondwater-5-miljoen-liter-water-per-hectare</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-13T07:49:06.465Z</news:publication_date>
+      <news:title>Watermeloenteelt in Zagora slurpt grondwater: 5 miljoen liter water per hectare</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/watermeloenteelt-in-zagora-slurpt-grondwater-5-miljoen-liter-water-per-hectare-1797145443050.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/brussel-klaagt-marokkaanse-sardine-exportstop-aan-rabat-beschermt-eigen-bevolkin</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-13T07:29:05.832Z</news:publication_date>
+      <news:title>Brussel klaagt Marokkaanse sardine-exportstop aan, Rabat beschermt eigen bevolking</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/brussel-klaagt-marokkaanse-sardine-exportstop-aan-rabat-beschermt-eigen-bevolkin-1797145399529.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/britse-export-naar-marokko-schiet-omhoog-220-miljoen-pond-in-oktober</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-13T07:09:05.106Z</news:publication_date>
+      <news:title>Britse export naar Marokko schiet omhoog: 220 miljoen pond in oktober</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/britse-export-naar-marokko-schiet-omhoog-220-miljoen-pond-in-oktober-1797145354223.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/mohammed-vi-feliciteert-nieuwe-israelische-premier-eisenkot-en-vraagt-om-bescher</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T23:49:09.785Z</news:publication_date>
+      <news:title>Mohammed VI feliciteert nieuwe Israëlische premier Eisenkot en vraagt om bescherming van Jeruzalem</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/mohammed-vi-feliciteert-nieuwe-israelische-premier-eisenkot-en-vraagt-om-bescher-1797116644828.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/yassir-zabiri-scoort-opnieuw-dertiende-goal-van-het-seizoen-tegen-betis</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T23:29:08.971Z</news:publication_date>
+      <news:title>Yassir Zabiri scoort opnieuw: dertiende goal van het seizoen tegen Betis</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/yassir-zabiri-scoort-opnieuw-dertiende-goal-van-het-seizoen-tegen-betis-1797116603756.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/mazraoui-moest-zijn-ouders-smeken-om-een-laatste-kans-in-het-voetbal</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T23:09:07.877Z</news:publication_date>
+      <news:title>Mazraoui moest zijn ouders smeken om één laatste kans in het voetbal</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/mazraoui-moest-zijn-ouders-smeken-om-een-laatste-kans-in-het-voetbal-1797116578259.jpg</image:loc></image:image>
+  </url>
+  <url>
     <loc>https://www.linkrsmarokko.com/nieuws/pensioen-in-marokko-zorgbijdrage-stijgt-fors-in-2027</loc>
     <news:news>
       <news:publication>
@@ -337,77 +421,5 @@
       <news:title>Zaak Abdelwahab Doukkali: proces om dood zanger uitgesteld tot 24 december</news:title>
     </news:news>
     <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/zaak-abdelwahab-doukkali-proces-om-dood-zanger-uitgesteld-tot-24-december-1796985154669.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/nayef-aguerd-gelooft-in-marseille-hier-wil-ik-een-prijs-pakken</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-11T09:58:03.898Z</news:publication_date>
-      <news:title>Nayef Aguerd gelooft in Marseille: &apos;Hier wil ik een prijs pakken&apos;</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/nayef-aguerd-gelooft-in-marseille-hier-wil-ik-een-prijs-pakken-1796981581598.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/marokkaanse-moeder-wint-spoedprocedure-tegen-franse-staat-na-visumweigering</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-11T09:38:03.137Z</news:publication_date>
-      <news:title>Marokkaanse moeder wint spoedprocedure tegen Franse Staat na visumweigering</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/marokkaanse-moeder-wint-spoedprocedure-tegen-franse-staat-na-visumweigering-1796981555778.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/marokko-telt-36-8-miljoen-inwoners-maar-vrouwen-krijgen-nog-nauwelijks-twee-kind</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-11T07:08:06.882Z</news:publication_date>
-      <news:title>Marokko telt 36,8 miljoen inwoners, maar vrouwen krijgen nog nauwelijks twee kinderen</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/marokko-telt-36-8-miljoen-inwoners-maar-vrouwen-krijgen-nog-nauwelijks-twee-kind-1796972584430.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/marokkaanse-influencer-chekhah-veroordeeld-na-dodelijk-ongeluk-celstraf-omgezet-</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-11T06:58:20.288Z</news:publication_date>
-      <news:title>Marokkaanse influencer Chekhah veroordeeld na dodelijk ongeluk, celstraf omgezet in boete</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/marokkaanse-influencer-chekhah-veroordeeld-na-dodelijk-ongeluk-celstraf-omgezet--1796970796580.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/marokko-verhoogt-minimale-sociale-uitkering-naar-600-dirham-per-maand</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-11T06:38:19.173Z</news:publication_date>
-      <news:title>Marokko verhoogt minimale sociale uitkering naar 600 dirham per maand</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/marokko-verhoogt-minimale-sociale-uitkering-naar-600-dirham-per-maand-1796970766949.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/walid-regragui-naar-rennes-eerste-klus-voor-ex-bondscoach-in-de-ligue-1</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-11T00:57:49.891Z</news:publication_date>
-      <news:title>Walid Regragui naar Rennes: eerste klus voor ex-bondscoach in de Ligue 1</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/walid-regragui-naar-rennes-eerste-klus-voor-ex-bondscoach-in-de-ligue-1-1796950548118.jpg</image:loc></image:image>
   </url>
 </urlset>
