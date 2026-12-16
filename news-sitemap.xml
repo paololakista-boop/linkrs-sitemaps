@@ -3,6 +3,126 @@
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9"
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/janina-ruilde-duitsland-in-voor-marokko-een-nieuw-leven-bij-agadir</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T06:58:47.983Z</news:publication_date>
+      <news:title>Janina ruilde Duitsland in voor Marokko: een nieuw leven bij Agadir</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/janina-ruilde-duitsland-in-voor-marokko-een-nieuw-leven-bij-agadir-1797402824522.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/marokkaanse-auto-export-buiten-europees-made-in-europe-plan-gehouden</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T06:38:47.115Z</news:publication_date>
+      <news:title>Marokkaanse auto-export buiten Europees &apos;Made in Europe&apos;-plan gehouden</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/marokkaanse-auto-export-buiten-europees-made-in-europe-plan-gehouden-1797402784007.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/australie-waarschuwt-reizigers-voor-delen-van-de-marokkaanse-sahara</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T21:35:18.695Z</news:publication_date>
+      <news:title>Australië waarschuwt reizigers voor delen van de Marokkaanse Sahara</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/australie-waarschuwt-reizigers-voor-delen-van-de-marokkaanse-sahara-1797370396261.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/marokkaanse-bergdorpen-populair-voor-eindejaarsvakanties</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T19:38:00.441Z</news:publication_date>
+      <news:title>Marokkaanse bergdorpen populair voor eindejaarsvakanties</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/marokkaanse-bergdorpen-populair-voor-eindejaarsvakanties-1797363177028.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/marokko-ontvangt-meeste-geldoverschrijvingen-van-migranten-uit-de-eu-7-1-miljard</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T18:59:11.409Z</news:publication_date>
+      <news:title>Marokko ontvangt meeste geldoverschrijvingen van migranten uit de EU: 7,1 miljard euro</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/marokko-ontvangt-meeste-geldoverschrijvingen-van-migranten-uit-de-eu-7-1-miljard-1797359647015.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/spanje-bouwt-fors-uit-in-marokkaanse-hotelsector-met-oog-op-wk-2030</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T18:39:09.980Z</news:publication_date>
+      <news:title>Spanje bouwt fors uit in Marokkaanse hotelsector met oog op WK 2030</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/spanje-bouwt-fors-uit-in-marokkaanse-hotelsector-met-oog-op-wk-2030-1797359607705.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/bank-al-maghrib-verwacht-4-3-economische-groei-in-marokko-in-2026</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T17:38:01.583Z</news:publication_date>
+      <news:title>Bank Al-Maghrib verwacht 4,3% economische groei in Marokko in 2026</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/bank-al-maghrib-verwacht-4-3-economische-groei-in-marokko-in-2026-1797355976332.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/marokkaanse-blindenvoetballers-afrikaans-kampioen-en-naar-paralympics-2028</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T15:34:59.210Z</news:publication_date>
+      <news:title>Marokkaanse blindenvoetballers Afrikaans kampioen en naar Paralympics 2028</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/marokkaanse-blindenvoetballers-afrikaans-kampioen-en-naar-paralympics-2028-1797348777085.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/bouaddi-getipt-als-toekomstig-leider-bij-manchester-city</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T15:08:14.972Z</news:publication_date>
+      <news:title>Bouaddi getipt als toekomstig leider bij Manchester City</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/bouaddi-getipt-als-toekomstig-leider-bij-manchester-city-1797346989147.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/stadion-van-rabat-uitgeroepen-tot-mooiste-sportarena-ter-wereld</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T14:37:56.935Z</news:publication_date>
+      <news:title>Stadion van Rabat uitgeroepen tot mooiste sportarena ter wereld</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/stadion-van-rabat-uitgeroepen-tot-mooiste-sportarena-ter-wereld-1797345172237.jpg</image:loc></image:image>
+  </url>
+  <url>
     <loc>https://www.linkrsmarokko.com/nieuws/finale-wk-2030-tebas-geeft-toe-dat-spanje-weinig-kans-maakt-tegen-marokko</loc>
     <news:news>
       <news:publication>
@@ -373,161 +493,5 @@
       <news:title>Vastgoed verkopen in Marokko: vanaf 2027 tot 200.000 dirham belastingvrij</news:title>
     </news:news>
     <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/vastgoed-verkopen-in-marokko-vanaf-2027-tot-200-000-dirham-belastingvrij-1797231777186.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/youssef-ismaili-betaalde-1700-euro-voor-smokkel-naar-europa-nu-is-hij-marokkaans</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T06:38:08.161Z</news:publication_date>
-      <news:title>Youssef Ismaïli betaalde 1700 euro voor smokkel naar Europa, nu is hij Marokkaans mountainbikekampioen</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/youssef-ismaili-betaalde-1700-euro-voor-smokkel-naar-europa-nu-is-hij-marokkaans-1797229941862.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/pape-thiaw-blijft-bij-aftocht-tegen-marokko-ze-wilden-mij-demoniseren</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T00:09:53.617Z</news:publication_date>
-      <news:title>Pape Thiaw blijft bij aftocht tegen Marokko: &apos;Ze wilden mij demoniseren&apos;</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/pape-thiaw-blijft-bij-aftocht-tegen-marokko-ze-wilden-mij-demoniseren-1797204285428.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/hoe-marokko-de-kostuums-van-de-dune-films-inspireerde</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-13T23:48:48.879Z</news:publication_date>
-      <news:title>Hoe Marokko de kostuums van de Dune-films inspireerde</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/hoe-marokko-de-kostuums-van-de-dune-films-inspireerde-1797203025199.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/spanje-eist-ruim-45-000-euro-ziekenhuiskosten-van-polisario-leider-brahim-ghali</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-13T23:29:47.893Z</news:publication_date>
-      <news:title>Spanje eist ruim 45.000 euro ziekenhuiskosten van Polisario-leider Brahim Ghali</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/spanje-eist-ruim-45-000-euro-ziekenhuiskosten-van-polisario-leider-brahim-ghali-1797204181455.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/marokko-onderzoekt-dumping-van-spaanse-tomatensaus-exporteurs-hebben-tot-18-dece</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-13T23:28:48.274Z</news:publication_date>
-      <news:title>Marokko onderzoekt dumping van Spaanse tomatensaus: exporteurs hebben tot 18 december</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/marokko-onderzoekt-dumping-van-spaanse-tomatensaus-exporteurs-hebben-tot-18-dece-1797202981444.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/oussama-targhalline-valt-uit-tegen-groningen-met-enkelblessure</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-13T23:26:52.887Z</news:publication_date>
-      <news:title>Oussama Targhalline valt uit tegen Groningen met enkelblessure</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/oussama-targhalline-valt-uit-tegen-groningen-met-enkelblessure-1797204241288.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/polisario-leider-brahim-ghali-voor-de-rechter-om-onbetaalde-ziekenhuisrekening-v</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-13T23:08:47.501Z</news:publication_date>
-      <news:title>Polisario-leider Brahim Ghali voor de rechter om onbetaalde ziekenhuisrekening van 45.000 euro in Spanje</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/polisario-leider-brahim-ghali-voor-de-rechter-om-onbetaalde-ziekenhuisrekening-v-1797202948574.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/automarkt-marokko-stevent-af-op-record-chinese-merken-verdubbelen</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-13T22:58:23.351Z</news:publication_date>
-      <news:title>Automarkt Marokko stevent af op record: Chinese merken verdubbelen</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/automarkt-marokko-stevent-af-op-record-chinese-merken-verdubbelen-1797201200260.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/kaartjes-wk-vrouwen-2027-zo-kom-je-aan-tickets-voor-de-wedstrijden-van-marokko</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-13T22:38:22.200Z</news:publication_date>
-      <news:title>Kaartjes WK vrouwen 2027: zo kom je aan tickets voor de wedstrijden van Marokko</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/kaartjes-wk-vrouwen-2027-zo-kom-je-aan-tickets-voor-de-wedstrijden-van-marokko-1797201153831.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/tanger-krijgt-stadstrein-voor-wk-2030-elke-vier-minuten-een-rit</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-13T20:38:19.555Z</news:publication_date>
-      <news:title>Tanger krijgt stadstrein voor WK 2030, elke vier minuten een rit</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/tanger-krijgt-stadstrein-voor-wk-2030-elke-vier-minuten-een-rit-1797193965945.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/marokko-trekt-zich-terug-uit-race-om-afrika-cup-2028-en-kiest-voor-wk-2030</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-13T20:35:20.408Z</news:publication_date>
-      <news:title>Marokko trekt zich terug uit race om Afrika Cup 2028 en kiest voor WK 2030</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/marokko-trekt-zich-terug-uit-race-om-afrika-cup-2028-en-kiest-voor-wk-2030-1797193997528.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/stuttgart-vraagt-40-miljoen-euro-voor-marokkaan-el-khannouss-newcastle-aast-op-m</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-13T15:49:32.391Z</news:publication_date>
-      <news:title>Stuttgart vraagt 40 miljoen euro voor Marokkaan El Khannouss, Newcastle aast op middenvelder</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/stuttgart-vraagt-40-miljoen-euro-voor-marokkaan-el-khannouss-newcastle-aast-op-m-1797174264167.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/betaalbaar-wonen-in-marokko-fiscale-voordelen-brachten-woningen-maar-de-kwalitei</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-13T15:29:31.415Z</news:publication_date>
-      <news:title>Betaalbaar wonen in Marokko: fiscale voordelen brachten woningen, maar de kwaliteit leed eronder</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/betaalbaar-wonen-in-marokko-fiscale-voordelen-brachten-woningen-maar-de-kwalitei-1797174244642.jpg</image:loc></image:image>
   </url>
 </urlset>
