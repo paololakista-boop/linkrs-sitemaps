@@ -3,6 +3,150 @@
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9"
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/homofoob-aangevallen-in-ceuta-toch-zelf-in-de-cel-marokkaanse-asielzoekers-voor-</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T17:59:11.044Z</news:publication_date>
+      <news:title>Homofoob aangevallen in Ceuta, toch zelf in de cel: Marokkaanse asielzoekers voor de rechter</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/homofoob-aangevallen-in-ceuta-toch-zelf-in-de-cel-marokkaanse-asielzoekers-voor--1797442447960.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/ramadan-2027-begint-op-8-februari-in-frankrijk-aldus-de-cfcm</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T17:39:09.992Z</news:publication_date>
+      <news:title>Ramadan 2027 begint op 8 februari in Frankrijk, aldus de CFCM</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/ramadan-2027-begint-op-8-februari-in-frankrijk-aldus-de-cfcm-1797442390687.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/marokkaanse-landarbeiders-in-sicilie-uitgebuit-voor-3-30-euro-per-uur-verdachte-</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T15:58:36.851Z</news:publication_date>
+      <news:title>Marokkaanse landarbeiders in Sicilië uitgebuit voor 3,30 euro per uur, verdachte opgepakt</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/marokkaanse-landarbeiders-in-sicilie-uitgebuit-voor-3-30-euro-per-uur-verdachte--1797435212500.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/marokko-verhoogt-minimumpensioen-naar-1-700-dirham-weduwen-krijgen-volledig-pens</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T15:50:12.228Z</news:publication_date>
+      <news:title>Marokko verhoogt minimumpensioen naar 1.700 dirham, weduwen krijgen volledig pensioen</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/marokko-verhoogt-minimumpensioen-naar-1-700-dirham-weduwen-krijgen-volledig-pens-1797433501704.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/dochter-van-marokkaanse-migrante-hoort-bij-beste-rechtenstudenten-van-amerikaans</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T15:38:34.949Z</news:publication_date>
+      <news:title>Dochter van Marokkaanse migrante hoort bij beste rechtenstudenten van Amerikaanse universiteit</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/dochter-van-marokkaanse-migrante-hoort-bij-beste-rechtenstudenten-van-amerikaans-1797435172136.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/marokko-biedt-drie-extra-stadions-aan-voor-wk-2030-nu-spanje-worstelt</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T14:59:02.027Z</news:publication_date>
+      <news:title>Marokko biedt drie extra stadions aan voor WK 2030 nu Spanje worstelt</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/marokko-biedt-drie-extra-stadions-aan-voor-wk-2030-nu-spanje-worstelt-1797431635826.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/marokko-loopt-tot-2049-mogelijk-2-1-miljoen-inwoners-mis-door-emigratie</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T12:38:07.453Z</news:publication_date>
+      <news:title>Marokko loopt tot 2049 mogelijk 2,1 miljoen inwoners mis door emigratie</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/marokko-loopt-tot-2049-mogelijk-2-1-miljoen-inwoners-mis-door-emigratie-1797424385333.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/spanje-onderzoekt-dood-van-21-jarige-marokkaan-na-politiekogel</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T11:38:42.530Z</news:publication_date>
+      <news:title>Spanje onderzoekt dood van 21-jarige Marokkaan na politiekogel</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/spanje-onderzoekt-dood-van-21-jarige-marokkaan-na-politiekogel-1797420782205.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/hakimi-met-psg-tegen-mamelodi-sundowns-in-finale-intercontinentale-beker-hoe-laa</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T11:35:43.778Z</news:publication_date>
+      <news:title>Hakimi met PSG tegen Mamelodi Sundowns in finale Intercontinentale Beker: hoe laat en waar kijken?</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/hakimi-met-psg-tegen-mamelodi-sundowns-in-finale-intercontinentale-beker-hoe-laa-1797420819647.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/wisselkoers-euro-dirham-wat-je-dirham-waard-is-op-woensdag-16-december</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T10:58:53.443Z</news:publication_date>
+      <news:title>Wisselkoers euro-dirham: wat je dirham waard is op woensdag 16 december</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/wisselkoers-euro-dirham-wat-je-dirham-waard-is-op-woensdag-16-december-1797417230404.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/marokko-komt-tot-3-5-miljoen-schapen-tekort-voor-het-offerfeest-van-2027</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T10:38:52.593Z</news:publication_date>
+      <news:title>Marokko komt tot 3,5 miljoen schapen tekort voor het Offerfeest van 2027</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/marokko-komt-tot-3-5-miljoen-schapen-tekort-voor-het-offerfeest-van-2027-1797417198498.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/operatie-marhaba-nieuwe-bootverbindingen-met-europa-in-de-maak</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T09:33:59.837Z</news:publication_date>
+      <news:title>Operatie Marhaba: nieuwe bootverbindingen met Europa in de maak</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/operatie-marhaba-nieuwe-bootverbindingen-met-europa-in-de-maak-1797413337422.jpg</image:loc></image:image>
+  </url>
+  <url>
     <loc>https://www.linkrsmarokko.com/nieuws/janina-ruilde-duitsland-in-voor-marokko-een-nieuw-leven-bij-agadir</loc>
     <news:news>
       <news:publication>
@@ -289,209 +433,5 @@
       <news:title>Raja Casablanca-supporter overleden na val uit bus in Luanda</news:title>
     </news:news>
     <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/raja-casablanca-supporter-overleden-na-val-uit-bus-in-luanda-1797273178155.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/marokko-verhoogt-directe-steun-naar-1-000-dirham-voor-vier-miljoen-gezinnen</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T17:58:41.117Z</news:publication_date>
-      <news:title>Marokko verhoogt directe steun naar 1.000 dirham voor vier miljoen gezinnen</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/marokko-verhoogt-directe-steun-naar-1-000-dirham-voor-vier-miljoen-gezinnen-1797269618251.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/marokko-wil-hypotheek-mogelijk-maken-op-woning-die-nog-in-aanbouw-is</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T17:38:40.251Z</news:publication_date>
-      <news:title>Marokko wil hypotheek mogelijk maken op woning die nog in aanbouw is</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/marokko-wil-hypotheek-mogelijk-maken-op-woning-die-nog-in-aanbouw-is-1797269587066.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/kleuterleidsters-in-marokko-staken-donderdag-tegen-loonsverhoging-van-500-dirham</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T16:35:00.457Z</news:publication_date>
-      <news:title>Kleuterleidsters in Marokko staken donderdag tegen loonsverhoging van 500 dirham</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/kleuterleidsters-in-marokko-staken-donderdag-tegen-loonsverhoging-van-500-dirham-1797265977725.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/goedkoop-naar-marokko-voor-de-feestdagen-maar-de-terugvlucht-kost-een-veelvoud</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T15:35:50.321Z</news:publication_date>
-      <news:title>Goedkoop naar Marokko voor de feestdagen, maar de terugvlucht kost een veelvoud</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/goedkoop-naar-marokko-voor-de-feestdagen-maar-de-terugvlucht-kost-een-veelvoud-1797262395054.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/gadi-eisenkot-van-marokkaanse-afkomst-wordt-premier-van-israel-mohammed-vi-felic</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T15:08:24.328Z</news:publication_date>
-      <news:title>Gadi Eisenkot, van Marokkaanse afkomst, wordt premier van Israël: Mohammed VI feliciteert hem</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/gadi-eisenkot-van-marokkaanse-afkomst-wordt-premier-van-israel-mohammed-vi-felic-1797260602173.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/yassir-zabiri-scoort-opnieuw-13e-liga-goal-brengt-hem-naar-derde-plek-topscorers</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T14:38:37.196Z</news:publication_date>
-      <news:title>Yassir Zabiri scoort opnieuw: 13e Liga-goal brengt hem naar derde plek topscorers</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/yassir-zabiri-scoort-opnieuw-13e-liga-goal-brengt-hem-naar-derde-plek-topscorers-1797258778149.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/moussa-gholam-wereldkampioen-eerste-marokkaan-met-wba-titel-bij-het-supervederge</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T14:35:38.488Z</news:publication_date>
-      <news:title>Moussa Gholam wereldkampioen: eerste Marokkaan met WBA-titel bij het supervedergewicht</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/moussa-gholam-wereldkampioen-eerste-marokkaan-met-wba-titel-bij-het-supervederge-1797258814752.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/nieuwe-toegangsweg-haven-van-sete-zo-rijd-je-straks-naar-je-veerboot-naar-marokk</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T13:58:24.633Z</news:publication_date>
-      <news:title>Nieuwe toegangsweg haven van Sète: zo rijd je straks naar je veerboot naar Marokko</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/nieuwe-toegangsweg-haven-van-sete-zo-rijd-je-straks-naar-je-veerboot-naar-marokk-1797255201206.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/al-omrane-expo-in-parijs-marokkaanse-diaspora-kan-er-terecht-voor-woonhulp-18-20</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T13:38:23.786Z</news:publication_date>
-      <news:title>Al Omrane Expo in Parijs: Marokkaanse diaspora kan er terecht voor woonhulp (18-20 december)</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/al-omrane-expo-in-parijs-marokkaanse-diaspora-kan-er-terecht-voor-woonhulp-18-20-1797255164039.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/piramidefraude-in-marokko-hoe-the-untamed-morocco-mensen-een-droom-verkocht</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T12:38:31.509Z</news:publication_date>
-      <news:title>Piramidefraude in Marokko: hoe The Untamed Morocco mensen een droom verkocht</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/piramidefraude-in-marokko-hoe-the-untamed-morocco-mensen-een-droom-verkocht-1797251580342.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/walid-regragui-wordt-nieuwe-trainer-van-het-franse-rennes</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T12:35:32.421Z</news:publication_date>
-      <news:title>Walid Regragui wordt nieuwe trainer van het Franse Rennes</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/walid-regragui-wordt-nieuwe-trainer-van-het-franse-rennes-1797251609721.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/marokkaanse-nederlanders-verdienen-gemiddeld-33-000-euro-per-jaar</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T11:37:51.946Z</news:publication_date>
-      <news:title>Marokkaanse Nederlanders verdienen gemiddeld 33.000 euro per jaar</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/marokkaanse-nederlanders-verdienen-gemiddeld-33-000-euro-per-jaar-1797247970412.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/marokkaans-mobiel-consulaat-strijkt-neer-in-ciudad-real-voor-landgenoten-in-span</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T10:58:16.871Z</news:publication_date>
-      <news:title>Marokkaans mobiel consulaat strijkt neer in Ciudad Real voor landgenoten in Spanje</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/marokkaans-mobiel-consulaat-strijkt-neer-in-ciudad-real-voor-landgenoten-in-span-1797244393496.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/nederlandse-politie-geregeld-te-gast-bij-marokkaanse-staatsfeesten</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T10:38:15.942Z</news:publication_date>
-      <news:title>Nederlandse politie geregeld te gast bij Marokkaanse staatsfeesten</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/nederlandse-politie-geregeld-te-gast-bij-marokkaanse-staatsfeesten-1797244361889.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/rapper-stormy-schrijft-geschiedenis-18-000-toeschouwers-in-twee-avonden-in-casab</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T09:37:41.547Z</news:publication_date>
-      <news:title>Rapper Stormy schrijft geschiedenis: 18.000 toeschouwers in twee avonden in Casablanca</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/rapper-stormy-schrijft-geschiedenis-18-000-toeschouwers-in-twee-avonden-in-casab-1797240759495.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/australisch-oliebedrijf-wil-olie-uit-marokko-via-haven-nador-west-med-naar-spanj</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T07:28:43.244Z</news:publication_date>
-      <news:title>Australisch oliebedrijf wil olie uit Marokko via haven Nador West Med naar Spanje vervoeren</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/australisch-oliebedrijf-wil-olie-uit-marokko-via-haven-nador-west-med-naar-spanj-1797231820197.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/vastgoed-verkopen-in-marokko-vanaf-2027-tot-200-000-dirham-belastingvrij</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T07:08:42.494Z</news:publication_date>
-      <news:title>Vastgoed verkopen in Marokko: vanaf 2027 tot 200.000 dirham belastingvrij</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/vastgoed-verkopen-in-marokko-vanaf-2027-tot-200-000-dirham-belastingvrij-1797231777186.jpg</image:loc></image:image>
   </url>
 </urlset>
