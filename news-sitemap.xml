@@ -3,6 +3,90 @@
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9"
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/offerfeest-2027-in-marokko-regering-wacht-beslissing-koning-af-tekort-van-3-milj</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T17:37:59.450Z</news:publication_date>
+      <news:title>Offerfeest 2027 in Marokko: regering wacht beslissing koning af, tekort van 3 miljoen schapen</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/offerfeest-2027-in-marokko-regering-wacht-beslissing-koning-af-tekort-van-3-milj-1797528777078.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/randa-maroufi-krijgt-30-000-euro-van-prins-albert-voor-film-over-haar-poetsende-</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T16:39:01.969Z</news:publication_date>
+      <news:title>Randa Maroufi krijgt 30.000 euro van prins Albert voor film over haar poetsende moeder</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/randa-maroufi-krijgt-30-000-euro-van-prins-albert-voor-film-over-haar-poetsende--1797525206599.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/toestel-royal-air-maroc-botst-met-qatari-vliegtuig-op-luchthaven-errachidia</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T16:36:03.279Z</news:publication_date>
+      <news:title>Toestel Royal Air Maroc botst met Qatari-vliegtuig op luchthaven Errachidia</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/toestel-royal-air-maroc-botst-met-qatari-vliegtuig-op-luchthaven-errachidia-1797525239013.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/yassir-zabiri-in-beeld-bij-tottenham-newcastle-en-everton-na-sterk-laliga-seizoe</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T15:13:46.599Z</news:publication_date>
+      <news:title>Yassir Zabiri in beeld bij Tottenham, Newcastle en Everton na sterk LaLiga-seizoen</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/yassir-zabiri-in-beeld-bij-tottenham-newcastle-en-everton-na-sterk-laliga-seizoe-1797518922751.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/agadir-trekt-ruim-6-miljoen-overnachtingen-voor-de-feestdagen</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T15:08:52.294Z</news:publication_date>
+      <news:title>Agadir trekt ruim 6 miljoen overnachtingen vóór de feestdagen</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/agadir-trekt-ruim-6-miljoen-overnachtingen-voor-de-feestdagen-1797519829976.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/cas-houdt-afrika-cup-titel-bij-senegal-bezwaar-marokko-afgewezen</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T14:53:44.704Z</news:publication_date>
+      <news:title>CAS houdt Afrika Cup-titel bij Senegal: bezwaar Marokko afgewezen</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/cas-houdt-afrika-cup-titel-bij-senegal-bezwaar-marokko-afgewezen-1797518856410.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/spaanse-vox-onder-onderzoek-van-europees-parket-wegens-vermoede-eu-fraude</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T14:39:23.623Z</news:publication_date>
+      <news:title>Spaanse Vox onder onderzoek van Europees parket wegens vermoede EU-fraude</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/spaanse-vox-onder-onderzoek-van-europees-parket-wegens-vermoede-eu-fraude-1797518060917.jpg</image:loc></image:image>
+  </url>
+  <url>
     <loc>https://www.linkrsmarokko.com/nieuws/marokkaanse-nederlanders-die-hier-geboren-zijn-staan-er-economisch-sterker-voor</loc>
     <news:news>
       <news:publication>
@@ -313,101 +397,5 @@
       <news:title>Marokkaanse bergdorpen populair voor eindejaarsvakanties</news:title>
     </news:news>
     <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/marokkaanse-bergdorpen-populair-voor-eindejaarsvakanties-1797363177028.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/marokko-ontvangt-meeste-geldoverschrijvingen-van-migranten-uit-de-eu-7-1-miljard</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T18:59:11.409Z</news:publication_date>
-      <news:title>Marokko ontvangt meeste geldoverschrijvingen van migranten uit de EU: 7,1 miljard euro</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/marokko-ontvangt-meeste-geldoverschrijvingen-van-migranten-uit-de-eu-7-1-miljard-1797359647015.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/spanje-bouwt-fors-uit-in-marokkaanse-hotelsector-met-oog-op-wk-2030</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T18:39:09.980Z</news:publication_date>
-      <news:title>Spanje bouwt fors uit in Marokkaanse hotelsector met oog op WK 2030</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/spanje-bouwt-fors-uit-in-marokkaanse-hotelsector-met-oog-op-wk-2030-1797359607705.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/bank-al-maghrib-verwacht-4-3-economische-groei-in-marokko-in-2026</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T17:38:01.583Z</news:publication_date>
-      <news:title>Bank Al-Maghrib verwacht 4,3% economische groei in Marokko in 2026</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/bank-al-maghrib-verwacht-4-3-economische-groei-in-marokko-in-2026-1797355976332.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/marokkaanse-blindenvoetballers-afrikaans-kampioen-en-naar-paralympics-2028</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T15:34:59.210Z</news:publication_date>
-      <news:title>Marokkaanse blindenvoetballers Afrikaans kampioen en naar Paralympics 2028</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/marokkaanse-blindenvoetballers-afrikaans-kampioen-en-naar-paralympics-2028-1797348777085.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/bouaddi-getipt-als-toekomstig-leider-bij-manchester-city</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T15:08:14.972Z</news:publication_date>
-      <news:title>Bouaddi getipt als toekomstig leider bij Manchester City</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/bouaddi-getipt-als-toekomstig-leider-bij-manchester-city-1797346989147.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/stadion-van-rabat-uitgeroepen-tot-mooiste-sportarena-ter-wereld</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T14:37:56.935Z</news:publication_date>
-      <news:title>Stadion van Rabat uitgeroepen tot mooiste sportarena ter wereld</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/stadion-van-rabat-uitgeroepen-tot-mooiste-sportarena-ter-wereld-1797345172237.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/finale-wk-2030-tebas-geeft-toe-dat-spanje-weinig-kans-maakt-tegen-marokko</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T13:58:51.613Z</news:publication_date>
-      <news:title>Finale WK 2030: Tebas geeft toe dat Spanje weinig kans maakt tegen Marokko</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/finale-wk-2030-tebas-geeft-toe-dat-spanje-weinig-kans-maakt-tegen-marokko-1797341627229.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/schapen-voor-offerfeest-import-kan-tekort-van-3-miljoen-dieren-niet-opvangen</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T13:38:50.235Z</news:publication_date>
-      <news:title>Schapen voor Offerfeest: import kan tekort van 3 miljoen dieren niet opvangen</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/schapen-voor-offerfeest-import-kan-tekort-van-3-miljoen-dieren-niet-opvangen-1797341586982.jpg</image:loc></image:image>
   </url>
 </urlset>
