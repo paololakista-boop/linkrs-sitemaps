@@ -3,6 +3,42 @@
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9"
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/topfunctie-in-marokko-voor-oud-kabinetschef-brusselse-ps-er-zorgt-voor-ophef-in-</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T20:38:04.934Z</news:publication_date>
+      <news:title>Topfunctie in Marokko voor oud-kabinetschef Brusselse PS&apos;er zorgt voor ophef in België</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/topfunctie-in-marokko-voor-oud-kabinetschef-brusselse-ps-er-zorgt-voor-ophef-in--1797453182667.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/hakimi-en-psg-winnen-intercontinentale-beker-en-sluiten-2026-in-stijl-af</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T19:35:36.327Z</news:publication_date>
+      <news:title>Hakimi en PSG winnen Intercontinentale Beker en sluiten 2026 in stijl af</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/hakimi-en-psg-winnen-intercontinentale-beker-en-sluiten-2026-in-stijl-af-1797449573210.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/marokkaan-bijna-zes-maanden-vastgehouden-in-nederland-rechter-wijst-verzoek-af</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T18:38:46.423Z</news:publication_date>
+      <news:title>Marokkaan bijna zes maanden vastgehouden in Nederland, rechter wijst verzoek af</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/marokkaan-bijna-zes-maanden-vastgehouden-in-nederland-rechter-wijst-verzoek-af-1797446024506.jpg</image:loc></image:image>
+  </url>
+  <url>
     <loc>https://www.linkrsmarokko.com/nieuws/homofoob-aangevallen-in-ceuta-toch-zelf-in-de-cel-marokkaanse-asielzoekers-voor-</loc>
     <news:news>
       <news:publication>
@@ -409,29 +445,5 @@
       <news:title>Zineb Bentahila wordt eerste ambassadeur van Marokko in Israël</news:title>
     </news:news>
     <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/zineb-bentahila-wordt-eerste-ambassadeur-van-marokko-in-israel-1797294813301.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/weduwe-in-marokko-betaalt-147-euro-een-dag-te-laat-en-verliest-zaak-tegen-de-svb</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T19:37:56.365Z</news:publication_date>
-      <news:title>Weduwe in Marokko betaalt 147 euro één dag te laat en verliest zaak tegen de SVB</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/weduwe-in-marokko-betaalt-147-euro-een-dag-te-laat-en-verliest-zaak-tegen-de-svb-1797276774495.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/raja-casablanca-supporter-overleden-na-val-uit-bus-in-luanda</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T18:35:02.089Z</news:publication_date>
-      <news:title>Raja Casablanca-supporter overleden na val uit bus in Luanda</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/raja-casablanca-supporter-overleden-na-val-uit-bus-in-luanda-1797273178155.jpg</image:loc></image:image>
   </url>
 </urlset>
