@@ -434,16 +434,4 @@
     </news:news>
     <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/marokko-dreigt-met-tekort-van-3-5-miljoen-schapen-voor-offerfeest-1797316356978.jpg</image:loc></image:image>
   </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/zineb-bentahila-wordt-eerste-ambassadeur-van-marokko-in-israel</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T00:35:36.954Z</news:publication_date>
-      <news:title>Zineb Bentahila wordt eerste ambassadeur van Marokko in Israël</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/zineb-bentahila-wordt-eerste-ambassadeur-van-marokko-in-israel-1797294813301.jpg</image:loc></image:image>
-  </url>
 </urlset>
