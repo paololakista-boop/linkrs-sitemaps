@@ -3,6 +3,42 @@
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9"
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/tanger-lonkt-naar-luxehotelketens-vijfsterrenresorts-van-kaap-spartel-tot-malaba</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-18T07:28:33.019Z</news:publication_date>
+      <news:title>Tanger lonkt naar luxehotelketens: vijfsterrenresorts van Kaap Spartel tot Malabata</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/tanger-lonkt-naar-luxehotelketens-vijfsterrenresorts-van-kaap-spartel-tot-malaba-1797577410451.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/tanger-med-krijgt-grotere-rol-in-wereldwijd-containervervoer-na-herschikking-gem</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-18T07:08:32.225Z</news:publication_date>
+      <news:title>Tanger Med krijgt grotere rol in wereldwijd containervervoer na herschikking Gemini-alliantie</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/tanger-med-krijgt-grotere-rol-in-wereldwijd-containervervoer-na-herschikking-gem-1797577366932.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/wk-2030-marokko-biedt-drie-extra-stadions-aan-terwijl-spanje-twijfelt</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-18T06:25:22.135Z</news:publication_date>
+      <news:title>WK 2030: Marokko biedt drie extra stadions aan terwijl Spanje twijfelt</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/wk-2030-marokko-biedt-drie-extra-stadions-aan-terwijl-spanje-twijfelt-1797574818965.jpg</image:loc></image:image>
+  </url>
+  <url>
     <loc>https://www.linkrsmarokko.com/nieuws/marokkaan-abdeljabbar-el-manira-kiest-mee-wie-de-nobelprijs-geneeskunde-krijgt</loc>
     <news:news>
       <news:publication>
@@ -385,41 +421,5 @@
       <news:title>Marokko komt tot 3,5 miljoen schapen tekort voor het Offerfeest van 2027</news:title>
     </news:news>
     <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/marokko-komt-tot-3-5-miljoen-schapen-tekort-voor-het-offerfeest-van-2027-1797417198498.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/operatie-marhaba-nieuwe-bootverbindingen-met-europa-in-de-maak</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T09:33:59.837Z</news:publication_date>
-      <news:title>Operatie Marhaba: nieuwe bootverbindingen met Europa in de maak</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/operatie-marhaba-nieuwe-bootverbindingen-met-europa-in-de-maak-1797413337422.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/janina-ruilde-duitsland-in-voor-marokko-een-nieuw-leven-bij-agadir</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T06:58:47.983Z</news:publication_date>
-      <news:title>Janina ruilde Duitsland in voor Marokko: een nieuw leven bij Agadir</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/janina-ruilde-duitsland-in-voor-marokko-een-nieuw-leven-bij-agadir-1797402824522.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/marokkaanse-auto-export-buiten-europees-made-in-europe-plan-gehouden</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T06:38:47.115Z</news:publication_date>
-      <news:title>Marokkaanse auto-export buiten Europees &apos;Made in Europe&apos;-plan gehouden</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/marokkaanse-auto-export-buiten-europees-made-in-europe-plan-gehouden-1797402784007.jpg</image:loc></image:image>
   </url>
 </urlset>
