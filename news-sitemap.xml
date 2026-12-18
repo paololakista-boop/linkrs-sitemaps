@@ -3,6 +3,90 @@
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9"
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/marokkaans-om-lanceert-platform-khadamat-gerechtelijke-documenten-online-ook-van</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-18T15:50:38.377Z</news:publication_date>
+      <news:title>Marokkaans OM lanceert platform Khadamat: gerechtelijke documenten online, ook vanuit het buitenland</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/marokkaans-om-lanceert-platform-khadamat-gerechtelijke-documenten-online-ook-van-1797606333217.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/londen-verdrievoudigt-bijna-quotum-voor-marokkaanse-tomaten</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-18T15:30:37.387Z</news:publication_date>
+      <news:title>Londen verdrievoudigt bijna quotum voor Marokkaanse tomaten</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/londen-verdrievoudigt-bijna-quotum-voor-marokkaanse-tomaten-1797606300438.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/rusland-weigert-marokkaanse-clementines-na-vondst-schadelijke-fruitvlieg</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-18T15:10:36.218Z</news:publication_date>
+      <news:title>Rusland weigert Marokkaanse clementines na vondst schadelijke fruitvlieg</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/rusland-weigert-marokkaanse-clementines-na-vondst-schadelijke-fruitvlieg-1797606256680.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/marokko-mikt-op-21-8-miljoen-toeristen-in-2027-en-breidt-vliegaanbod-uit</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-18T12:37:59.648Z</news:publication_date>
+      <news:title>Marokko mikt op 21,8 miljoen toeristen in 2027 en breidt vliegaanbod uit</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/marokko-mikt-op-21-8-miljoen-toeristen-in-2027-en-breidt-vliegaanbod-uit-1797597175226.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/nieuwe-eu-bankregel-bedreigt-geldoverboekingen-naar-marokko-niet</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-18T11:59:21.839Z</news:publication_date>
+      <news:title>Nieuwe EU-bankregel bedreigt geldoverboekingen naar Marokko niet</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/nieuwe-eu-bankregel-bedreigt-geldoverboekingen-naar-marokko-niet-1797593654056.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/teruggekeerde-marokkaan-krijgt-15-dagen-om-terras-van-zijn-cafe-te-slopen</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-18T10:58:59.451Z</news:publication_date>
+      <news:title>Teruggekeerde Marokkaan krijgt 15 dagen om terras van zijn café te slopen</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/teruggekeerde-marokkaan-krijgt-15-dagen-om-terras-van-zijn-cafe-te-slopen-1797590035659.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/auto-registreren-in-marokko-vanaf-januari-kan-een-dirham-duizenden-dirham-schele</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-18T10:38:58.298Z</news:publication_date>
+      <news:title>Auto registreren in Marokko: vanaf januari kan één dirham duizenden dirham schelen</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/auto-registreren-in-marokko-vanaf-januari-kan-een-dirham-duizenden-dirham-schele-1797589991353.jpg</image:loc></image:image>
+  </url>
+  <url>
     <loc>https://www.linkrsmarokko.com/nieuws/tanger-lonkt-naar-luxehotelketens-vijfsterrenresorts-van-kaap-spartel-tot-malaba</loc>
     <news:news>
       <news:publication>
@@ -313,113 +397,5 @@
       <news:title>Ramadan 2027 begint op 8 februari in Frankrijk, aldus de CFCM</news:title>
     </news:news>
     <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/ramadan-2027-begint-op-8-februari-in-frankrijk-aldus-de-cfcm-1797442390687.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/marokkaanse-landarbeiders-in-sicilie-uitgebuit-voor-3-30-euro-per-uur-verdachte-</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T15:58:36.851Z</news:publication_date>
-      <news:title>Marokkaanse landarbeiders in Sicilië uitgebuit voor 3,30 euro per uur, verdachte opgepakt</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/marokkaanse-landarbeiders-in-sicilie-uitgebuit-voor-3-30-euro-per-uur-verdachte--1797435212500.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/marokko-verhoogt-minimumpensioen-naar-1-700-dirham-weduwen-krijgen-volledig-pens</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T15:50:12.228Z</news:publication_date>
-      <news:title>Marokko verhoogt minimumpensioen naar 1.700 dirham, weduwen krijgen volledig pensioen</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/marokko-verhoogt-minimumpensioen-naar-1-700-dirham-weduwen-krijgen-volledig-pens-1797433501704.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/dochter-van-marokkaanse-migrante-hoort-bij-beste-rechtenstudenten-van-amerikaans</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T15:38:34.949Z</news:publication_date>
-      <news:title>Dochter van Marokkaanse migrante hoort bij beste rechtenstudenten van Amerikaanse universiteit</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/dochter-van-marokkaanse-migrante-hoort-bij-beste-rechtenstudenten-van-amerikaans-1797435172136.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/marokko-biedt-drie-extra-stadions-aan-voor-wk-2030-nu-spanje-worstelt</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T14:59:02.027Z</news:publication_date>
-      <news:title>Marokko biedt drie extra stadions aan voor WK 2030 nu Spanje worstelt</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/marokko-biedt-drie-extra-stadions-aan-voor-wk-2030-nu-spanje-worstelt-1797431635826.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/marokko-loopt-tot-2049-mogelijk-2-1-miljoen-inwoners-mis-door-emigratie</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T12:38:07.453Z</news:publication_date>
-      <news:title>Marokko loopt tot 2049 mogelijk 2,1 miljoen inwoners mis door emigratie</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/marokko-loopt-tot-2049-mogelijk-2-1-miljoen-inwoners-mis-door-emigratie-1797424385333.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/spanje-onderzoekt-dood-van-21-jarige-marokkaan-na-politiekogel</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T11:38:42.530Z</news:publication_date>
-      <news:title>Spanje onderzoekt dood van 21-jarige Marokkaan na politiekogel</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/spanje-onderzoekt-dood-van-21-jarige-marokkaan-na-politiekogel-1797420782205.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/hakimi-met-psg-tegen-mamelodi-sundowns-in-finale-intercontinentale-beker-hoe-laa</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T11:35:43.778Z</news:publication_date>
-      <news:title>Hakimi met PSG tegen Mamelodi Sundowns in finale Intercontinentale Beker: hoe laat en waar kijken?</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/hakimi-met-psg-tegen-mamelodi-sundowns-in-finale-intercontinentale-beker-hoe-laa-1797420819647.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/wisselkoers-euro-dirham-wat-je-dirham-waard-is-op-woensdag-16-december</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T10:58:53.443Z</news:publication_date>
-      <news:title>Wisselkoers euro-dirham: wat je dirham waard is op woensdag 16 december</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/wisselkoers-euro-dirham-wat-je-dirham-waard-is-op-woensdag-16-december-1797417230404.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/marokko-komt-tot-3-5-miljoen-schapen-tekort-voor-het-offerfeest-van-2027</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T10:38:52.593Z</news:publication_date>
-      <news:title>Marokko komt tot 3,5 miljoen schapen tekort voor het Offerfeest van 2027</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/marokko-komt-tot-3-5-miljoen-schapen-tekort-voor-het-offerfeest-van-2027-1797417198498.jpg</image:loc></image:image>
   </url>
 </urlset>
