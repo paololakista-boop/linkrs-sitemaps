@@ -3,6 +3,30 @@
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9"
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/marokko-schorst-kinderchirurg-die-gewond-kind-in-tetouan-weigerde</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-18T22:35:18.802Z</news:publication_date>
+      <news:title>Marokko schorst kinderchirurg die gewond kind in Tetouan weigerde</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/marokko-schorst-kinderchirurg-die-gewond-kind-in-tetouan-weigerde-1797633196981.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/gadi-eisenkot-eerste-israelische-premier-van-marokkaanse-afkomst-wil-mohammed-vi</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-18T21:36:24.598Z</news:publication_date>
+      <news:title>Gadi Eisenkot: eerste Israëlische premier van Marokkaanse afkomst wil Mohammed VI ontmoeten</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/gadi-eisenkot-eerste-israelische-premier-van-marokkaanse-afkomst-wil-mohammed-vi-1797629662442.jpg</image:loc></image:image>
+  </url>
+  <url>
     <loc>https://www.linkrsmarokko.com/nieuws/soukaina-bennani-uit-hoboken-hoe-een-reis-naar-marokko-haar-op-de-vlaamse-tv-bra</loc>
     <news:news>
       <news:publication>
