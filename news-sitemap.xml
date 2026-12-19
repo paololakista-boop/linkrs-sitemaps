@@ -494,28 +494,4 @@
     </news:news>
     <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/weeralarm-golven-tot-7-meter-verwacht-aan-marokkaanse-atlantische-kust-1797546803681.jpg</image:loc></image:image>
   </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/marokkanen-grootste-groep-buitenlandse-werknemers-in-spanje-ruim-458-000</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-17T20:27:52.806Z</news:publication_date>
-      <news:title>Marokkanen grootste groep buitenlandse werknemers in Spanje: ruim 458.000</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/marokkanen-grootste-groep-buitenlandse-werknemers-in-spanje-ruim-458-000-1797538969491.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/marokkaan-in-griekenland-veroordeeld-tot-16-keer-levenslang-na-dodelijke-bootram</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-17T19:35:37.506Z</news:publication_date>
-      <news:title>Marokkaan in Griekenland veroordeeld tot 16 keer levenslang na dodelijke bootramp bij Chios</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/marokkaan-in-griekenland-veroordeeld-tot-16-keer-levenslang-na-dodelijke-bootram-1797536013830.jpg</image:loc></image:image>
-  </url>
 </urlset>
