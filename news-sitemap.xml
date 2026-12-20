@@ -3,6 +3,54 @@
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9"
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/fatima-ezzahra-el-mansouri-wordt-eerste-vrouwelijke-regeringsleider-van-marokko</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-20T21:34:56.739Z</news:publication_date>
+      <news:title>Fatima Ezzahra el Mansouri wordt eerste vrouwelijke regeringsleider van Marokko</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/fatima-ezzahra-el-mansouri-wordt-eerste-vrouwelijke-regeringsleider-van-marokko-1797802374595.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/82-jarige-marokkaanse-dreigt-frankrijk-te-moeten-verlaten-na-bijna-65-jaar</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-20T19:38:38.506Z</news:publication_date>
+      <news:title>82-jarige Marokkaanse dreigt Frankrijk te moeten verlaten na bijna 65 jaar</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/82-jarige-marokkaanse-dreigt-frankrijk-te-moeten-verlaten-na-bijna-65-jaar-1797795213192.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/benkirane-verzet-zich-tegen-afschaffen-offerritueel-offerfeest</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-20T18:59:37.929Z</news:publication_date>
+      <news:title>Benkirane verzet zich tegen afschaffen offerritueel Offerfeest</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/benkirane-verzet-zich-tegen-afschaffen-offerritueel-offerfeest-1797791674304.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/burgemeester-in-italie-weigert-marokkaanse-de-nationaliteit-ze-spreekt-onvoldoen</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-20T18:39:37.103Z</news:publication_date>
+      <news:title>Burgemeester in Italië weigert Marokkaanse de nationaliteit: &apos;Ze spreekt onvoldoende Italiaans&apos;</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/burgemeester-in-italie-weigert-marokkaanse-de-nationaliteit-ze-spreekt-onvoldoen-1797791643151.jpg</image:loc></image:image>
+  </url>
+  <url>
     <loc>https://www.linkrsmarokko.com/nieuws/marokkaanse-gezinnen-krimpen-kerngezin-nu-bijna-driekwart-van-de-huishoudens</loc>
     <news:news>
       <news:publication>
@@ -445,65 +493,5 @@
       <news:title>Marokko schorst kinderchirurg die gewond kind in Tetouan weigerde</news:title>
     </news:news>
     <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/marokko-schorst-kinderchirurg-die-gewond-kind-in-tetouan-weigerde-1797633196981.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/gadi-eisenkot-eerste-israelische-premier-van-marokkaanse-afkomst-wil-mohammed-vi</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-18T21:36:24.598Z</news:publication_date>
-      <news:title>Gadi Eisenkot: eerste Israëlische premier van Marokkaanse afkomst wil Mohammed VI ontmoeten</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/gadi-eisenkot-eerste-israelische-premier-van-marokkaanse-afkomst-wil-mohammed-vi-1797629662442.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/soukaina-bennani-uit-hoboken-hoe-een-reis-naar-marokko-haar-op-de-vlaamse-tv-bra</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-18T20:38:02.951Z</news:publication_date>
-      <news:title>Soukaïna Bennani uit Hoboken: hoe een reis naar Marokko haar op de Vlaamse tv bracht</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/soukaina-bennani-uit-hoboken-hoe-een-reis-naar-marokko-haar-op-de-vlaamse-tv-bra-1797625981250.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/marokkaans-cafe-in-new-york-gered-door-virale-video-en-inzamelingsactie</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-18T19:39:27.868Z</news:publication_date>
-      <news:title>Marokkaans café in New York gered door virale video en inzamelingsactie</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/marokkaans-cafe-in-new-york-gered-door-virale-video-en-inzamelingsactie-1797622465357.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/zeventienjarige-in-den-haag-klaagt-drie-agenten-aan-na-wk-rellen-rond-marokko-ne</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-18T18:39:05.362Z</news:publication_date>
-      <news:title>Zeventienjarige in Den Haag klaagt drie agenten aan na WK-rellen rond Marokko-Nederland</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/zeventienjarige-in-den-haag-klaagt-drie-agenten-aan-na-wk-rellen-rond-marokko-ne-1797618820452.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/al-ahly-raja-raja-casablanca-traint-in-cairo-voor-topduel-zondag</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-18T18:36:06.197Z</news:publication_date>
-      <news:title>Al Ahly-Raja: Raja Casablanca traint in Caïro voor topduel zondag</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/al-ahly-raja-raja-casablanca-traint-in-cairo-voor-topduel-zondag-1797618842533.jpg</image:loc></image:image>
   </url>
 </urlset>
