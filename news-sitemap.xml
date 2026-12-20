@@ -3,6 +3,66 @@
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9"
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/marokkaanse-gezinnen-krimpen-kerngezin-nu-bijna-driekwart-van-de-huishoudens</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-20T17:38:26.054Z</news:publication_date>
+      <news:title>Marokkaanse gezinnen krimpen: kerngezin nu bijna driekwart van de huishoudens</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/marokkaanse-gezinnen-krimpen-kerngezin-nu-bijna-driekwart-van-de-huishoudens-1797788003865.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/spaanse-ambassade-waarschuwt-tegen-illegale-oversteek-naar-spanje</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-20T14:45:54.547Z</news:publication_date>
+      <news:title>Spaanse ambassade waarschuwt tegen illegale oversteek naar Spanje</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/spaanse-ambassade-waarschuwt-tegen-illegale-oversteek-naar-spanje-1797777651843.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/stellantis-legt-19-fabrieken-stil-productie-hapert-begin-2027-wereldwijd</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-20T14:25:09.207Z</news:publication_date>
+      <news:title>Stellantis legt 19 fabrieken stil: productie hapert begin 2027 wereldwijd</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/stellantis-legt-19-fabrieken-stil-productie-hapert-begin-2027-wereldwijd-1797775205812.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/club-med-bouwt-luxeresort-bij-essaouira-opening-eind-2029</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-20T14:05:08.401Z</news:publication_date>
+      <news:title>Club Med bouwt luxeresort bij Essaouira: opening eind 2029</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/club-med-bouwt-luxeresort-bij-essaouira-opening-eind-2029-1797775159947.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/haagse-jongen-17-doet-aangifte-tegen-agenten-na-wk-duel-nederland-marokko</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-20T13:38:11.479Z</news:publication_date>
+      <news:title>Haagse jongen (17) doet aangifte tegen agenten na WK-duel Nederland-Marokko</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/haagse-jongen-17-doet-aangifte-tegen-agenten-na-wk-duel-nederland-marokko-1797773588833.jpg</image:loc></image:image>
+  </url>
+  <url>
     <loc>https://www.linkrsmarokko.com/nieuws/op-haar-vijfde-ontmoette-ze-in-marokko-de-amerikaanse-die-haar-zou-adopteren</loc>
     <news:news>
       <news:publication>
@@ -445,77 +505,5 @@
       <news:title>Al Ahly-Raja: Raja Casablanca traint in Caïro voor topduel zondag</news:title>
     </news:news>
     <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/al-ahly-raja-raja-casablanca-traint-in-cairo-voor-topduel-zondag-1797618842533.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/catalonie-beboet-drie-makelaars-voor-discriminatie-van-marokkaanse-huurders</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-18T17:38:17.721Z</news:publication_date>
-      <news:title>Catalonië beboet drie makelaars voor discriminatie van Marokkaanse huurders</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/catalonie-beboet-drie-makelaars-voor-discriminatie-van-marokkaanse-huurders-1797615194631.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/van-casablanca-naar-de-top-catherine-macgregor-leidt-energiereus-engie</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-18T16:59:53.853Z</news:publication_date>
-      <news:title>Van Casablanca naar de top: Catherine MacGregor leidt energiereus Engie</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/van-casablanca-naar-de-top-catherine-macgregor-leidt-energiereus-engie-1797611690239.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/ali-maamar-koos-voor-marokko-een-puur-sportieve-beslissing</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-18T16:39:52.701Z</news:publication_date>
-      <news:title>Ali Maamar koos voor Marokko: &quot;Een puur sportieve beslissing&quot;</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/ali-maamar-koos-voor-marokko-een-puur-sportieve-beslissing-1797611654951.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/marokkaans-om-lanceert-platform-khadamat-gerechtelijke-documenten-online-ook-van</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-18T15:50:38.377Z</news:publication_date>
-      <news:title>Marokkaans OM lanceert platform Khadamat: gerechtelijke documenten online, ook vanuit het buitenland</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/marokkaans-om-lanceert-platform-khadamat-gerechtelijke-documenten-online-ook-van-1797606333217.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/londen-verdrievoudigt-bijna-quotum-voor-marokkaanse-tomaten</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-18T15:30:37.387Z</news:publication_date>
-      <news:title>Londen verdrievoudigt bijna quotum voor Marokkaanse tomaten</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/londen-verdrievoudigt-bijna-quotum-voor-marokkaanse-tomaten-1797606300438.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/rusland-weigert-marokkaanse-clementines-na-vondst-schadelijke-fruitvlieg</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-18T15:10:36.218Z</news:publication_date>
-      <news:title>Rusland weigert Marokkaanse clementines na vondst schadelijke fruitvlieg</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/rusland-weigert-marokkaanse-clementines-na-vondst-schadelijke-fruitvlieg-1797606256680.jpg</image:loc></image:image>
   </url>
 </urlset>
