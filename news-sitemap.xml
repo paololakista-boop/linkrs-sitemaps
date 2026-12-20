@@ -3,6 +3,30 @@
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9"
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/veerboot-gnv-atlas-na-36-jaar-gesloopt-op-strand-in-turkije</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-20T05:35:12.025Z</news:publication_date>
+      <news:title>Veerboot GNV Atlas na 36 jaar gesloopt op strand in Turkije</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/veerboot-gnv-atlas-na-36-jaar-gesloopt-op-strand-in-turkije-1797744790002.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/said-k-opgepakt-in-rabat-voor-aansturen-aanval-overasselt</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-20T01:35:21.188Z</news:publication_date>
+      <news:title>Said K. opgepakt in Rabat voor aansturen aanval Overasselt</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/said-k-opgepakt-in-rabat-voor-aansturen-aanval-overasselt-1797730399034.jpg</image:loc></image:image>
+  </url>
+  <url>
     <loc>https://www.linkrsmarokko.com/nieuws/marokko-mikt-op-21-8-miljoen-toeristen-in-2027</loc>
     <news:news>
       <news:publication>
@@ -457,17 +481,5 @@
       <news:title>Tanger Med krijgt grotere rol in wereldwijd containervervoer na herschikking Gemini-alliantie</news:title>
     </news:news>
     <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/tanger-med-krijgt-grotere-rol-in-wereldwijd-containervervoer-na-herschikking-gem-1797577366932.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/wk-2030-marokko-biedt-drie-extra-stadions-aan-terwijl-spanje-twijfelt</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-18T06:25:22.135Z</news:publication_date>
-      <news:title>WK 2030: Marokko biedt drie extra stadions aan terwijl Spanje twijfelt</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/wk-2030-marokko-biedt-drie-extra-stadions-aan-terwijl-spanje-twijfelt-1797574818965.jpg</image:loc></image:image>
   </url>
 </urlset>
