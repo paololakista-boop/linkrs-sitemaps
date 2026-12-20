@@ -470,28 +470,4 @@
     </news:news>
     <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/wk-2030-marokko-biedt-drie-extra-stadions-aan-terwijl-spanje-twijfelt-1797574818965.jpg</image:loc></image:image>
   </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/marokkaan-abdeljabbar-el-manira-kiest-mee-wie-de-nobelprijs-geneeskunde-krijgt</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-17T22:44:18.832Z</news:publication_date>
-      <news:title>Marokkaan Abdeljabbar El Manira kiest mee wie de Nobelprijs Geneeskunde krijgt</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/marokkaan-abdeljabbar-el-manira-kiest-mee-wie-de-nobelprijs-geneeskunde-krijgt-1797547156070.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/weeralarm-golven-tot-7-meter-verwacht-aan-marokkaanse-atlantische-kust</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-17T22:35:30.303Z</news:publication_date>
-      <news:title>Weeralarm: golven tot 7 meter verwacht aan Marokkaanse Atlantische kust</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/weeralarm-golven-tot-7-meter-verwacht-aan-marokkaanse-atlantische-kust-1797546803681.jpg</image:loc></image:image>
-  </url>
 </urlset>
