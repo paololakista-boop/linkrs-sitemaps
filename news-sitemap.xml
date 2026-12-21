@@ -3,6 +3,42 @@
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9"
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/nederlanders-en-marokkaan-riskeren-7-jaar-cel-voor-marteling-en-babyontvoering-i</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21T07:08:45.102Z</news:publication_date>
+      <news:title>Nederlanders en Marokkaan riskeren 7 jaar cel voor marteling en babyontvoering in Ardooie</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/nederlanders-en-marokkaan-riskeren-7-jaar-cel-voor-marteling-en-babyontvoering-i-1797836623107.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/nederlandse-rechter-kind-mag-achternaam-van-moeder-houden-ondanks-marokkaanse-va</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21T06:58:57.194Z</news:publication_date>
+      <news:title>Nederlandse rechter: kind mag achternaam van moeder houden ondanks Marokkaanse vader</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/nederlandse-rechter-kind-mag-achternaam-van-moeder-houden-ondanks-marokkaanse-va-1797834833764.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/van-mijnwerkerszonen-tot-belgische-bestuurders-de-tweede-generatie-marokkanen-aa</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21T06:38:55.986Z</news:publication_date>
+      <news:title>Van mijnwerkerszonen tot Belgische bestuurders: de tweede generatie Marokkanen aan de macht</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/van-mijnwerkerszonen-tot-belgische-bestuurders-de-tweede-generatie-marokkanen-aa-1797834799721.jpg</image:loc></image:image>
+  </url>
+  <url>
     <loc>https://www.linkrsmarokko.com/nieuws/marokkaanse-vrouw-41-dood-gevonden-in-italie-justitie-start-onderzoek</loc>
     <news:news>
       <news:publication>
@@ -433,65 +469,5 @@
       <news:title>Spaanse PP-senator: beleid tegenover Marokko gaat radicaal veranderen</news:title>
     </news:news>
     <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/spaanse-pp-senator-beleid-tegenover-marokko-gaat-radicaal-veranderen-1797672833854.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/jonge-marokkaanse-ontwerpers-maken-petten-van-kaftanstof-en-vallen-op-bij-vogue-</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-19T08:38:39.151Z</news:publication_date>
-      <news:title>Jonge Marokkaanse ontwerpers maken petten van kaftanstof en vallen op bij Vogue Italia</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/jonge-marokkaanse-ontwerpers-maken-petten-van-kaftanstof-en-vallen-op-bij-vogue--1797669189605.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/marokkaanse-vrouw-35-doodgeschoten-voor-haar-werk-bij-chicago</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-19T08:35:39.829Z</news:publication_date>
-      <news:title>Marokkaanse vrouw (35) doodgeschoten voor haar werk bij Chicago</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/marokkaanse-vrouw-35-doodgeschoten-voor-haar-werk-bij-chicago-1797669216423.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/veel-marokkaanse-ouderen-in-nederland-voelen-zich-eenzaam-ondanks-familie-dichtb</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-19T07:28:46.674Z</news:publication_date>
-      <news:title>Veel Marokkaanse ouderen in Nederland voelen zich eenzaam, ondanks familie dichtbij</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/veel-marokkaanse-ouderen-in-nederland-voelen-zich-eenzaam-ondanks-familie-dichtb-1797663823985.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/londen-opent-markt-voor-marokkaanse-tomaten-en-clementines</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-19T07:08:45.987Z</news:publication_date>
-      <news:title>Londen opent markt voor Marokkaanse tomaten en clementines</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/londen-opent-markt-voor-marokkaanse-tomaten-en-clementines-1797663781802.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/van-alan-tot-rayan-hoe-beelden-van-stervende-kinderen-de-wereld-raken</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-19T06:59:05.847Z</news:publication_date>
-      <news:title>Van Alan tot Rayan: hoe beelden van stervende kinderen de wereld raken</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/van-alan-tot-rayan-hoe-beelden-van-stervende-kinderen-de-wereld-raken-1797662038738.jpg</image:loc></image:image>
   </url>
 </urlset>
