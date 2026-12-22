@@ -3,6 +3,54 @@
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9"
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/abde-nu-meest-waardevolle-speler-van-real-betis-50-miljoen-euro</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-22T19:38:58.471Z</news:publication_date>
+      <news:title>Abde nu meest waardevolle speler van Real Betis: 50 miljoen euro</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/abde-nu-meest-waardevolle-speler-van-real-betis-50-miljoen-euro-1797968036122.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/marokkaanse-studenten-in-het-vk-nog-negen-dagen-voor-zes-extra-maanden-verblijf</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-22T18:57:01.443Z</news:publication_date>
+      <news:title>Marokkaanse studenten in het VK: nog negen dagen voor zes extra maanden verblijf</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/marokkaanse-studenten-in-het-vk-nog-negen-dagen-voor-zes-extra-maanden-verblijf-1797965699498.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/luchthaven-casablanca-verwerkt-voor-het-eerst-12-miljoen-reizigers-in-een-jaar</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-22T18:39:28.271Z</news:publication_date>
+      <news:title>Luchthaven Casablanca verwerkt voor het eerst 12 miljoen reizigers in één jaar</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/luchthaven-casablanca-verwerkt-voor-het-eerst-12-miljoen-reizigers-in-een-jaar-1797964427619.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/thailand-wil-visumvrij-reizen-voor-marokkanen-weer-invoeren</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-22T17:38:59.830Z</news:publication_date>
+      <news:title>Thailand wil visumvrij reizen voor Marokkanen weer invoeren</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/thailand-wil-visumvrij-reizen-voor-marokkanen-weer-invoeren-1797960833659.jpg</image:loc></image:image>
+  </url>
+  <url>
     <loc>https://www.linkrsmarokko.com/nieuws/summerville-na-gemiste-penalty-tegen-marokko-een-realitycheck</loc>
     <news:news>
       <news:publication>
@@ -409,65 +457,5 @@
       <news:title>Marokkaanse vrouw (41) dood gevonden in Italië, justitie start onderzoek</news:title>
     </news:news>
     <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/marokkaanse-vrouw-41-dood-gevonden-in-italie-justitie-start-onderzoek-1797816781373.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/fatima-ezzahra-el-mansouri-wordt-eerste-vrouwelijke-regeringsleider-van-marokko</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-20T21:34:56.739Z</news:publication_date>
-      <news:title>Fatima Ezzahra el Mansouri wordt eerste vrouwelijke regeringsleider van Marokko</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/fatima-ezzahra-el-mansouri-wordt-eerste-vrouwelijke-regeringsleider-van-marokko-1797802374595.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/82-jarige-marokkaanse-dreigt-frankrijk-te-moeten-verlaten-na-bijna-65-jaar</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-20T19:38:38.506Z</news:publication_date>
-      <news:title>82-jarige Marokkaanse dreigt Frankrijk te moeten verlaten na bijna 65 jaar</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/82-jarige-marokkaanse-dreigt-frankrijk-te-moeten-verlaten-na-bijna-65-jaar-1797795213192.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/benkirane-verzet-zich-tegen-afschaffen-offerritueel-offerfeest</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-20T18:59:37.929Z</news:publication_date>
-      <news:title>Benkirane verzet zich tegen afschaffen offerritueel Offerfeest</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/benkirane-verzet-zich-tegen-afschaffen-offerritueel-offerfeest-1797791674304.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/burgemeester-in-italie-weigert-marokkaanse-de-nationaliteit-ze-spreekt-onvoldoen</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-20T18:39:37.103Z</news:publication_date>
-      <news:title>Burgemeester in Italië weigert Marokkaanse de nationaliteit: &apos;Ze spreekt onvoldoende Italiaans&apos;</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/burgemeester-in-italie-weigert-marokkaanse-de-nationaliteit-ze-spreekt-onvoldoen-1797791643151.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/marokkaanse-gezinnen-krimpen-kerngezin-nu-bijna-driekwart-van-de-huishoudens</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-20T17:38:26.054Z</news:publication_date>
-      <news:title>Marokkaanse gezinnen krimpen: kerngezin nu bijna driekwart van de huishoudens</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/marokkaanse-gezinnen-krimpen-kerngezin-nu-bijna-driekwart-van-de-huishoudens-1797788003865.jpg</image:loc></image:image>
   </url>
 </urlset>
