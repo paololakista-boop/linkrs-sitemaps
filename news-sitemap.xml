@@ -3,6 +3,54 @@
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9"
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/na-38-jaar-in-spanje-slaapt-said-op-karton-en-durft-niet-terug-naar-marokko</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-22T08:58:50.092Z</news:publication_date>
+      <news:title>Na 38 jaar in Spanje slaapt Saïd op karton en durft niet terug naar Marokko</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/na-38-jaar-in-spanje-slaapt-said-op-karton-en-durft-niet-terug-naar-marokko-1797928427351.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/vrachtverkeer-tanger-med-algeciras-stevent-af-op-half-miljoen-trucks-per-jaar</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-22T08:38:49.150Z</news:publication_date>
+      <news:title>Vrachtverkeer Tanger Med-Algeciras stevent af op half miljoen trucks per jaar</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/vrachtverkeer-tanger-med-algeciras-stevent-af-op-half-miljoen-trucks-per-jaar-1797928394683.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/koning-mohammed-vi-onverwacht-naar-zuid-korea-een-dag-na-kritiek-op-marokkaanse-</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-22T07:30:13.151Z</news:publication_date>
+      <news:title>Koning Mohammed VI onverwacht naar Zuid-Korea, een dag na kritiek op Marokkaanse zorg</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/koning-mohammed-vi-onverwacht-naar-zuid-korea-een-dag-na-kritiek-op-marokkaanse--1797923070329.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/marokko-kijkt-naar-indiaas-betaalsysteem-upi-voor-instant-betalingen</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-22T07:10:11.854Z</news:publication_date>
+      <news:title>Marokko kijkt naar Indiaas betaalsysteem UPI voor instant betalingen</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/marokko-kijkt-naar-indiaas-betaalsysteem-upi-voor-instant-betalingen-1797923020562.jpg</image:loc></image:image>
+  </url>
+  <url>
     <loc>https://www.linkrsmarokko.com/nieuws/spanje-betaalt-terugkeer-van-kwetsbare-migranten-vanuit-marokko</loc>
     <news:news>
       <news:publication>
@@ -385,77 +433,5 @@
       <news:title>Tarik Khbabez definitief wereldkampioen: protest Touchassie afgewezen</news:title>
     </news:news>
     <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/tarik-khbabez-definitief-wereldkampioen-protest-touchassie-afgewezen-1797759169245.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/marokko-bouwt-acht-nieuwe-stuwdammen-af-in-2027-plus-megaproject-voor-watertrans</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-20T08:38:59.401Z</news:publication_date>
-      <news:title>Marokko bouwt acht nieuwe stuwdammen af in 2027, plus megaproject voor watertransport</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/marokko-bouwt-acht-nieuwe-stuwdammen-af-in-2027-plus-megaproject-voor-watertrans-1797755635996.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/aow-omhoog-vanaf-januari-marokkaanse-gepensioneerden-in-nederland-krijgen-meer</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-20T08:35:58.575Z</news:publication_date>
-      <news:title>AOW omhoog vanaf januari: Marokkaanse gepensioneerden in Nederland krijgen meer</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/aow-omhoog-vanaf-januari-marokkaanse-gepensioneerden-in-nederland-krijgen-meer-1797755596477.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/marokkaanse-hind-zemmama-bedwingt-alle-zeven-toppen-van-de-wereld</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-20T07:09:13.256Z</news:publication_date>
-      <news:title>Marokkaanse Hind Zemmama bedwingt alle Zeven Toppen van de wereld</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/marokkaanse-hind-zemmama-bedwingt-alle-zeven-toppen-van-de-wereld-1797750219899.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/marokko-importeert-veel-minder-levende-runderen-uit-europa-frankrijk-nu-grootste</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-20T06:58:57.152Z</news:publication_date>
-      <news:title>Marokko importeert veel minder levende runderen uit Europa, Frankrijk nu grootste leverancier</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/marokko-importeert-veel-minder-levende-runderen-uit-europa-frankrijk-nu-grootste-1797748432869.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/nederlands-pensioenfonds-vindt-verdwenen-gepensioneerden-terug-in-rabat</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-20T06:38:55.754Z</news:publication_date>
-      <news:title>Nederlands pensioenfonds vindt verdwenen gepensioneerden terug in Rabat</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/nederlands-pensioenfonds-vindt-verdwenen-gepensioneerden-terug-in-rabat-1797748401624.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/veerboot-gnv-atlas-na-36-jaar-gesloopt-op-strand-in-turkije</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-20T05:35:12.025Z</news:publication_date>
-      <news:title>Veerboot GNV Atlas na 36 jaar gesloopt op strand in Turkije</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/veerboot-gnv-atlas-na-36-jaar-gesloopt-op-strand-in-turkije-1797744790002.jpg</image:loc></image:image>
   </url>
 </urlset>
