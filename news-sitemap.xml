@@ -3,6 +3,54 @@
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9"
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/marokko-als-winterbestemming-tijdens-de-feestdagen-zon-lage-prijzen-en-korte-vlu</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T08:38:20.196Z</news:publication_date>
+      <news:title>Marokko als winterbestemming tijdens de feestdagen: zon, lage prijzen en korte vluchten</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/marokko-als-winterbestemming-tijdens-de-feestdagen-zon-lage-prijzen-en-korte-vlu-1798014798884.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/steeds-meer-marokkaanse-vrouwen-proberen-zwemmend-ceuta-te-bereiken-blijkt-uit-s</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T07:08:21.534Z</news:publication_date>
+      <news:title>Steeds meer Marokkaanse vrouwen proberen zwemmend Ceuta te bereiken, blijkt uit studie</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/steeds-meer-marokkaanse-vrouwen-proberen-zwemmend-ceuta-te-bereiken-blijkt-uit-s-1798009399867.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/meer-marokkanen-geweigerd-aan-schengengrens-bijna-een-verdubbeling</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T06:58:52.677Z</news:publication_date>
+      <news:title>Meer Marokkanen geweigerd aan Schengengrens: bijna een verdubbeling</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/meer-marokkanen-geweigerd-aan-schengengrens-bijna-een-verdubbeling-1798007629987.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/marokkaanse-vader-verrast-kinderen-en-ouders-bij-rotterdamse-hockeyclub-met-taji</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T06:38:51.786Z</news:publication_date>
+      <news:title>Marokkaanse vader verrast kinderen en ouders bij Rotterdamse hockeyclub met tajine</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/marokkaanse-vader-verrast-kinderen-en-ouders-bij-rotterdamse-hockeyclub-met-taji-1798007581145.jpg</image:loc></image:image>
+  </url>
+  <url>
     <loc>https://www.linkrsmarokko.com/nieuws/gadi-eisenkot-premier-van-israel-koning-mohammed-vi-wijst-op-zijn-marokkaanse-jo</loc>
     <news:news>
       <news:publication>
@@ -397,65 +445,5 @@
       <news:title>Spanjaarden in Ceuta nog altijd gespannen na massale grensoversteek vanuit Marokko</news:title>
     </news:news>
     <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/spanjaarden-in-ceuta-nog-altijd-gespannen-na-massale-grensoversteek-vanuit-marok-1797849227919.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/slechts-een-op-de-vijf-oudere-marokkaanse-vrouwen-in-nederland-leeft-van-werk</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-21T09:59:18.828Z</news:publication_date>
-      <news:title>Slechts één op de vijf oudere Marokkaanse vrouwen in Nederland leeft van werk</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/slechts-een-op-de-vijf-oudere-marokkaanse-vrouwen-in-nederland-leeft-van-werk-1797845655553.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/dacht-dat-een-marokkaan-hem-wilde-beroven-34-jaar-later-schrijven-ze-elkaar-nog-</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-21T09:39:17.973Z</news:publication_date>
-      <news:title>Dacht dat een Marokkaan hem wilde beroven, 34 jaar later schrijven ze elkaar nog elke kerst</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/dacht-dat-een-marokkaan-hem-wilde-beroven-34-jaar-later-schrijven-ze-elkaar-nog--1797845612789.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/nederlanders-en-marokkaan-riskeren-7-jaar-cel-voor-marteling-en-babyontvoering-i</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-21T07:08:45.102Z</news:publication_date>
-      <news:title>Nederlanders en Marokkaan riskeren 7 jaar cel voor marteling en babyontvoering in Ardooie</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/nederlanders-en-marokkaan-riskeren-7-jaar-cel-voor-marteling-en-babyontvoering-i-1797836623107.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/nederlandse-rechter-kind-mag-achternaam-van-moeder-houden-ondanks-marokkaanse-va</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-21T06:58:57.194Z</news:publication_date>
-      <news:title>Nederlandse rechter: kind mag achternaam van moeder houden ondanks Marokkaanse vader</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/nederlandse-rechter-kind-mag-achternaam-van-moeder-houden-ondanks-marokkaanse-va-1797834833764.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/van-mijnwerkerszonen-tot-belgische-bestuurders-de-tweede-generatie-marokkanen-aa</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-21T06:38:55.986Z</news:publication_date>
-      <news:title>Van mijnwerkerszonen tot Belgische bestuurders: de tweede generatie Marokkanen aan de macht</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/van-mijnwerkerszonen-tot-belgische-bestuurders-de-tweede-generatie-marokkanen-aa-1797834799721.jpg</image:loc></image:image>
   </url>
 </urlset>
