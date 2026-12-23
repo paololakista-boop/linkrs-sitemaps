@@ -3,6 +3,66 @@
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9"
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/rapper-maes-verzweeg-zware-celstraf-in-marokko-voor-eigen-gezin</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T21:38:53.650Z</news:publication_date>
+      <news:title>Rapper Maes verzweeg zware celstraf in Marokko voor eigen gezin</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/rapper-maes-verzweeg-zware-celstraf-in-marokko-voor-eigen-gezin-1798061594402.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/vader-opgepakt-na-dood-van-marokkaanse-vrouw-en-haar-moeder-in-italie</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T21:35:54.879Z</news:publication_date>
+      <news:title>Vader opgepakt na dood van Marokkaanse vrouw en haar moeder in Italië</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/vader-opgepakt-na-dood-van-marokkaanse-vrouw-en-haar-moeder-in-italie-1798061632043.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/goud-voor-een-armband-kost-in-marokko-ruim-drie-keer-zoveel-als-tien-jaar-gelede</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T20:36:17.583Z</news:publication_date>
+      <news:title>Goud voor een armband kost in Marokko ruim drie keer zoveel als tien jaar geleden</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/goud-voor-een-armband-kost-in-marokko-ruim-drie-keer-zoveel-als-tien-jaar-gelede-1798057874289.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/marokkaan-in-nederland-veroordeeld-tot-20-jaar-cel-voor-aanslagpoging-op-iraanse</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T18:36:02.886Z</news:publication_date>
+      <news:title>Marokkaan in Nederland veroordeeld tot 20 jaar cel voor aanslagpoging op Iraanse journalist</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/marokkaan-in-nederland-veroordeeld-tot-20-jaar-cel-voor-aanslagpoging-op-iraanse-1798050839064.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/marokko-in-de-top-tien-van-landen-waar-fransen-zich-vestigen</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T17:59:19.376Z</news:publication_date>
+      <news:title>Marokko in de top tien van landen waar Fransen zich vestigen</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/marokko-in-de-top-tien-van-landen-waar-fransen-zich-vestigen-1798047252453.jpg</image:loc></image:image>
+  </url>
+  <url>
     <loc>https://www.linkrsmarokko.com/nieuws/frankrijk-haalt-algerijnse-dadels-uit-de-winkels-vlak-voor-de-ramadan</loc>
     <news:news>
       <news:publication>
@@ -409,29 +469,5 @@
       <news:title>Marokko kijkt naar Indiaas betaalsysteem UPI voor instant betalingen</news:title>
     </news:news>
     <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/marokko-kijkt-naar-indiaas-betaalsysteem-upi-voor-instant-betalingen-1797923020562.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/spanje-betaalt-terugkeer-van-kwetsbare-migranten-vanuit-marokko</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-21T23:09:01.668Z</news:publication_date>
-      <news:title>Spanje betaalt terugkeer van kwetsbare migranten vanuit Marokko</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/spanje-betaalt-terugkeer-van-kwetsbare-migranten-vanuit-marokko-1797894201694.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/marokkaanse-man-overleden-in-versailles-na-aanrijding-door-voertuig-van-macrons-</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-21T19:35:08.113Z</news:publication_date>
-      <news:title>Marokkaanse man overleden in Versailles na aanrijding door voertuig van Macrons beveiliging</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/marokkaanse-man-overleden-in-versailles-na-aanrijding-door-voertuig-van-macrons--1797881585354.jpg</image:loc></image:image>
   </url>
 </urlset>
