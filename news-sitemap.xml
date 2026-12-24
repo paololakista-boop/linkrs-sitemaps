@@ -3,6 +3,126 @@
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9"
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/ibtissam-harakat-van-drie-uur-lopen-per-dag-in-marokko-tot-zangeres-in-zuid-kore</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-24T17:38:40.118Z</news:publication_date>
+      <news:title>Ibtissam Harakat: van drie uur lopen per dag in Marokko tot zangeres in Zuid-Korea</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/ibtissam-harakat-van-drie-uur-lopen-per-dag-in-marokko-tot-zangeres-in-zuid-kore-1798133618220.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/mensenrechtenraad-marokko-eist-onafhankelijk-onderzoek-naar-doden-bij-grensoverg</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-24T16:19:00.574Z</news:publication_date>
+      <news:title>Mensenrechtenraad Marokko eist onafhankelijk onderzoek naar doden bij grensovergang Ceuta</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/mensenrechtenraad-marokko-eist-onafhankelijk-onderzoek-naar-doden-bij-grensoverg-1798128838431.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/marokko-in-de-race-voor-wk-voor-clubs-van-2029</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-24T15:09:58.100Z</news:publication_date>
+      <news:title>Marokko in de race voor WK voor clubs van 2029</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/marokko-in-de-race-voor-wk-voor-clubs-van-2029-1798124661407.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/marokkaanse-man-29-doodgeschoten-in-rotterdam-twee-verdachten-opgepakt</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-24T15:06:59.464Z</news:publication_date>
+      <news:title>Marokkaanse man (29) doodgeschoten in Rotterdam, twee verdachten opgepakt</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/marokkaanse-man-29-doodgeschoten-in-rotterdam-twee-verdachten-opgepakt-1798124694072.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/urenlang-wachten-aan-de-grens-tussen-ceuta-en-marokko-op-kerstavond</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-24T14:59:30.187Z</news:publication_date>
+      <news:title>Urenlang wachten aan de grens tussen Ceuta en Marokko op kerstavond</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/urenlang-wachten-aan-de-grens-tussen-ceuta-en-marokko-op-kerstavond-1798122866620.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/van-onder-een-vrachtwagen-bij-het-circus-tot-geeerd-burger-in-spanje-het-verhaal</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-24T14:39:29.277Z</news:publication_date>
+      <news:title>Van onder een vrachtwagen bij het circus tot geëerd burger in Spanje: het verhaal van Youssef uit Mohammedia</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/van-onder-een-vrachtwagen-bij-het-circus-tot-geeerd-burger-in-spanje-het-verhaal-1798122831505.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/meer-marokkanen-geweigerd-aan-de-grens-van-het-schengengebied</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-24T13:39:09.504Z</news:publication_date>
+      <news:title>Meer Marokkanen geweigerd aan de grens van het Schengengebied</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/meer-marokkanen-geweigerd-aan-de-grens-van-het-schengengebied-1798119246864.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/jorge-vilda-weg-als-bondscoach-van-de-marokkaanse-voetbalvrouwen</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-24T13:36:08.560Z</news:publication_date>
+      <news:title>Jorge Vilda weg als bondscoach van de Marokkaanse voetbalvrouwen</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/jorge-vilda-weg-als-bondscoach-van-de-marokkaanse-voetbalvrouwen-1798119219639.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/marokkaanse-vrouwen-verkopen-zelfgemaakte-msemen-en-baghrir-op-grootste-openluch</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-24T12:59:40.409Z</news:publication_date>
+      <news:title>Marokkaanse vrouwen verkopen zelfgemaakte msemen en baghrir op grootste openluchtmarkt van Europa</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/marokkaanse-vrouwen-verkopen-zelfgemaakte-msemen-en-baghrir-op-grootste-openluch-1798115677396.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/hoe-het-conflict-tussen-marokko-en-algerije-de-diaspora-in-frankrijk-verdeelt</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-24T12:39:39.520Z</news:publication_date>
+      <news:title>Hoe het conflict tussen Marokko en Algerije de diaspora in Frankrijk verdeelt</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/hoe-het-conflict-tussen-marokko-en-algerije-de-diaspora-in-frankrijk-verdeelt-1798115626031.jpg</image:loc></image:image>
+  </url>
+  <url>
     <loc>https://www.linkrsmarokko.com/nieuws/marokkaanse-vrouw-doodgeschoten-bij-chicago-inzameling-voor-repatriering-passeer</loc>
     <news:news>
       <news:publication>
@@ -385,125 +505,5 @@
       <news:title>Marokkaanse studenten in het VK: nog negen dagen voor zes extra maanden verblijf</news:title>
     </news:news>
     <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/marokkaanse-studenten-in-het-vk-nog-negen-dagen-voor-zes-extra-maanden-verblijf-1797965699498.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/luchthaven-casablanca-verwerkt-voor-het-eerst-12-miljoen-reizigers-in-een-jaar</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-22T18:39:28.271Z</news:publication_date>
-      <news:title>Luchthaven Casablanca verwerkt voor het eerst 12 miljoen reizigers in één jaar</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/luchthaven-casablanca-verwerkt-voor-het-eerst-12-miljoen-reizigers-in-een-jaar-1797964427619.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/thailand-wil-visumvrij-reizen-voor-marokkanen-weer-invoeren</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-22T17:38:59.830Z</news:publication_date>
-      <news:title>Thailand wil visumvrij reizen voor Marokkanen weer invoeren</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/thailand-wil-visumvrij-reizen-voor-marokkanen-weer-invoeren-1797960833659.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/summerville-na-gemiste-penalty-tegen-marokko-een-realitycheck</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-22T16:38:16.806Z</news:publication_date>
-      <news:title>Summerville na gemiste penalty tegen Marokko: &apos;Een realitycheck&apos;</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/summerville-na-gemiste-penalty-tegen-marokko-een-realitycheck-1797957194279.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/younes-idder-scoort-bij-zijn-debuut-voor-psg-en-kiest-voor-marokko</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-22T15:14:38.230Z</news:publication_date>
-      <news:title>Younes Idder scoort bij zijn debuut voor PSG en kiest voor Marokko</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/younes-idder-scoort-bij-zijn-debuut-voor-psg-en-kiest-voor-marokko-1797951875247.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/marokkaanse-naima-erradi-doodgeschoten-bij-chicago-ambassade-volgt-onderzoek</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-22T15:06:37.489Z</news:publication_date>
-      <news:title>Marokkaanse Naima Erradi doodgeschoten bij Chicago, ambassade volgt onderzoek</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/marokkaanse-naima-erradi-doodgeschoten-bij-chicago-ambassade-volgt-onderzoek-1797951841998.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/geen-anw-uitkering-voor-weduwe-in-marokko-man-moest-ook-daar-verzekerd-zijn</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-22T14:59:06.613Z</news:publication_date>
-      <news:title>Geen Anw-uitkering voor weduwe in Marokko: man moest ook daar verzekerd zijn</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/geen-anw-uitkering-voor-weduwe-in-marokko-man-moest-ook-daar-verzekerd-zijn-1797950043139.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/benkirane-keert-zich-tegen-nieuw-verbod-op-schapenoffer-in-2027</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-22T14:39:05.721Z</news:publication_date>
-      <news:title>Benkirane keert zich tegen nieuw verbod op schapenoffer in 2027</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/benkirane-keert-zich-tegen-nieuw-verbod-op-schapenoffer-in-2027-1797950005631.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/duitse-reisjournalist-verbaasd-over-goedkope-marokkaanse-trein</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-22T13:59:28.026Z</news:publication_date>
-      <news:title>Duitse reisjournalist verbaasd over goedkope Marokkaanse trein</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/duitse-reisjournalist-verbaasd-over-goedkope-marokkaanse-trein-1797946464434.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/al-omrane-sluit-vastgoedtour-voor-marokkanen-in-het-buitenland-af-in-parijs</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-22T13:39:27.275Z</news:publication_date>
-      <news:title>Al Omrane sluit vastgoedtour voor Marokkanen in het buitenland af in Parijs</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/al-omrane-sluit-vastgoedtour-voor-marokkanen-in-het-buitenland-af-in-parijs-1797946427078.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/emirates-zoekt-cabinepersoneel-in-vier-marokkaanse-steden-gemiddeld-loon-ruim-2-</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-22T12:39:07.616Z</news:publication_date>
-      <news:title>Emirates zoekt cabinepersoneel in vier Marokkaanse steden, gemiddeld loon ruim 2.800 euro</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/emirates-zoekt-cabinepersoneel-in-vier-marokkaanse-steden-gemiddeld-loon-ruim-2--1797942845374.jpg</image:loc></image:image>
   </url>
 </urlset>
