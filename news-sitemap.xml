@@ -3,6 +3,102 @@
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9"
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/marokkaanse-vrouw-doodgeschoten-bij-chicago-inzameling-voor-repatriering-passeer</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-24T11:36:43.689Z</news:publication_date>
+      <news:title>Marokkaanse vrouw doodgeschoten bij Chicago: inzameling voor repatriëring passeert 12.000 dollar</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/marokkaanse-vrouw-doodgeschoten-bij-chicago-inzameling-voor-repatriering-passeer-1798112076059.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/marokko-verhoogt-pensioenen-minimum-stijgt-vanaf-2027-naar-1-700-dirham</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-24T10:39:05.677Z</news:publication_date>
+      <news:title>Marokko verhoogt pensioenen: minimum stijgt vanaf 2027 naar 1.700 dirham</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/marokko-verhoogt-pensioenen-minimum-stijgt-vanaf-2027-naar-1-700-dirham-1798108412322.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/franse-man-rijdt-bijna-drie-kinderen-aan-in-lisieux-racistische-aanval</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-24T10:36:06.728Z</news:publication_date>
+      <news:title>Franse man rijdt bijna drie kinderen aan in Lisieux: racistische aanval</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/franse-man-rijdt-bijna-drie-kinderen-aan-in-lisieux-racistische-aanval-1798108442352.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/marokkaanse-identiteitskaart-binnenkort-online-verlengen-via-cnie-ma</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-24T09:38:42.995Z</news:publication_date>
+      <news:title>Marokkaanse identiteitskaart binnenkort online verlengen via cnie.ma</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/marokkaanse-identiteitskaart-binnenkort-online-verlengen-via-cnie-ma-1798104820184.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/rekening-van-145-011-euro-na-te-veel-data-in-marokko-bedrijf-verliest-zaak-tegen</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-24T08:32:19.746Z</news:publication_date>
+      <news:title>Rekening van 145.011 euro na te veel data in Marokko: bedrijf verliest zaak tegen Orange</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/rekening-van-145-011-euro-na-te-veel-data-in-marokko-bedrijf-verliest-zaak-tegen-1798100838243.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/zorgverzekering-bij-studeren-of-werken-in-marokko-marokko-is-verdragsland</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-24T07:08:52.692Z</news:publication_date>
+      <news:title>Zorgverzekering bij studeren of werken in Marokko: Marokko is verdragsland</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/zorgverzekering-bij-studeren-of-werken-in-marokko-marokko-is-verdragsland-1798095829794.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/euro-sterker-dan-dirham-appartement-van-1-miljoen-dirham-nu-3000-euro-goedkoper</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-24T06:58:50.732Z</news:publication_date>
+      <news:title>Euro sterker dan dirham: appartement van 1 miljoen dirham nu 3000 euro goedkoper</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/euro-sterker-dan-dirham-appartement-van-1-miljoen-dirham-nu-3000-euro-goedkoper-1798094027358.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/vanuit-italie-naar-marokko-elke-dag-bijna-1-6-miljoen-euro-aan-overschrijvingen</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-24T06:38:49.963Z</news:publication_date>
+      <news:title>Vanuit Italië naar Marokko: elke dag bijna 1,6 miljoen euro aan overschrijvingen</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/vanuit-italie-naar-marokko-elke-dag-bijna-1-6-miljoen-euro-aan-overschrijvingen-1798093990581.jpg</image:loc></image:image>
+  </url>
+  <url>
     <loc>https://www.linkrsmarokko.com/nieuws/frans-marokkaanse-verdachte-van-moord-opgepakt-bij-marrakech</loc>
     <news:news>
       <news:publication>
@@ -409,89 +505,5 @@
       <news:title>Emirates zoekt cabinepersoneel in vier Marokkaanse steden, gemiddeld loon ruim 2.800 euro</news:title>
     </news:news>
     <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/emirates-zoekt-cabinepersoneel-in-vier-marokkaanse-steden-gemiddeld-loon-ruim-2--1797942845374.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/amerikaanse-consulaire-diensten-in-marokko-dicht-tijdens-de-feestdagen</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-22T11:12:50.000Z</news:publication_date>
-      <news:title>Amerikaanse consulaire diensten in Marokko dicht tijdens de feestdagen</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/amerikaanse-consulaire-diensten-in-marokko-dicht-tijdens-de-feestdagen-1797937666983.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/marokkaanse-seizoenarbeidsters-in-frankrijk-onderzoek-naar-hun-positie-van-start</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-22T10:38:32.904Z</news:publication_date>
-      <news:title>Marokkaanse seizoenarbeidsters in Frankrijk: onderzoek naar hun positie van start</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/marokkaanse-seizoenarbeidsters-in-frankrijk-onderzoek-naar-hun-positie-van-start-1797935609203.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/wat-koop-je-voor-1-miljoen-dirham-50m2-in-marrakech-62m2-in-casablanca-133m2-in-</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-22T09:38:06.257Z</news:publication_date>
-      <news:title>Wat koop je voor 1 miljoen dirham? 50m² in Marrakech, 62m² in Casablanca, 133m² in Martil</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/wat-koop-je-voor-1-miljoen-dirham-50m2-in-marrakech-62m2-in-casablanca-133m2-in--1797931984667.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/na-38-jaar-in-spanje-slaapt-said-op-karton-en-durft-niet-terug-naar-marokko</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-22T08:58:50.092Z</news:publication_date>
-      <news:title>Na 38 jaar in Spanje slaapt Saïd op karton en durft niet terug naar Marokko</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/na-38-jaar-in-spanje-slaapt-said-op-karton-en-durft-niet-terug-naar-marokko-1797928427351.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/vrachtverkeer-tanger-med-algeciras-stevent-af-op-half-miljoen-trucks-per-jaar</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-22T08:38:49.150Z</news:publication_date>
-      <news:title>Vrachtverkeer Tanger Med-Algeciras stevent af op half miljoen trucks per jaar</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/vrachtverkeer-tanger-med-algeciras-stevent-af-op-half-miljoen-trucks-per-jaar-1797928394683.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/koning-mohammed-vi-onverwacht-naar-zuid-korea-een-dag-na-kritiek-op-marokkaanse-</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-22T07:30:13.151Z</news:publication_date>
-      <news:title>Koning Mohammed VI onverwacht naar Zuid-Korea, een dag na kritiek op Marokkaanse zorg</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/koning-mohammed-vi-onverwacht-naar-zuid-korea-een-dag-na-kritiek-op-marokkaanse--1797923070329.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/marokko-kijkt-naar-indiaas-betaalsysteem-upi-voor-instant-betalingen</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-22T07:10:11.854Z</news:publication_date>
-      <news:title>Marokko kijkt naar Indiaas betaalsysteem UPI voor instant betalingen</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/marokko-kijkt-naar-indiaas-betaalsysteem-upi-voor-instant-betalingen-1797923020562.jpg</image:loc></image:image>
   </url>
 </urlset>
