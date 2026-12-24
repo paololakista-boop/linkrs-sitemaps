@@ -482,28 +482,4 @@
     </news:news>
     <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/gadi-eisenkot-premier-van-israel-koning-mohammed-vi-wijst-op-zijn-marokkaanse-jo-1797989588105.jpg</image:loc></image:image>
   </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/abde-nu-meest-waardevolle-speler-van-real-betis-50-miljoen-euro</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-22T19:38:58.471Z</news:publication_date>
-      <news:title>Abde nu meest waardevolle speler van Real Betis: 50 miljoen euro</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/abde-nu-meest-waardevolle-speler-van-real-betis-50-miljoen-euro-1797968036122.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/marokkaanse-studenten-in-het-vk-nog-negen-dagen-voor-zes-extra-maanden-verblijf</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-22T18:57:01.443Z</news:publication_date>
-      <news:title>Marokkaanse studenten in het VK: nog negen dagen voor zes extra maanden verblijf</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/marokkaanse-studenten-in-het-vk-nog-negen-dagen-voor-zes-extra-maanden-verblijf-1797965699498.jpg</image:loc></image:image>
-  </url>
 </urlset>
