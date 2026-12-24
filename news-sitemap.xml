@@ -3,6 +3,30 @@
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9"
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/frans-marokkaanse-verdachte-van-moord-opgepakt-bij-marrakech</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-24T00:43:43.071Z</news:publication_date>
+      <news:title>Frans-Marokkaanse verdachte van moord opgepakt bij Marrakech</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/frans-marokkaanse-verdachte-van-moord-opgepakt-bij-marrakech-1798072420466.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/voetballer-hilal-ferdaoussi-overleden-bij-verkeersongeluk-op-snelweg</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-24T00:35:42.355Z</news:publication_date>
+      <news:title>Voetballer Hilal Ferdaoussi overleden bij verkeersongeluk op snelweg</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/voetballer-hilal-ferdaoussi-overleden-bij-verkeersongeluk-op-snelweg-1798072394238.jpg</image:loc></image:image>
+  </url>
+  <url>
     <loc>https://www.linkrsmarokko.com/nieuws/rapper-maes-verzweeg-zware-celstraf-in-marokko-voor-eigen-gezin</loc>
     <news:news>
       <news:publication>
