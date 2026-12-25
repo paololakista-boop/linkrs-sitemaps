@@ -3,6 +3,66 @@
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9"
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/rapper-maes-opnieuw-opgepakt-in-marrakech-een-maand-na-vrijlating</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-25T18:35:20.500Z</news:publication_date>
+      <news:title>Rapper Maes opnieuw opgepakt in Marrakech, een maand na vrijlating</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/rapper-maes-opnieuw-opgepakt-in-marrakech-een-maand-na-vrijlating-1798223598747.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/oudere-marokkaanse-migranten-in-nederland-voelen-zich-vaak-eenzaam</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-25T17:58:41.942Z</news:publication_date>
+      <news:title>Oudere Marokkaanse migranten in Nederland voelen zich vaak eenzaam</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/oudere-marokkaanse-migranten-in-nederland-voelen-zich-vaak-eenzaam-1798220019130.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/marokko-bereidt-wk-2030-voor-stand-van-zaken-infrastructuur-besproken-in-rabat</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-25T17:38:40.978Z</news:publication_date>
+      <news:title>Marokko bereidt WK 2030 voor: stand van zaken infrastructuur besproken in Rabat</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/marokko-bereidt-wk-2030-voor-stand-van-zaken-infrastructuur-besproken-in-rabat-1798219986837.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/marokko-boekt-handelsoverschot-van-216-miljoen-euro-in-landbouw-met-de-eu</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-25T15:28:59.460Z</news:publication_date>
+      <news:title>Marokko boekt handelsoverschot van 216 miljoen euro in landbouw met de EU</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/marokko-boekt-handelsoverschot-van-216-miljoen-euro-in-landbouw-met-de-eu-1798211036680.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/ait-boudlal-verlengt-bij-rennes-tot-2030-ondanks-europese-interesse</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-25T15:08:58.480Z</news:publication_date>
+      <news:title>Aït Boudlal verlengt bij Rennes tot 2030, ondanks Europese interesse</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/ait-boudlal-verlengt-bij-rennes-tot-2030-ondanks-europese-interesse-1798211003089.jpg</image:loc></image:image>
+  </url>
+  <url>
     <loc>https://www.linkrsmarokko.com/nieuws/na-55-jaar-in-frankrijk-uitgezet-naar-marokko-een-land-dat-hij-amper-kent</loc>
     <news:news>
       <news:publication>
@@ -409,89 +469,5 @@
       <news:title>Vader opgepakt na dood van Marokkaanse vrouw en haar moeder in Italië</news:title>
     </news:news>
     <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/vader-opgepakt-na-dood-van-marokkaanse-vrouw-en-haar-moeder-in-italie-1798061632043.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/goud-voor-een-armband-kost-in-marokko-ruim-drie-keer-zoveel-als-tien-jaar-gelede</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-23T20:36:17.583Z</news:publication_date>
-      <news:title>Goud voor een armband kost in Marokko ruim drie keer zoveel als tien jaar geleden</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/goud-voor-een-armband-kost-in-marokko-ruim-drie-keer-zoveel-als-tien-jaar-gelede-1798057874289.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/marokkaan-in-nederland-veroordeeld-tot-20-jaar-cel-voor-aanslagpoging-op-iraanse</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-23T18:36:02.886Z</news:publication_date>
-      <news:title>Marokkaan in Nederland veroordeeld tot 20 jaar cel voor aanslagpoging op Iraanse journalist</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/marokkaan-in-nederland-veroordeeld-tot-20-jaar-cel-voor-aanslagpoging-op-iraanse-1798050839064.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/marokko-in-de-top-tien-van-landen-waar-fransen-zich-vestigen</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-23T17:59:19.376Z</news:publication_date>
-      <news:title>Marokko in de top tien van landen waar Fransen zich vestigen</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/marokko-in-de-top-tien-van-landen-waar-fransen-zich-vestigen-1798047252453.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/frankrijk-haalt-algerijnse-dadels-uit-de-winkels-vlak-voor-de-ramadan</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-23T15:50:39.727Z</news:publication_date>
-      <news:title>Frankrijk haalt Algerijnse dadels uit de winkels vlak voor de ramadan</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/frankrijk-haalt-algerijnse-dadels-uit-de-winkels-vlak-voor-de-ramadan-1798038335383.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/prestigia-lanceert-la-lagune-nieuwe-luxewoningen-aan-zee-in-rabat</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-23T15:30:38.970Z</news:publication_date>
-      <news:title>Prestigia lanceert &apos;La Lagune&apos;, nieuwe luxewoningen aan zee in Rabat</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/prestigia-lanceert-la-lagune-nieuwe-luxewoningen-aan-zee-in-rabat-1798038293663.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/hakimi-bouaddi-en-saibari-bij-beste-100-voetballers-van-2026-volgens-the-guardia</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-23T15:10:37.848Z</news:publication_date>
-      <news:title>Hakimi, Bouaddi en Saibari bij beste 100 voetballers van 2026 volgens The Guardian</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/hakimi-bouaddi-en-saibari-bij-beste-100-voetballers-van-2026-volgens-the-guardia-1798038258381.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/andalusie-schrapt-arabische-les-en-marokkaanse-cultuur-op-school-felle-kritiek</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-23T15:00:19.157Z</news:publication_date>
-      <news:title>Andalusië schrapt Arabische les en Marokkaanse cultuur op school: felle kritiek</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/andalusie-schrapt-arabische-les-en-marokkaanse-cultuur-op-school-felle-kritiek-1798036515732.jpg</image:loc></image:image>
   </url>
 </urlset>
