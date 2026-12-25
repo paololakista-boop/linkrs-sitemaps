@@ -32,6 +32,13 @@
     <priority>0.9</priority>
   </url>
   <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/spelers-raja-schenken-derbypremie-aan-familie-van-overleden-oud-speler-ferdaouss</loc>
+    <lastmod>2026-12-25T00:35:43.260Z</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/spelers-raja-schenken-derbypremie-aan-familie-van-overleden-oud-speler-ferdaouss-1798158821193.jpg</image:loc></image:image>
+  </url>
+  <url>
     <loc>https://www.linkrsmarokko.com/nieuws/ibtissam-harakat-van-drie-uur-lopen-per-dag-in-marokko-tot-zangeres-in-zuid-kore</loc>
     <lastmod>2026-12-24T17:38:40.118Z</lastmod>
     <changefreq>daily</changefreq>
@@ -987,7 +994,7 @@
     <loc>https://www.linkrsmarokko.com/nieuws/wk-2030-marokko-biedt-drie-extra-stadions-aan-terwijl-spanje-twijfelt</loc>
     <lastmod>2026-12-18T06:25:22.135Z</lastmod>
     <changefreq>daily</changefreq>
-    <priority>0.8</priority>
+    <priority>0.5</priority>
     <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/wk-2030-marokko-biedt-drie-extra-stadions-aan-terwijl-spanje-twijfelt-1797574818965.jpg</image:loc></image:image>
   </url>
   <url>

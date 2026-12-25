@@ -3,6 +3,18 @@
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9"
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/spelers-raja-schenken-derbypremie-aan-familie-van-overleden-oud-speler-ferdaouss</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-25T00:35:43.260Z</news:publication_date>
+      <news:title>Spelers Raja schenken derbypremie aan familie van overleden oud-speler Ferdaoussi</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/spelers-raja-schenken-derbypremie-aan-familie-van-overleden-oud-speler-ferdaouss-1798158821193.jpg</image:loc></image:image>
+  </url>
+  <url>
     <loc>https://www.linkrsmarokko.com/nieuws/ibtissam-harakat-van-drie-uur-lopen-per-dag-in-marokko-tot-zangeres-in-zuid-kore</loc>
     <news:news>
       <news:publication>
@@ -469,17 +481,5 @@
       <news:title>Marokkaanse vader verrast kinderen en ouders bij Rotterdamse hockeyclub met tajine</news:title>
     </news:news>
     <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/marokkaanse-vader-verrast-kinderen-en-ouders-bij-rotterdamse-hockeyclub-met-taji-1798007581145.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/gadi-eisenkot-premier-van-israel-koning-mohammed-vi-wijst-op-zijn-marokkaanse-jo</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-23T01:35:09.912Z</news:publication_date>
-      <news:title>Gadi Eisenkot premier van Israël: koning Mohammed VI wijst op zijn Marokkaanse Joodse wortels</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/gadi-eisenkot-premier-van-israel-koning-mohammed-vi-wijst-op-zijn-marokkaanse-jo-1797989588105.jpg</image:loc></image:image>
   </url>
 </urlset>
