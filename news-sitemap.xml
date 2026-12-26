@@ -3,6 +3,42 @@
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9"
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/marokkaanse-in-madrid-regelt-spaanse-nationaliteit-zelf-dankzij-youtube-en-bespa</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26T07:08:24.683Z</news:publication_date>
+      <news:title>Marokkaanse in Madrid regelt Spaanse nationaliteit zelf dankzij YouTube en bespaart 600 euro</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/marokkaanse-in-madrid-regelt-spaanse-nationaliteit-zelf-dankzij-youtube-en-bespa-1798268603026.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/vrouw-eist-1000-euro-alimentatie-in-nederland-rechter-kent-25-euro-toe</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26T06:59:09.332Z</news:publication_date>
+      <news:title>Vrouw eist 1000 euro alimentatie in Nederland, rechter kent 25 euro toe</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/vrouw-eist-1000-euro-alimentatie-in-nederland-rechter-kent-25-euro-toe-1798266844866.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/luchtweginfecties-in-europa-wat-betekent-dit-voor-marokkanen-die-met-de-feestdag</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26T06:39:08.480Z</news:publication_date>
+      <news:title>Luchtweginfecties in Europa: wat betekent dit voor Marokkanen die met de feestdagen afreizen?</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/luchtweginfecties-in-europa-wat-betekent-dit-voor-marokkanen-die-met-de-feestdag-1798266807514.jpg</image:loc></image:image>
+  </url>
+  <url>
     <loc>https://www.linkrsmarokko.com/nieuws/frankrijk-keert-kinderbijslag-uit-aan-3738-gezinnen-in-marokko</loc>
     <news:news>
       <news:publication>
@@ -397,53 +433,5 @@
       <news:title>Marokkaanse identiteitskaart binnenkort online verlengen via cnie.ma</news:title>
     </news:news>
     <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/marokkaanse-identiteitskaart-binnenkort-online-verlengen-via-cnie-ma-1798104820184.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/rekening-van-145-011-euro-na-te-veel-data-in-marokko-bedrijf-verliest-zaak-tegen</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24T08:32:19.746Z</news:publication_date>
-      <news:title>Rekening van 145.011 euro na te veel data in Marokko: bedrijf verliest zaak tegen Orange</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/rekening-van-145-011-euro-na-te-veel-data-in-marokko-bedrijf-verliest-zaak-tegen-1798100838243.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/zorgverzekering-bij-studeren-of-werken-in-marokko-marokko-is-verdragsland</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24T07:08:52.692Z</news:publication_date>
-      <news:title>Zorgverzekering bij studeren of werken in Marokko: Marokko is verdragsland</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/zorgverzekering-bij-studeren-of-werken-in-marokko-marokko-is-verdragsland-1798095829794.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/euro-sterker-dan-dirham-appartement-van-1-miljoen-dirham-nu-3000-euro-goedkoper</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24T06:58:50.732Z</news:publication_date>
-      <news:title>Euro sterker dan dirham: appartement van 1 miljoen dirham nu 3000 euro goedkoper</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/euro-sterker-dan-dirham-appartement-van-1-miljoen-dirham-nu-3000-euro-goedkoper-1798094027358.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/vanuit-italie-naar-marokko-elke-dag-bijna-1-6-miljoen-euro-aan-overschrijvingen</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24T06:38:49.963Z</news:publication_date>
-      <news:title>Vanuit Italië naar Marokko: elke dag bijna 1,6 miljoen euro aan overschrijvingen</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/vanuit-italie-naar-marokko-elke-dag-bijna-1-6-miljoen-euro-aan-overschrijvingen-1798093990581.jpg</image:loc></image:image>
   </url>
 </urlset>
