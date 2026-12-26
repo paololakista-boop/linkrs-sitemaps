@@ -3,6 +3,66 @@
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9"
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/benkirane-wil-prijs-offerschaap-aan-banden-maximaal-3-000-dirham</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26T19:38:28.271Z</news:publication_date>
+      <news:title>Benkirane wil prijs offerschaap aan banden: maximaal 3.000 dirham</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/benkirane-wil-prijs-offerschaap-aan-banden-maximaal-3-000-dirham-1798313573322.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/nadia-41-dood-gevonden-in-haar-woning-in-italie-broer-waarschuwde-haar-vaak</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26T19:35:29.264Z</news:publication_date>
+      <news:title>Nadia (41) dood gevonden in haar woning in Italië, broer waarschuwde haar vaak</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/nadia-41-dood-gevonden-in-haar-woning-in-italie-broer-waarschuwde-haar-vaak-1798313606363.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/marokkaan-in-keulen-geeerd-na-redding-van-verdrinkend-meisje-in-de-rijn</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26T18:38:25.994Z</news:publication_date>
+      <news:title>Marokkaan in Keulen geëerd na redding van verdrinkend meisje in de Rijn</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/marokkaan-in-keulen-geeerd-na-redding-van-verdrinkend-meisje-in-de-rijn-1798310003564.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/marokkaan-in-frankrijk-komt-vrij-uit-vreemdelingenbewaring-dankzij-eigen-verkeer</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26T17:38:24.119Z</news:publication_date>
+      <news:title>Marokkaan in Frankrijk komt vrij uit vreemdelingenbewaring dankzij eigen verkeersboetes</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/marokkaan-in-frankrijk-komt-vrij-uit-vreemdelingenbewaring-dankzij-eigen-verkeer-1798306401919.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/franse-rechters-geven-marokkanen-gelijk-verblijfsvergunning-dankzij-integratie-e</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26T16:10:29.981Z</news:publication_date>
+      <news:title>Franse rechters geven Marokkanen gelijk: verblijfsvergunning dankzij integratie en gezinsleven</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/franse-rechters-geven-marokkanen-gelijk-verblijfsvergunning-dankzij-integratie-e-1798301127013.jpg</image:loc></image:image>
+  </url>
+  <url>
     <loc>https://www.linkrsmarokko.com/nieuws/youssef-boucetta-brengt-de-marokkaanse-skatescene-in-beeld-met-documentaire-moro</loc>
     <news:news>
       <news:publication>
@@ -373,29 +433,5 @@
       <news:title>Spelers Raja schenken derbypremie aan familie van overleden oud-speler Ferdaoussi</news:title>
     </news:news>
     <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/spelers-raja-schenken-derbypremie-aan-familie-van-overleden-oud-speler-ferdaouss-1798158821193.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/ibtissam-harakat-van-drie-uur-lopen-per-dag-in-marokko-tot-zangeres-in-zuid-kore</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24T17:38:40.118Z</news:publication_date>
-      <news:title>Ibtissam Harakat: van drie uur lopen per dag in Marokko tot zangeres in Zuid-Korea</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/ibtissam-harakat-van-drie-uur-lopen-per-dag-in-marokko-tot-zangeres-in-zuid-kore-1798133618220.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/mensenrechtenraad-marokko-eist-onafhankelijk-onderzoek-naar-doden-bij-grensoverg</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24T16:19:00.574Z</news:publication_date>
-      <news:title>Mensenrechtenraad Marokko eist onafhankelijk onderzoek naar doden bij grensovergang Ceuta</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/mensenrechtenraad-marokko-eist-onafhankelijk-onderzoek-naar-doden-bij-grensoverg-1798128838431.jpg</image:loc></image:image>
   </url>
 </urlset>
