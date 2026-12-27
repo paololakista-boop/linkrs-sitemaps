@@ -3,6 +3,30 @@
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9"
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/ben-seghir-wil-weg-bij-leverkusen-en-komt-zo-weer-in-beeld-bij-regragui</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27T22:50:57.251Z</news:publication_date>
+      <news:title>Ben Seghir wil weg bij Leverkusen en komt zo weer in beeld bij Regragui</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/ben-seghir-wil-weg-bij-leverkusen-en-komt-zo-weer-in-beeld-bij-regragui-1798411517140.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/marokkaans-canadese-komiek-rachid-badouri-zat-13-jaar-in-sekte-die-zijn-huwelijk</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27T21:38:18.800Z</news:publication_date>
+      <news:title>Marokkaans-Canadese komiek Rachid Badouri zat 13 jaar in sekte die zijn huwelijk verbood</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/marokkaans-canadese-komiek-rachid-badouri-zat-13-jaar-in-sekte-die-zijn-huwelijk-1798407196514.jpg</image:loc></image:image>
+  </url>
+  <url>
     <loc>https://www.linkrsmarokko.com/nieuws/oudjaar-2026-in-marokko-van-gastronomische-diners-tot-ontsnappen-aan-de-stadsdru</loc>
     <news:news>
       <news:publication>
@@ -409,17 +433,5 @@
       <news:title>Frankrijk keert kinderbijslag uit aan 3738 gezinnen in Marokko</news:title>
     </news:news>
     <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/frankrijk-keert-kinderbijslag-uit-aan-3738-gezinnen-in-marokko-1798239813484.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/marokko-verhoogt-minimumpensioen-naar-1-700-dirham-vanaf-1-januari-2027</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-25T20:38:25.754Z</news:publication_date>
-      <news:title>Marokko verhoogt minimumpensioen naar 1.700 dirham vanaf 1 januari 2027</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/marokko-verhoogt-minimumpensioen-naar-1-700-dirham-vanaf-1-januari-2027-1798230803158.jpg</image:loc></image:image>
   </url>
 </urlset>
