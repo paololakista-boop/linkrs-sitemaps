@@ -3,6 +3,78 @@
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9"
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/oudjaar-2026-in-marokko-van-gastronomische-diners-tot-ontsnappen-aan-de-stadsdru</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27T16:38:07.180Z</news:publication_date>
+      <news:title>Oudjaar 2026 in Marokko: van gastronomische diners tot ontsnappen aan de stadsdrukte</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/oudjaar-2026-in-marokko-van-gastronomische-diners-tot-ontsnappen-aan-de-stadsdru-1798389184804.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/nederland-past-regels-voor-kinderbijslag-in-marokko-aan-wie-schulden-heeft-krijg</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27T15:38:28.486Z</news:publication_date>
+      <news:title>Nederland past regels voor kinderbijslag in Marokko aan: wie schulden heeft, krijgt mogelijk kwijtschelding</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/nederland-past-regels-voor-kinderbijslag-in-marokko-aan-wie-schulden-heeft-krijg-1798385605162.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/bijna-41-000-kinderen-met-marokkaanse-roots-op-nederlandse-basisscholen-96-in-ne</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27T15:05:07.613Z</news:publication_date>
+      <news:title>Bijna 41.000 kinderen met Marokkaanse roots op Nederlandse basisscholen, 96% in Nederland geboren</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/bijna-41-000-kinderen-met-marokkaanse-roots-op-nederlandse-basisscholen-96-in-ne-1798383589574.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/marokkaanse-sportjournalist-mohamed-zaman-overleden-na-lange-ziekte</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27T15:02:08.407Z</news:publication_date>
+      <news:title>Marokkaanse sportjournalist Mohamed Zaman overleden na lange ziekte</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/marokkaanse-sportjournalist-mohamed-zaman-overleden-na-lange-ziekte-1798383605315.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/jules-kounde-viert-kerst-in-marrakech-in-traditionele-djellaba</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27T14:43:57.069Z</news:publication_date>
+      <news:title>Jules Koundé viert kerst in Marrakech in traditionele djellaba</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/jules-kounde-viert-kerst-in-marrakech-in-traditionele-djellaba-1798381129985.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/echtpaar-woont-sinds-juli-in-auto-na-terugkeer-uit-marokko</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27T13:39:08.963Z</news:publication_date>
+      <news:title>Echtpaar woont sinds juli in auto na terugkeer uit Marokko</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/echtpaar-woont-sinds-juli-in-auto-na-terugkeer-uit-marokko-1798378445400.jpg</image:loc></image:image>
+  </url>
+  <url>
     <loc>https://www.linkrsmarokko.com/nieuws/rapper-maes-opgepakt-in-marokko-op-verdenking-van-opdracht-tot-moord</loc>
     <news:news>
       <news:publication>
@@ -349,89 +421,5 @@
       <news:title>Marokko verhoogt minimumpensioen naar 1.700 dirham vanaf 1 januari 2027</news:title>
     </news:news>
     <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/marokko-verhoogt-minimumpensioen-naar-1-700-dirham-vanaf-1-januari-2027-1798230803158.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/rapper-maes-opnieuw-opgepakt-in-marrakech-een-maand-na-vrijlating</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-25T18:35:20.500Z</news:publication_date>
-      <news:title>Rapper Maes opnieuw opgepakt in Marrakech, een maand na vrijlating</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/rapper-maes-opnieuw-opgepakt-in-marrakech-een-maand-na-vrijlating-1798223598747.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/oudere-marokkaanse-migranten-in-nederland-voelen-zich-vaak-eenzaam</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-25T17:58:41.942Z</news:publication_date>
-      <news:title>Oudere Marokkaanse migranten in Nederland voelen zich vaak eenzaam</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/oudere-marokkaanse-migranten-in-nederland-voelen-zich-vaak-eenzaam-1798220019130.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/marokko-bereidt-wk-2030-voor-stand-van-zaken-infrastructuur-besproken-in-rabat</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-25T17:38:40.978Z</news:publication_date>
-      <news:title>Marokko bereidt WK 2030 voor: stand van zaken infrastructuur besproken in Rabat</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/marokko-bereidt-wk-2030-voor-stand-van-zaken-infrastructuur-besproken-in-rabat-1798219986837.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/marokko-boekt-handelsoverschot-van-216-miljoen-euro-in-landbouw-met-de-eu</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-25T15:28:59.460Z</news:publication_date>
-      <news:title>Marokko boekt handelsoverschot van 216 miljoen euro in landbouw met de EU</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/marokko-boekt-handelsoverschot-van-216-miljoen-euro-in-landbouw-met-de-eu-1798211036680.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/ait-boudlal-verlengt-bij-rennes-tot-2030-ondanks-europese-interesse</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-25T15:08:58.480Z</news:publication_date>
-      <news:title>Aït Boudlal verlengt bij Rennes tot 2030, ondanks Europese interesse</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/ait-boudlal-verlengt-bij-rennes-tot-2030-ondanks-europese-interesse-1798211003089.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/na-55-jaar-in-frankrijk-uitgezet-naar-marokko-een-land-dat-hij-amper-kent</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-25T14:38:25.771Z</news:publication_date>
-      <news:title>Na 55 jaar in Frankrijk uitgezet naar Marokko, een land dat hij amper kent</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/na-55-jaar-in-frankrijk-uitgezet-naar-marokko-een-land-dat-hij-amper-kent-1798209203375.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/om-dicht-bij-mijn-land-te-slapen-marokkaan-ontroert-italiaanse-grensagent-met-ko</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-25T13:39:19.162Z</news:publication_date>
-      <news:title>&quot;Om dicht bij mijn land te slapen&quot;: Marokkaan ontroert Italiaanse grensagent met koffer vol boeken</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/om-dicht-bij-mijn-land-te-slapen-marokkaan-ontroert-italiaanse-grensagent-met-ko-1798205618628.jpg</image:loc></image:image>
   </url>
 </urlset>
