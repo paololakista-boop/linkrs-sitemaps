@@ -3,6 +3,162 @@
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9"
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/marwan-werkt-14-uur-per-dag-voor-2000-dirham-en-ziet-geen-toekomst-in-noord-maro</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28T19:38:04.095Z</news:publication_date>
+      <news:title>Marwan werkt 14 uur per dag voor 2000 dirham en ziet geen toekomst in Noord-Marokko</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/marwan-werkt-14-uur-per-dag-voor-2000-dirham-en-ziet-geen-toekomst-in-noord-maro-1798486382035.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/rapper-elgrande-toto-onder-vuur-onderzoek-in-agadir-na-klachten-over-optredens</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28T18:49:21.432Z</news:publication_date>
+      <news:title>Rapper ElGrande Toto onder vuur: onderzoek in Agadir na klachten over optredens</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/rapper-elgrande-toto-onder-vuur-onderzoek-in-agadir-na-klachten-over-optredens-1798482256886.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/rapper-toto-zet-parlement-op-stelten-foto-s-uit-frankrijk-aangezien-voor-agadir</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28T18:29:20.570Z</news:publication_date>
+      <news:title>Rapper Toto zet parlement op stelten: foto&apos;s uit Frankrijk aangezien voor Agadir</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/rapper-toto-zet-parlement-op-stelten-foto-s-uit-frankrijk-aangezien-voor-agadir-1798482229748.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/achraf-hakimi-uitgeroepen-tot-beste-verdediger-ter-wereld-bij-globe-soccer-award</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28T18:26:19.740Z</news:publication_date>
+      <news:title>Achraf Hakimi uitgeroepen tot beste verdediger ter wereld bij Globe Soccer Awards 2026</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/achraf-hakimi-uitgeroepen-tot-beste-verdediger-ter-wereld-bij-globe-soccer-award-1798482185276.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/europese-co2-heffing-treft-marokkaanse-kmo-s-vanaf-2028</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28T17:58:56.286Z</news:publication_date>
+      <news:title>Europese CO2-heffing treft Marokkaanse kmo&apos;s vanaf 2028</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/europese-co2-heffing-treft-marokkaanse-kmo-s-vanaf-2028-1798479231479.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/meer-schapen-voor-offerfeest-2027-in-marokko-dankzij-jonge-lammeren</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28T17:38:55.140Z</news:publication_date>
+      <news:title>Meer schapen voor offerfeest 2027 in Marokko dankzij jonge lammeren</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/meer-schapen-voor-offerfeest-2027-in-marokko-dankzij-jonge-lammeren-1798479200135.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/japan-koopt-bijna-1-000-ton-marokkaanse-tonijn-spanje-valt-af</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28T15:49:46.264Z</news:publication_date>
+      <news:title>Japan koopt bijna 1.000 ton Marokkaanse tonijn, Spanje valt af</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/japan-koopt-bijna-1-000-ton-marokkaanse-tonijn-spanje-valt-af-1798470282354.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/ilias-akhomach-op-weg-naar-valencia-transfer-in-laatste-fase</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28T15:29:45.493Z</news:publication_date>
+      <news:title>Ilias Akhomach op weg naar Valencia: transfer in laatste fase</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/ilias-akhomach-op-weg-naar-valencia-transfer-in-laatste-fase-1798470249509.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/rapper-toto-onder-vuur-na-concert-in-agadir-wat-tonen-de-beelden-echt</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28T15:09:44.629Z</news:publication_date>
+      <news:title>Rapper Toto onder vuur na concert in Agadir: wat tonen de beelden echt?</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/rapper-toto-onder-vuur-na-concert-in-agadir-wat-tonen-de-beelden-echt-1798470226163.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/marokko-stijgt-naar-negende-in-fa-ranglijst-wat-engelse-transfers-makkelijker-ma</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28T14:58:56.544Z</news:publication_date>
+      <news:title>Marokko stijgt naar negende in FA-ranglijst, wat Engelse transfers makkelijker maakt</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/marokko-stijgt-naar-negende-in-fa-ranglijst-wat-engelse-transfers-makkelijker-ma-1798468433282.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/marokko-lost-china-af-als-grootste-leverancier-van-kunstmest-aan-japan</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28T14:38:55.629Z</news:publication_date>
+      <news:title>Marokko lost China af als grootste leverancier van kunstmest aan Japan</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/marokko-lost-china-af-als-grootste-leverancier-van-kunstmest-aan-japan-1798468399781.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/rechter-fluit-nederland-terug-kwetsbare-marokkaanse-asielzoeker-mag-niet-zomaar-</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28T13:39:01.210Z</news:publication_date>
+      <news:title>Rechter fluit Nederland terug: kwetsbare Marokkaanse asielzoeker mag niet zomaar naar Spanje</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/rechter-fluit-nederland-terug-kwetsbare-marokkaanse-asielzoeker-mag-niet-zomaar--1798464803802.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/rabat-organiseert-play-offs-en-finale-basketball-africa-league-in-mei-2027</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28T12:37:49.114Z</news:publication_date>
+      <news:title>Rabat organiseert play-offs en finale Basketball Africa League in mei 2027</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/rabat-organiseert-play-offs-en-finale-basketball-africa-league-in-mei-2027-1798461165614.jpg</image:loc></image:image>
+  </url>
+  <url>
     <loc>https://www.linkrsmarokko.com/nieuws/mauritaanse-student-vermist-in-rabat-familie-doet-oproep</loc>
     <news:news>
       <news:publication>
@@ -301,137 +457,5 @@
       <news:title>Kapper spaarde twee jaar voor vakantie in Marokko, politie neemt 18.000 euro contant af</news:title>
     </news:news>
     <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/kapper-spaarde-twee-jaar-voor-vakantie-in-marokko-politie-neemt-18-000-euro-cont-1798353186942.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/benkirane-wil-prijs-offerschaap-aan-banden-maximaal-3-000-dirham</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-26T19:38:28.271Z</news:publication_date>
-      <news:title>Benkirane wil prijs offerschaap aan banden: maximaal 3.000 dirham</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/benkirane-wil-prijs-offerschaap-aan-banden-maximaal-3-000-dirham-1798313573322.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/nadia-41-dood-gevonden-in-haar-woning-in-italie-broer-waarschuwde-haar-vaak</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-26T19:35:29.264Z</news:publication_date>
-      <news:title>Nadia (41) dood gevonden in haar woning in Italië, broer waarschuwde haar vaak</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/nadia-41-dood-gevonden-in-haar-woning-in-italie-broer-waarschuwde-haar-vaak-1798313606363.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/marokkaan-in-keulen-geeerd-na-redding-van-verdrinkend-meisje-in-de-rijn</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-26T18:38:25.994Z</news:publication_date>
-      <news:title>Marokkaan in Keulen geëerd na redding van verdrinkend meisje in de Rijn</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/marokkaan-in-keulen-geeerd-na-redding-van-verdrinkend-meisje-in-de-rijn-1798310003564.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/marokkaan-in-frankrijk-komt-vrij-uit-vreemdelingenbewaring-dankzij-eigen-verkeer</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-26T17:38:24.119Z</news:publication_date>
-      <news:title>Marokkaan in Frankrijk komt vrij uit vreemdelingenbewaring dankzij eigen verkeersboetes</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/marokkaan-in-frankrijk-komt-vrij-uit-vreemdelingenbewaring-dankzij-eigen-verkeer-1798306401919.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/franse-rechters-geven-marokkanen-gelijk-verblijfsvergunning-dankzij-integratie-e</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-26T16:10:29.981Z</news:publication_date>
-      <news:title>Franse rechters geven Marokkanen gelijk: verblijfsvergunning dankzij integratie en gezinsleven</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/franse-rechters-geven-marokkanen-gelijk-verblijfsvergunning-dankzij-integratie-e-1798301127013.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/youssef-boucetta-brengt-de-marokkaanse-skatescene-in-beeld-met-documentaire-moro</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-26T15:08:09.368Z</news:publication_date>
-      <news:title>Youssef Boucetta brengt de Marokkaanse skatescene in beeld met documentaire Moroccan Roll</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/youssef-boucetta-brengt-de-marokkaanse-skatescene-in-beeld-met-documentaire-moro-1798297387550.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/tunnel-onder-straat-van-gibraltar-pas-rond-2040-klaar-veerboten-blijven-nodig</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-26T14:58:44.225Z</news:publication_date>
-      <news:title>Tunnel onder Straat van Gibraltar pas rond 2040 klaar, veerboten blijven nodig</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/tunnel-onder-straat-van-gibraltar-pas-rond-2040-klaar-veerboten-blijven-nodig-1798295621091.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/broers-riskeren-tot-12-jaar-cel-voor-hulp-aan-drugsbaas-dikke-nordin-miljoenen-v</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-26T14:38:43.310Z</news:publication_date>
-      <news:title>Broers riskeren tot 12 jaar cel voor hulp aan drugsbaas &apos;Dikke Nordin&apos;, miljoenen versluisd naar Marokko</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/broers-riskeren-tot-12-jaar-cel-voor-hulp-aan-drugsbaas-dikke-nordin-miljoenen-v-1798295571659.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/marokkaanse-broers-hielpen-jarenlang-daklozen-in-rome-nu-krijgen-ze-zelf-steun</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-26T13:39:04.018Z</news:publication_date>
-      <news:title>Marokkaanse broers hielpen jarenlang daklozen in Rome, nu krijgen ze zelf steun</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/marokkaanse-broers-hielpen-jarenlang-daklozen-in-rome-nu-krijgen-ze-zelf-steun-1798291991141.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/dirham-sterker-tegen-de-euro-marokkaanse-deviezenreserves-stijgen-met-24-3</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-26T12:38:17.476Z</news:publication_date>
-      <news:title>Dirham sterker tegen de euro, Marokkaanse deviezenreserves stijgen met 24,3%</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/dirham-sterker-tegen-de-euro-marokkaanse-deviezenreserves-stijgen-met-24-3-1798288395415.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/77-jarige-man-in-granada-terecht-voor-nephuwelijk-met-jonge-marokkaanse</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-26T11:58:27.950Z</news:publication_date>
-      <news:title>77-jarige man in Granada terecht voor nephuwelijk met jonge Marokkaanse</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/77-jarige-man-in-granada-terecht-voor-nephuwelijk-met-jonge-marokkaanse-1798284804746.jpg</image:loc></image:image>
   </url>
 </urlset>
