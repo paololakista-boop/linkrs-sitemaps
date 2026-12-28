@@ -3,6 +3,78 @@
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9"
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/mauritaanse-student-vermist-in-rabat-familie-doet-oproep</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28T11:43:47.317Z</news:publication_date>
+      <news:title>Mauritaanse student vermist in Rabat: familie doet oproep</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/mauritaanse-student-vermist-in-rabat-familie-doet-oproep-1798457622892.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/marokkaanse-jongen-van-13-verliest-hand-door-explosie-bij-napels</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28T11:35:46.358Z</news:publication_date>
+      <news:title>Marokkaanse jongen van 13 verliest hand door explosie bij Napels</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/marokkaanse-jongen-van-13-verliest-hand-door-explosie-bij-napels-1798457598164.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/urenlange-files-aan-grens-melilla-marokkaanse-media-wijzen-naar-spanje</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28T10:38:41.714Z</news:publication_date>
+      <news:title>Urenlange files aan grens Melilla: Marokkaanse media wijzen naar Spanje</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/urenlange-files-aan-grens-melilla-marokkaanse-media-wijzen-naar-spanje-1798454018198.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/dakar-rally-2027-keert-terug-naar-marokko-data-route-en-gratis-toegang-voor-toes</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28T08:38:06.636Z</news:publication_date>
+      <news:title>Dakar Rally 2027 keert terug naar Marokko: data, route en gratis toegang voor toeschouwers</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/dakar-rally-2027-keert-terug-naar-marokko-data-route-en-gratis-toegang-voor-toes-1798446783926.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/marokko-wordt-grootste-afrikaanse-afnemer-van-japanse-hybride-auto-s</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28T07:08:39.425Z</news:publication_date>
+      <news:title>Marokko wordt grootste Afrikaanse afnemer van Japanse hybride auto&apos;s</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/marokko-wordt-grootste-afrikaanse-afnemer-van-japanse-hybride-auto-s-1798441387268.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/emirates-werft-cabinepersoneel-in-marokko-3-061-dollar-per-maand-en-gratis-wonin</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28T06:38:02.784Z</news:publication_date>
+      <news:title>Emirates werft cabinepersoneel in Marokko: 3.061 dollar per maand en gratis woning in Dubai</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/emirates-werft-cabinepersoneel-in-marokko-3-061-dollar-per-maand-en-gratis-wonin-1798439581103.jpg</image:loc></image:image>
+  </url>
+  <url>
     <loc>https://www.linkrsmarokko.com/nieuws/marokko-zet-in-op-zeewier-uit-de-lagune-van-marchica-als-nieuwe-economische-bron</loc>
     <news:news>
       <news:publication>
@@ -361,77 +433,5 @@
       <news:title>77-jarige man in Granada terecht voor nephuwelijk met jonge Marokkaanse</news:title>
     </news:news>
     <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/77-jarige-man-in-granada-terecht-voor-nephuwelijk-met-jonge-marokkaanse-1798284804746.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/marokko-zevende-op-fifa-puntenlijst-van-2026-tussen-de-grootmachten</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-26T11:38:27.067Z</news:publication_date>
-      <news:title>Marokko zevende op FIFA-puntenlijst van 2026, tussen de grootmachten</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/marokko-zevende-op-fifa-puntenlijst-van-2026-tussen-de-grootmachten-1798284771356.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/minder-baby-s-met-marokkaanse-roots-in-nederland-maar-kindertal-blijft-hoger</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-26T10:58:52.397Z</news:publication_date>
-      <news:title>Minder baby&apos;s met Marokkaanse roots in Nederland, maar kindertal blijft hoger</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/minder-baby-s-met-marokkaanse-roots-in-nederland-maar-kindertal-blijft-hoger-1798281229830.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/jules-kounde-in-djellaba-door-de-souks-van-marrakech</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-26T10:38:51.649Z</news:publication_date>
-      <news:title>Jules Koundé in djellaba door de souks van Marrakech</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/jules-kounde-in-djellaba-door-de-souks-van-marrakech-1798281192234.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/marokkaanse-in-madrid-regelt-spaanse-nationaliteit-zelf-dankzij-youtube-en-bespa</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-26T07:08:24.683Z</news:publication_date>
-      <news:title>Marokkaanse in Madrid regelt Spaanse nationaliteit zelf dankzij YouTube en bespaart 600 euro</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/marokkaanse-in-madrid-regelt-spaanse-nationaliteit-zelf-dankzij-youtube-en-bespa-1798268603026.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/vrouw-eist-1000-euro-alimentatie-in-nederland-rechter-kent-25-euro-toe</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-26T06:59:09.332Z</news:publication_date>
-      <news:title>Vrouw eist 1000 euro alimentatie in Nederland, rechter kent 25 euro toe</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/vrouw-eist-1000-euro-alimentatie-in-nederland-rechter-kent-25-euro-toe-1798266844866.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/luchtweginfecties-in-europa-wat-betekent-dit-voor-marokkanen-die-met-de-feestdag</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-26T06:39:08.480Z</news:publication_date>
-      <news:title>Luchtweginfecties in Europa: wat betekent dit voor Marokkanen die met de feestdagen afreizen?</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/luchtweginfecties-in-europa-wat-betekent-dit-voor-marokkanen-die-met-de-feestdag-1798266807514.jpg</image:loc></image:image>
   </url>
 </urlset>
