@@ -3,6 +3,18 @@
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9"
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/marokko-zet-in-op-zeewier-uit-de-lagune-van-marchica-als-nieuwe-economische-bron</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27T23:10:58.067Z</news:publication_date>
+      <news:title>Marokko zet in op zeewier uit de lagune van Marchica als nieuwe economische bron</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/marokko-zet-in-op-zeewier-uit-de-lagune-van-marchica-als-nieuwe-economische-bron-1798411555049.jpg</image:loc></image:image>
+  </url>
+  <url>
     <loc>https://www.linkrsmarokko.com/nieuws/ben-seghir-wil-weg-bij-leverkusen-en-komt-zo-weer-in-beeld-bij-regragui</loc>
     <news:news>
       <news:publication>
@@ -421,17 +433,5 @@
       <news:title>Luchtweginfecties in Europa: wat betekent dit voor Marokkanen die met de feestdagen afreizen?</news:title>
     </news:news>
     <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/luchtweginfecties-in-europa-wat-betekent-dit-voor-marokkanen-die-met-de-feestdag-1798266807514.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/frankrijk-keert-kinderbijslag-uit-aan-3738-gezinnen-in-marokko</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-25T23:08:36.155Z</news:publication_date>
-      <news:title>Frankrijk keert kinderbijslag uit aan 3738 gezinnen in Marokko</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/frankrijk-keert-kinderbijslag-uit-aan-3738-gezinnen-in-marokko-1798239813484.jpg</image:loc></image:image>
   </url>
 </urlset>
