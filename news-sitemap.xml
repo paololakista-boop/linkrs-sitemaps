@@ -3,6 +3,114 @@
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9"
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/wisselkoers-euro-dirham-wat-is-1-euro-waard-in-marokko-op-29-december</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T13:38:42.569Z</news:publication_date>
+      <news:title>Wisselkoers euro-dirham: wat is 1 euro waard in Marokko op 29 december?</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/wisselkoers-euro-dirham-wat-is-1-euro-waard-in-marokko-op-29-december-1798551179838.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/spanje-pakt-man-op-die-online-haat-zaaide-tegen-marokkanen</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T12:58:37.081Z</news:publication_date>
+      <news:title>Spanje pakt man op die online haat zaaide tegen Marokkanen</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/spanje-pakt-man-op-die-online-haat-zaaide-tegen-marokkanen-1798547613981.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/marokkaanse-geestelijke-veertig-dagen-voor-ramadan-stoppen-met-alcohol-heeft-gee</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T12:38:35.995Z</news:publication_date>
+      <news:title>Marokkaanse geestelijke: veertig dagen voor ramadan stoppen met alcohol heeft geen religieuze basis</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/marokkaanse-geestelijke-veertig-dagen-voor-ramadan-stoppen-met-alcohol-heeft-gee-1798547586363.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/marokko-op-eu-lijst-van-hoogrisicolanden-voor-schengenvisa</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T10:38:15.844Z</news:publication_date>
+      <news:title>Marokko op EU-lijst van hoogrisicolanden voor Schengenvisa</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/marokko-op-eu-lijst-van-hoogrisicolanden-voor-schengenvisa-1798540393006.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/nadia-verliet-marokko-op-haar-15e-nu-vangt-ze-in-canada-nieuwkomers-op</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T09:38:06.902Z</news:publication_date>
+      <news:title>Nadia verliet Marokko op haar 15e, nu vangt ze in Canada nieuwkomers op</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/nadia-verliet-marokko-op-haar-15e-nu-vangt-ze-in-canada-nieuwkomers-op-1798536785205.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/appartement-van-3-miljoen-dirham-in-tanger-koper-wacht-al-bijna-drie-jaar-op-sle</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T08:38:00.463Z</news:publication_date>
+      <news:title>Appartement van 3 miljoen dirham in Tanger: koper wacht al bijna drie jaar op sleutels</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/appartement-van-3-miljoen-dirham-in-tanger-koper-wacht-al-bijna-drie-jaar-op-sle-1798533178279.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/postpakket-met-marokkaanse-hasj-in-purschuim-onderschept-op-sardinie</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T07:08:22.656Z</news:publication_date>
+      <news:title>Postpakket met Marokkaanse hasj in purschuim onderschept op Sardinië</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/postpakket-met-marokkaanse-hasj-in-purschuim-onderschept-op-sardinie-1798527799988.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/rapper-maes-opgepakt-in-marrakech-frankrijk-bedankt-marokko</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T06:59:13.925Z</news:publication_date>
+      <news:title>Rapper Maes opgepakt in Marrakech: Frankrijk bedankt Marokko</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/rapper-maes-opgepakt-in-marrakech-frankrijk-bedankt-marokko-1798526049990.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/benkirane-vertelt-over-wodka-van-russische-ambassadeur-koning-mohammed-vi-moet-l</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T06:39:12.843Z</news:publication_date>
+      <news:title>Benkirane vertelt over wodka van Russische ambassadeur, koning Mohammed VI moet lachen</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/benkirane-vertelt-over-wodka-van-russische-ambassadeur-koning-mohammed-vi-moet-l-1798526015452.jpg</image:loc></image:image>
+  </url>
+  <url>
     <loc>https://www.linkrsmarokko.com/nieuws/marwan-werkt-14-uur-per-dag-voor-2000-dirham-en-ziet-geen-toekomst-in-noord-maro</loc>
     <news:news>
       <news:publication>
@@ -325,137 +433,5 @@
       <news:title>Jules Koundé viert kerst in Marrakech in traditionele djellaba</news:title>
     </news:news>
     <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/jules-kounde-viert-kerst-in-marrakech-in-traditionele-djellaba-1798381129985.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/echtpaar-woont-sinds-juli-in-auto-na-terugkeer-uit-marokko</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T13:39:08.963Z</news:publication_date>
-      <news:title>Echtpaar woont sinds juli in auto na terugkeer uit Marokko</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/echtpaar-woont-sinds-juli-in-auto-na-terugkeer-uit-marokko-1798378445400.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/rapper-maes-opgepakt-in-marokko-op-verdenking-van-opdracht-tot-moord</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T13:36:07.839Z</news:publication_date>
-      <news:title>Rapper Maes opgepakt in Marokko op verdenking van opdracht tot moord</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/rapper-maes-opgepakt-in-marokko-op-verdenking-van-opdracht-tot-moord-1798378404319.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/koffer-met-een-vreemde-label-op-jouw-naam-zo-worden-reizigers-ongewild-drugssmok</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T12:38:06.687Z</news:publication_date>
-      <news:title>Koffer met een vreemde label op jouw naam: zo worden reizigers ongewild drugssmokkelaar</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/koffer-met-een-vreemde-label-op-jouw-naam-zo-worden-reizigers-ongewild-drugssmok-1798374784308.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/spaanse-voetbalbaas-houdt-vol-wk-2030-hoort-bij-europa-finale-niet-in-marokko</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T11:37:56.217Z</news:publication_date>
-      <news:title>Spaanse voetbalbaas houdt vol: WK 2030 hoort bij Europa, finale niet in Marokko</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/spaanse-voetbalbaas-houdt-vol-wk-2030-hoort-bij-europa-finale-niet-in-marokko-1798371174380.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/straks-komt-half-marokko-hier-werken-24-jaar-later-is-miriam-harika-wethouder-va</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T10:38:01.676Z</news:publication_date>
-      <news:title>&quot;Straks komt half Marokko hier werken&quot;: 24 jaar later is Miriam Harika wethouder van Rotterdam</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/straks-komt-half-marokko-hier-werken-24-jaar-later-is-miriam-harika-wethouder-va-1798367579692.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/veerboot-atlas-uit-de-vaart-36-jaar-verbinding-nador-europa-eindigt-op-sloopwerf</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T09:38:55.112Z</news:publication_date>
-      <news:title>Veerboot Atlas uit de vaart: 36 jaar verbinding Nador-Europa eindigt op sloopwerf</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/veerboot-atlas-uit-de-vaart-36-jaar-verbinding-nador-europa-eindigt-op-sloopwerf-1798363987125.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/gadi-eisenkot-de-israelische-premier-met-marokkaanse-wortels-onder-vuur-rellen-i</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T09:35:55.799Z</news:publication_date>
-      <news:title>Gadi Eisenkot, de Israëlische premier met Marokkaanse wortels, onder vuur: rellen in Tel Aviv</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/gadi-eisenkot-de-israelische-premier-met-marokkaanse-wortels-onder-vuur-rellen-i-1798364033021.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/italiaanse-bloemist-komt-op-voor-marokkaanse-jongere-en-belandt-in-ziekenhuis</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T08:38:10.851Z</news:publication_date>
-      <news:title>Italiaanse bloemist komt op voor Marokkaanse jongere en belandt in ziekenhuis</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/italiaanse-bloemist-komt-op-voor-marokkaanse-jongere-en-belandt-in-ziekenhuis-1798360388746.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/canadees-gezin-fietst-met-50-euro-per-dag-duizenden-kilometers-door-marokko</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T07:08:16.370Z</news:publication_date>
-      <news:title>Canadees gezin fietst met 50 euro per dag duizenden kilometers door Marokko</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/canadees-gezin-fietst-met-50-euro-per-dag-duizenden-kilometers-door-marokko-1798354993752.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/hicham-23-kwam-voor-de-liefde-naar-ceuta-en-slaapt-nu-in-het-bos</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T06:58:45.230Z</news:publication_date>
-      <news:title>Hicham (23) kwam voor de liefde naar Ceuta en slaapt nu in het bos</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/hicham-23-kwam-voor-de-liefde-naar-ceuta-en-slaapt-nu-in-het-bos-1798353222483.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/kapper-spaarde-twee-jaar-voor-vakantie-in-marokko-politie-neemt-18-000-euro-cont</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T06:38:44.348Z</news:publication_date>
-      <news:title>Kapper spaarde twee jaar voor vakantie in Marokko, politie neemt 18.000 euro contant af</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/kapper-spaarde-twee-jaar-voor-vakantie-in-marokko-politie-neemt-18-000-euro-cont-1798353186942.jpg</image:loc></image:image>
   </url>
 </urlset>
