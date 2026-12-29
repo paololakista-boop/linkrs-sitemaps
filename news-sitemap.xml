@@ -3,6 +3,90 @@
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9"
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/wisselkoers-euro-dirham-dirham-wint-terrein-tegenover-de-euro-en-de-dollar</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T19:58:49.876Z</news:publication_date>
+      <news:title>Wisselkoers euro-dirham: dirham wint terrein tegenover de euro en de dollar</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/wisselkoers-euro-dirham-dirham-wint-terrein-tegenover-de-euro-en-de-dollar-1798572827218.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/vluchten-vanuit-israel-naar-marrakech-stijgen-met-112-procent-tickets-fors-goedk</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T19:38:49.018Z</news:publication_date>
+      <news:title>Vluchten vanuit Israël naar Marrakech stijgen met 112 procent, tickets fors goedkoper</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/vluchten-vanuit-israel-naar-marrakech-stijgen-met-112-procent-tickets-fors-goedk-1798572789480.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/spaargeld-van-marokkanen-in-het-buitenland-moet-projecten-in-draa-tafilalet-fina</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T18:39:19.209Z</news:publication_date>
+      <news:title>Spaargeld van Marokkanen in het buitenland moet projecten in Drâa-Tafilalet financieren</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/spaargeld-van-marokkanen-in-het-buitenland-moet-projecten-in-draa-tafilalet-fina-1798569213354.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/zoon-van-franse-verpleegster-overleden-na-ongeluk-in-marrakech-beroofd-terwijl-h</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T16:13:06.259Z</news:publication_date>
+      <news:title>Zoon van Franse verpleegster overleden na ongeluk in Marrakech, beroofd terwijl hij op hulp wachtte</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/zoon-van-franse-verpleegster-overleden-na-ongeluk-in-marrakech-beroofd-terwijl-h-1798560483745.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/afspraak-bij-oogarts-pas-in-2028-70-jarige-vrouw-uit-m-rirt-wacht-408-dagen</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T15:08:27.506Z</news:publication_date>
+      <news:title>Afspraak bij oogarts pas in 2028: 70-jarige vrouw uit M&apos;rirt wacht 408 dagen</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/afspraak-bij-oogarts-pas-in-2028-70-jarige-vrouw-uit-m-rirt-wacht-408-dagen-1798556603727.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/wk-2030-wie-beschermt-de-bouwvakkers-op-de-marokkaanse-werven</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T14:37:53.720Z</news:publication_date>
+      <news:title>WK 2030: wie beschermt de bouwvakkers op de Marokkaanse werven?</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/wk-2030-wie-beschermt-de-bouwvakkers-op-de-marokkaanse-werven-1798554771174.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/marokko-verhoogt-sociale-steun-vanaf-1-januari-ramadan-wordt-de-eerste-test</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T13:58:43.234Z</news:publication_date>
+      <news:title>Marokko verhoogt sociale steun vanaf 1 januari, ramadan wordt de eerste test</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/marokko-verhoogt-sociale-steun-vanaf-1-januari-ramadan-wordt-de-eerste-test-1798551220918.jpg</image:loc></image:image>
+  </url>
+  <url>
     <loc>https://www.linkrsmarokko.com/nieuws/wisselkoers-euro-dirham-wat-is-1-euro-waard-in-marokko-op-29-december</loc>
     <news:news>
       <news:publication>
@@ -373,65 +457,5 @@
       <news:title>Marokkaans-Canadese komiek Rachid Badouri zat 13 jaar in sekte die zijn huwelijk verbood</news:title>
     </news:news>
     <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/marokkaans-canadese-komiek-rachid-badouri-zat-13-jaar-in-sekte-die-zijn-huwelijk-1798407196514.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/oudjaar-2026-in-marokko-van-gastronomische-diners-tot-ontsnappen-aan-de-stadsdru</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T16:38:07.180Z</news:publication_date>
-      <news:title>Oudjaar 2026 in Marokko: van gastronomische diners tot ontsnappen aan de stadsdrukte</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/oudjaar-2026-in-marokko-van-gastronomische-diners-tot-ontsnappen-aan-de-stadsdru-1798389184804.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/nederland-past-regels-voor-kinderbijslag-in-marokko-aan-wie-schulden-heeft-krijg</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T15:38:28.486Z</news:publication_date>
-      <news:title>Nederland past regels voor kinderbijslag in Marokko aan: wie schulden heeft, krijgt mogelijk kwijtschelding</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/nederland-past-regels-voor-kinderbijslag-in-marokko-aan-wie-schulden-heeft-krijg-1798385605162.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/bijna-41-000-kinderen-met-marokkaanse-roots-op-nederlandse-basisscholen-96-in-ne</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T15:05:07.613Z</news:publication_date>
-      <news:title>Bijna 41.000 kinderen met Marokkaanse roots op Nederlandse basisscholen, 96% in Nederland geboren</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/bijna-41-000-kinderen-met-marokkaanse-roots-op-nederlandse-basisscholen-96-in-ne-1798383589574.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/marokkaanse-sportjournalist-mohamed-zaman-overleden-na-lange-ziekte</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T15:02:08.407Z</news:publication_date>
-      <news:title>Marokkaanse sportjournalist Mohamed Zaman overleden na lange ziekte</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/marokkaanse-sportjournalist-mohamed-zaman-overleden-na-lange-ziekte-1798383605315.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/jules-kounde-viert-kerst-in-marrakech-in-traditionele-djellaba</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T14:43:57.069Z</news:publication_date>
-      <news:title>Jules Koundé viert kerst in Marrakech in traditionele djellaba</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/jules-kounde-viert-kerst-in-marrakech-in-traditionele-djellaba-1798381129985.jpg</image:loc></image:image>
   </url>
 </urlset>
