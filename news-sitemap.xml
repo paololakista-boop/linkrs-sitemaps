@@ -3,6 +3,114 @@
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9"
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/mechelen-sluit-marokkaans-theehuis-om-drugsoverlast</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T15:08:05.820Z</news:publication_date>
+      <news:title>Mechelen sluit Marokkaans theehuis om drugsoverlast</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/mechelen-sluit-marokkaans-theehuis-om-drugsoverlast-1798642982861.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/turkije-pakte-dit-jaar-ruim-4-100-marokkaanse-migranten-op</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T14:38:03.868Z</news:publication_date>
+      <news:title>Turkije pakte dit jaar ruim 4.100 Marokkaanse migranten op</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/turkije-pakte-dit-jaar-ruim-4-100-marokkaanse-migranten-op-1798641158381.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/aartsbisschop-van-rabat-stapt-op-na-beschuldigingen-van-seksueel-geweld</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T14:35:04.670Z</news:publication_date>
+      <news:title>Aartsbisschop van Rabat stapt op na beschuldigingen van seksueel geweld</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/aartsbisschop-van-rabat-stapt-op-na-beschuldigingen-van-seksueel-geweld-1798641181354.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/achraf-hakimi-verkozen-tot-beste-verdediger-van-2026-bij-globe-soccer-awards</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T13:58:53.950Z</news:publication_date>
+      <news:title>Achraf Hakimi verkozen tot beste verdediger van 2026 bij Globe Soccer Awards</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/achraf-hakimi-verkozen-tot-beste-verdediger-van-2026-bij-globe-soccer-awards-1798637630962.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/gewerkt-in-spanje-en-marokko-zo-telt-je-arbeidsongeschiktheid-mee</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T13:38:52.993Z</news:publication_date>
+      <news:title>Gewerkt in Spanje én Marokko: zo telt je arbeidsongeschiktheid mee</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/gewerkt-in-spanje-en-marokko-zo-telt-je-arbeidsongeschiktheid-mee-1798637604957.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/finale-wk-2030-waarom-het-grand-stade-hassan-ii-groter-is-dan-bernabeu-en-camp-n</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T12:38:09.063Z</news:publication_date>
+      <news:title>Finale WK 2030: waarom het Grand Stade Hassan II groter is dan Bernabéu en Camp Nou</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/finale-wk-2030-waarom-het-grand-stade-hassan-ii-groter-is-dan-bernabeu-en-camp-n-1798633987072.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/nieuwe-kentekenplaten-in-marokko-wie-moet-voor-31-december-wisselen</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T11:37:51.479Z</news:publication_date>
+      <news:title>Nieuwe kentekenplaten in Marokko: wie moet voor 31 december wisselen?</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/nieuwe-kentekenplaten-in-marokko-wie-moet-voor-31-december-wisselen-1798630369435.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/euro-naar-dirham-de-wisselkoersen-van-woensdag-30-december</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T10:38:17.472Z</news:publication_date>
+      <news:title>Euro naar dirham: de wisselkoersen van woensdag 30 december</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/euro-naar-dirham-de-wisselkoersen-van-woensdag-30-december-1798626794895.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/sami-ouaissa-twijfelt-nog-tussen-nederland-en-marokko</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T09:38:10.144Z</news:publication_date>
+      <news:title>Sami Ouaissa twijfelt nog tussen Nederland en Marokko</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/sami-ouaissa-twijfelt-nog-tussen-nederland-en-marokko-1798623187895.jpg</image:loc></image:image>
+  </url>
+  <url>
     <loc>https://www.linkrsmarokko.com/nieuws/autobelasting-in-marokko-betaal-je-vignette-op-tijd-of-de-boete-loopt-op-tot-100</loc>
     <news:news>
       <news:publication>
@@ -301,137 +409,5 @@
       <news:title>Europese CO2-heffing treft Marokkaanse kmo&apos;s vanaf 2028</news:title>
     </news:news>
     <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/europese-co2-heffing-treft-marokkaanse-kmo-s-vanaf-2028-1798479231479.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/meer-schapen-voor-offerfeest-2027-in-marokko-dankzij-jonge-lammeren</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-28T17:38:55.140Z</news:publication_date>
-      <news:title>Meer schapen voor offerfeest 2027 in Marokko dankzij jonge lammeren</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/meer-schapen-voor-offerfeest-2027-in-marokko-dankzij-jonge-lammeren-1798479200135.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/japan-koopt-bijna-1-000-ton-marokkaanse-tonijn-spanje-valt-af</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-28T15:49:46.264Z</news:publication_date>
-      <news:title>Japan koopt bijna 1.000 ton Marokkaanse tonijn, Spanje valt af</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/japan-koopt-bijna-1-000-ton-marokkaanse-tonijn-spanje-valt-af-1798470282354.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/ilias-akhomach-op-weg-naar-valencia-transfer-in-laatste-fase</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-28T15:29:45.493Z</news:publication_date>
-      <news:title>Ilias Akhomach op weg naar Valencia: transfer in laatste fase</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/ilias-akhomach-op-weg-naar-valencia-transfer-in-laatste-fase-1798470249509.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/rapper-toto-onder-vuur-na-concert-in-agadir-wat-tonen-de-beelden-echt</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-28T15:09:44.629Z</news:publication_date>
-      <news:title>Rapper Toto onder vuur na concert in Agadir: wat tonen de beelden echt?</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/rapper-toto-onder-vuur-na-concert-in-agadir-wat-tonen-de-beelden-echt-1798470226163.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/marokko-stijgt-naar-negende-in-fa-ranglijst-wat-engelse-transfers-makkelijker-ma</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-28T14:58:56.544Z</news:publication_date>
-      <news:title>Marokko stijgt naar negende in FA-ranglijst, wat Engelse transfers makkelijker maakt</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/marokko-stijgt-naar-negende-in-fa-ranglijst-wat-engelse-transfers-makkelijker-ma-1798468433282.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/marokko-lost-china-af-als-grootste-leverancier-van-kunstmest-aan-japan</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-28T14:38:55.629Z</news:publication_date>
-      <news:title>Marokko lost China af als grootste leverancier van kunstmest aan Japan</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/marokko-lost-china-af-als-grootste-leverancier-van-kunstmest-aan-japan-1798468399781.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/rechter-fluit-nederland-terug-kwetsbare-marokkaanse-asielzoeker-mag-niet-zomaar-</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-28T13:39:01.210Z</news:publication_date>
-      <news:title>Rechter fluit Nederland terug: kwetsbare Marokkaanse asielzoeker mag niet zomaar naar Spanje</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/rechter-fluit-nederland-terug-kwetsbare-marokkaanse-asielzoeker-mag-niet-zomaar--1798464803802.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/rabat-organiseert-play-offs-en-finale-basketball-africa-league-in-mei-2027</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-28T12:37:49.114Z</news:publication_date>
-      <news:title>Rabat organiseert play-offs en finale Basketball Africa League in mei 2027</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/rabat-organiseert-play-offs-en-finale-basketball-africa-league-in-mei-2027-1798461165614.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/mauritaanse-student-vermist-in-rabat-familie-doet-oproep</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-28T11:43:47.317Z</news:publication_date>
-      <news:title>Mauritaanse student vermist in Rabat: familie doet oproep</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/mauritaanse-student-vermist-in-rabat-familie-doet-oproep-1798457622892.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/marokkaanse-jongen-van-13-verliest-hand-door-explosie-bij-napels</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-28T11:35:46.358Z</news:publication_date>
-      <news:title>Marokkaanse jongen van 13 verliest hand door explosie bij Napels</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/marokkaanse-jongen-van-13-verliest-hand-door-explosie-bij-napels-1798457598164.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/urenlange-files-aan-grens-melilla-marokkaanse-media-wijzen-naar-spanje</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-28T10:38:41.714Z</news:publication_date>
-      <news:title>Urenlange files aan grens Melilla: Marokkaanse media wijzen naar Spanje</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/urenlange-files-aan-grens-melilla-marokkaanse-media-wijzen-naar-spanje-1798454018198.jpg</image:loc></image:image>
   </url>
 </urlset>
