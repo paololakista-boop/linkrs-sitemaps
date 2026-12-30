@@ -3,6 +3,54 @@
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9"
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/na-scheiding-slaapt-marokkaanse-vader-in-zijn-auto-zodat-dochter-in-huis-kan-bli</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T19:36:30.107Z</news:publication_date>
+      <news:title>Na scheiding slaapt Marokkaanse vader in zijn auto zodat dochter in huis kan blijven</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/na-scheiding-slaapt-marokkaanse-vader-in-zijn-auto-zodat-dochter-in-huis-kan-bli-1798657887285.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/ashraf-sekkaki-in-marokko-vrijgelaten-en-meteen-weer-opgepakt</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T19:16:29.072Z</news:publication_date>
+      <news:title>Ashraf Sekkaki in Marokko vrijgelaten en meteen weer opgepakt</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/ashraf-sekkaki-in-marokko-vrijgelaten-en-meteen-weer-opgepakt-1798657848106.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/benkirane-blijft-bij-zijn-verhaal-over-fles-wodka-van-russische-ambassadeur</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T18:58:46.118Z</news:publication_date>
+      <news:title>Benkirane blijft bij zijn verhaal over fles wodka van Russische ambassadeur</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/benkirane-blijft-bij-zijn-verhaal-over-fles-wodka-van-russische-ambassadeur-1798655619576.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/w18-kaart-in-marokko-aanvraag-en-verlenging-vanaf-januari-2027-volledig-online</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T17:58:14.463Z</news:publication_date>
+      <news:title>W18-kaart in Marokko: aanvraag en verlenging vanaf januari 2027 volledig online</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/w18-kaart-in-marokko-aanvraag-en-verlenging-vanaf-januari-2027-volledig-online-1798651987946.jpg</image:loc></image:image>
+  </url>
+  <url>
     <loc>https://www.linkrsmarokko.com/nieuws/mechelen-sluit-marokkaans-theehuis-om-drugsoverlast</loc>
     <news:news>
       <news:publication>
@@ -349,65 +397,5 @@
       <news:title>Benkirane vertelt over wodka van Russische ambassadeur, koning Mohammed VI moet lachen</news:title>
     </news:news>
     <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/benkirane-vertelt-over-wodka-van-russische-ambassadeur-koning-mohammed-vi-moet-l-1798526015452.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/marwan-werkt-14-uur-per-dag-voor-2000-dirham-en-ziet-geen-toekomst-in-noord-maro</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-28T19:38:04.095Z</news:publication_date>
-      <news:title>Marwan werkt 14 uur per dag voor 2000 dirham en ziet geen toekomst in Noord-Marokko</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/marwan-werkt-14-uur-per-dag-voor-2000-dirham-en-ziet-geen-toekomst-in-noord-maro-1798486382035.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/rapper-elgrande-toto-onder-vuur-onderzoek-in-agadir-na-klachten-over-optredens</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-28T18:49:21.432Z</news:publication_date>
-      <news:title>Rapper ElGrande Toto onder vuur: onderzoek in Agadir na klachten over optredens</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/rapper-elgrande-toto-onder-vuur-onderzoek-in-agadir-na-klachten-over-optredens-1798482256886.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/rapper-toto-zet-parlement-op-stelten-foto-s-uit-frankrijk-aangezien-voor-agadir</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-28T18:29:20.570Z</news:publication_date>
-      <news:title>Rapper Toto zet parlement op stelten: foto&apos;s uit Frankrijk aangezien voor Agadir</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/rapper-toto-zet-parlement-op-stelten-foto-s-uit-frankrijk-aangezien-voor-agadir-1798482229748.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/achraf-hakimi-uitgeroepen-tot-beste-verdediger-ter-wereld-bij-globe-soccer-award</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-28T18:26:19.740Z</news:publication_date>
-      <news:title>Achraf Hakimi uitgeroepen tot beste verdediger ter wereld bij Globe Soccer Awards 2026</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/achraf-hakimi-uitgeroepen-tot-beste-verdediger-ter-wereld-bij-globe-soccer-award-1798482185276.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/europese-co2-heffing-treft-marokkaanse-kmo-s-vanaf-2028</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-28T17:58:56.286Z</news:publication_date>
-      <news:title>Europese CO2-heffing treft Marokkaanse kmo&apos;s vanaf 2028</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/europese-co2-heffing-treft-marokkaanse-kmo-s-vanaf-2028-1798479231479.jpg</image:loc></image:image>
   </url>
 </urlset>
