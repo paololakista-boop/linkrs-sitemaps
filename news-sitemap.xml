@@ -3,6 +3,54 @@
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9"
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/autobelasting-in-marokko-betaal-je-vignette-op-tijd-of-de-boete-loopt-op-tot-100</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T08:37:51.487Z</news:publication_date>
+      <news:title>Autobelasting in Marokko: betaal je vignette op tijd of de boete loopt op tot 100 procent</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/autobelasting-in-marokko-betaal-je-vignette-op-tijd-of-de-boete-loopt-op-tot-100-1798619568337.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/marokko-exporteert-voor-meer-dan-een-miljard-euro-groente-en-fruit-naar-spanje</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T07:49:12.898Z</news:publication_date>
+      <news:title>Marokko exporteert voor meer dan een miljard euro groente en fruit naar Spanje</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/marokko-exporteert-voor-meer-dan-een-miljard-euro-groente-en-fruit-naar-spanje-1798614248565.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/onrust-in-straat-van-hormuz-bedreigt-marokkaanse-economie-in-2027</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T07:29:12.174Z</news:publication_date>
+      <news:title>Onrust in Straat van Hormuz bedreigt Marokkaanse economie in 2027</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/onrust-in-straat-van-hormuz-bedreigt-marokkaanse-economie-in-2027-1798614217547.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/een-brief-aan-burgemeester-aboutaleb-gaf-de-carriere-van-meryem-een-nieuwe-wendi</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T07:09:11.088Z</news:publication_date>
+      <news:title>Eén brief aan burgemeester Aboutaleb gaf de carrière van Meryem een nieuwe wending</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/een-brief-aan-burgemeester-aboutaleb-gaf-de-carriere-van-meryem-een-nieuwe-wendi-1798614176487.jpg</image:loc></image:image>
+  </url>
+  <url>
     <loc>https://www.linkrsmarokko.com/nieuws/wisselkoers-euro-dirham-dirham-wint-terrein-tegenover-de-euro-en-de-dollar</loc>
     <news:news>
       <news:publication>
@@ -385,41 +433,5 @@
       <news:title>Urenlange files aan grens Melilla: Marokkaanse media wijzen naar Spanje</news:title>
     </news:news>
     <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/urenlange-files-aan-grens-melilla-marokkaanse-media-wijzen-naar-spanje-1798454018198.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/dakar-rally-2027-keert-terug-naar-marokko-data-route-en-gratis-toegang-voor-toes</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-28T08:38:06.636Z</news:publication_date>
-      <news:title>Dakar Rally 2027 keert terug naar Marokko: data, route en gratis toegang voor toeschouwers</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/dakar-rally-2027-keert-terug-naar-marokko-data-route-en-gratis-toegang-voor-toes-1798446783926.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/marokko-wordt-grootste-afrikaanse-afnemer-van-japanse-hybride-auto-s</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-28T07:08:39.425Z</news:publication_date>
-      <news:title>Marokko wordt grootste Afrikaanse afnemer van Japanse hybride auto&apos;s</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/marokko-wordt-grootste-afrikaanse-afnemer-van-japanse-hybride-auto-s-1798441387268.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/emirates-werft-cabinepersoneel-in-marokko-3-061-dollar-per-maand-en-gratis-wonin</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-28T06:38:02.784Z</news:publication_date>
-      <news:title>Emirates werft cabinepersoneel in Marokko: 3.061 dollar per maand en gratis woning in Dubai</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/emirates-werft-cabinepersoneel-in-marokko-3-061-dollar-per-maand-en-gratis-wonin-1798439581103.jpg</image:loc></image:image>
   </url>
 </urlset>
