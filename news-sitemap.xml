@@ -3,6 +3,102 @@
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9"
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/toeriste-betaalt-1-200-dirham-voor-hennatattoo-in-marrakech-vrouw-opgepakt</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-31T15:09:34.312Z</news:publication_date>
+      <news:title>Toeriste betaalt 1.200 dirham voor hennatattoo in Marrakech, vrouw opgepakt</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/toeriste-betaalt-1-200-dirham-voor-hennatattoo-in-marrakech-vrouw-opgepakt-1798729397751.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/marokkaans-handelstekort-groeit-ondanks-stijgende-export</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-31T14:58:23.977Z</news:publication_date>
+      <news:title>Marokkaans handelstekort groeit ondanks stijgende export</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/marokkaans-handelstekort-groeit-ondanks-stijgende-export-1798727601065.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/brandstofprijzen-in-marokko-dalen-diesel-opnieuw-onder-15-dirham-per-liter</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-31T14:38:23.092Z</news:publication_date>
+      <news:title>Brandstofprijzen in Marokko dalen: diesel opnieuw onder 15 dirham per liter</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/brandstofprijzen-in-marokko-dalen-diesel-opnieuw-onder-15-dirham-per-liter-1798727554634.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/marokkaans-voetbaljaar-2026-van-verloren-can-finale-tot-wk-kwartfinale</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-31T13:37:52.138Z</news:publication_date>
+      <news:title>Marokkaans voetbaljaar 2026: van verloren CAN-finale tot WK-kwartfinale</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/marokkaans-voetbaljaar-2026-van-verloren-can-finale-tot-wk-kwartfinale-1798723969434.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/uitslag-wydad-casablanca-as-far-wydad-wint-de-classico-met-1-0</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-31T10:34:10.007Z</news:publication_date>
+      <news:title>Uitslag Wydad Casablanca-AS FAR: Wydad wint de Classico met 1-0</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/uitslag-wydad-casablanca-as-far-wydad-wint-de-classico-met-1-0-1798713128309.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/dakar-rally-2027-wijkt-uit-naar-marokko-met-smara-als-draaischijf</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-31T08:37:59.019Z</news:publication_date>
+      <news:title>Dakar-rally 2027 wijkt uit naar Marokko met Smara als draaischijf</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/dakar-rally-2027-wijkt-uit-naar-marokko-met-smara-als-draaischijf-1798705975832.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/vueling-opent-directe-vlucht-barcelona-errachidia-naar-de-poort-van-de-woestijn</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-31T07:58:08.765Z</news:publication_date>
+      <news:title>Vueling opent directe vlucht Barcelona-Errachidia naar de poort van de woestijn</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/vueling-opent-directe-vlucht-barcelona-errachidia-naar-de-poort-van-de-woestijn-1798702384416.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/marokkaanse-scrubhandschoen-maakt-zineb-s-merk-your-saha-groot-nu-in-62-landen</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-31T07:38:07.491Z</news:publication_date>
+      <news:title>Marokkaanse scrubhandschoen maakt Zineb&apos;s merk Your Saha groot: nu in 62 landen</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/marokkaanse-scrubhandschoen-maakt-zineb-s-merk-your-saha-groot-nu-in-62-landen-1798702352803.jpg</image:loc></image:image>
+  </url>
+  <url>
     <loc>https://www.linkrsmarokko.com/nieuws/marokkaanse-kinderen-in-nederland-anderhalf-keer-vaker-op-speciaal-basisonderwij</loc>
     <news:news>
       <news:publication>
@@ -265,137 +361,5 @@
       <news:title>Zoon van Franse verpleegster overleden na ongeluk in Marrakech, beroofd terwijl hij op hulp wachtte</news:title>
     </news:news>
     <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/zoon-van-franse-verpleegster-overleden-na-ongeluk-in-marrakech-beroofd-terwijl-h-1798560483745.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/afspraak-bij-oogarts-pas-in-2028-70-jarige-vrouw-uit-m-rirt-wacht-408-dagen</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29T15:08:27.506Z</news:publication_date>
-      <news:title>Afspraak bij oogarts pas in 2028: 70-jarige vrouw uit M&apos;rirt wacht 408 dagen</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/afspraak-bij-oogarts-pas-in-2028-70-jarige-vrouw-uit-m-rirt-wacht-408-dagen-1798556603727.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/wk-2030-wie-beschermt-de-bouwvakkers-op-de-marokkaanse-werven</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29T14:37:53.720Z</news:publication_date>
-      <news:title>WK 2030: wie beschermt de bouwvakkers op de Marokkaanse werven?</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/wk-2030-wie-beschermt-de-bouwvakkers-op-de-marokkaanse-werven-1798554771174.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/marokko-verhoogt-sociale-steun-vanaf-1-januari-ramadan-wordt-de-eerste-test</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29T13:58:43.234Z</news:publication_date>
-      <news:title>Marokko verhoogt sociale steun vanaf 1 januari, ramadan wordt de eerste test</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/marokko-verhoogt-sociale-steun-vanaf-1-januari-ramadan-wordt-de-eerste-test-1798551220918.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/wisselkoers-euro-dirham-wat-is-1-euro-waard-in-marokko-op-29-december</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29T13:38:42.569Z</news:publication_date>
-      <news:title>Wisselkoers euro-dirham: wat is 1 euro waard in Marokko op 29 december?</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/wisselkoers-euro-dirham-wat-is-1-euro-waard-in-marokko-op-29-december-1798551179838.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/spanje-pakt-man-op-die-online-haat-zaaide-tegen-marokkanen</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29T12:58:37.081Z</news:publication_date>
-      <news:title>Spanje pakt man op die online haat zaaide tegen Marokkanen</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/spanje-pakt-man-op-die-online-haat-zaaide-tegen-marokkanen-1798547613981.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/marokkaanse-geestelijke-veertig-dagen-voor-ramadan-stoppen-met-alcohol-heeft-gee</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29T12:38:35.995Z</news:publication_date>
-      <news:title>Marokkaanse geestelijke: veertig dagen voor ramadan stoppen met alcohol heeft geen religieuze basis</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/marokkaanse-geestelijke-veertig-dagen-voor-ramadan-stoppen-met-alcohol-heeft-gee-1798547586363.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/marokko-op-eu-lijst-van-hoogrisicolanden-voor-schengenvisa</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29T10:38:15.844Z</news:publication_date>
-      <news:title>Marokko op EU-lijst van hoogrisicolanden voor Schengenvisa</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/marokko-op-eu-lijst-van-hoogrisicolanden-voor-schengenvisa-1798540393006.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/nadia-verliet-marokko-op-haar-15e-nu-vangt-ze-in-canada-nieuwkomers-op</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29T09:38:06.902Z</news:publication_date>
-      <news:title>Nadia verliet Marokko op haar 15e, nu vangt ze in Canada nieuwkomers op</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/nadia-verliet-marokko-op-haar-15e-nu-vangt-ze-in-canada-nieuwkomers-op-1798536785205.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/appartement-van-3-miljoen-dirham-in-tanger-koper-wacht-al-bijna-drie-jaar-op-sle</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29T08:38:00.463Z</news:publication_date>
-      <news:title>Appartement van 3 miljoen dirham in Tanger: koper wacht al bijna drie jaar op sleutels</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/appartement-van-3-miljoen-dirham-in-tanger-koper-wacht-al-bijna-drie-jaar-op-sle-1798533178279.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/postpakket-met-marokkaanse-hasj-in-purschuim-onderschept-op-sardinie</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29T07:08:22.656Z</news:publication_date>
-      <news:title>Postpakket met Marokkaanse hasj in purschuim onderschept op Sardinië</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/postpakket-met-marokkaanse-hasj-in-purschuim-onderschept-op-sardinie-1798527799988.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/rapper-maes-opgepakt-in-marrakech-frankrijk-bedankt-marokko</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29T06:59:13.925Z</news:publication_date>
-      <news:title>Rapper Maes opgepakt in Marrakech: Frankrijk bedankt Marokko</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/rapper-maes-opgepakt-in-marrakech-frankrijk-bedankt-marokko-1798526049990.jpg</image:loc></image:image>
   </url>
 </urlset>
