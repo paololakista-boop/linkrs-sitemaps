@@ -3,6 +3,126 @@
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9"
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/ashraf-sekkaki-opnieuw-opgepakt-in-marokko-na-korte-vrijlating</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-31T20:38:58.629Z</news:publication_date>
+      <news:title>Ashraf Sekkaki opnieuw opgepakt in Marokko na korte vrijlating</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/ashraf-sekkaki-opnieuw-opgepakt-in-marokko-na-korte-vrijlating-1798749234525.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/luchthaven-marrakech-menara-verwerkt-voor-het-eerst-11-miljoen-passagiers-in-een</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-31T19:38:22.989Z</news:publication_date>
+      <news:title>Luchthaven Marrakech-Menara verwerkt voor het eerst 11 miljoen passagiers in één jaar</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/luchthaven-marrakech-menara-verwerkt-voor-het-eerst-11-miljoen-passagiers-in-een-1798745571651.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/zwaar-ongeluk-bij-settat-moeder-grootmoeder-en-meisje-omgekomen-op-snelweg-naar-</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-31T19:35:24.234Z</news:publication_date>
+      <news:title>Zwaar ongeluk bij Settat: moeder, grootmoeder en meisje omgekomen op snelweg naar Casablanca</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/zwaar-ongeluk-bij-settat-moeder-grootmoeder-en-meisje-omgekomen-op-snelweg-naar--1798745600282.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/begroting-2027-in-marokko-vlees-goedkoper-sigaretten-en-smartphones-duurder</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-31T18:38:44.278Z</news:publication_date>
+      <news:title>Begroting 2027 in Marokko: vlees goedkoper, sigaretten en smartphones duurder</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/begroting-2027-in-marokko-vlees-goedkoper-sigaretten-en-smartphones-duurder-1798741995390.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/aangespoelde-speedboot-op-strand-bij-el-jadida-duidt-op-mensensmokkel</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-31T18:35:45.026Z</news:publication_date>
+      <news:title>Aangespoelde speedboot op strand bij El Jadida duidt op mensensmokkel</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/aangespoelde-speedboot-op-strand-bij-el-jadida-duidt-op-mensensmokkel-1798742022027.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/oudejaarsdrukte-op-marokkaanse-wegen-verkeersbureau-narsa-roept-op-tot-waakzaamh</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-31T17:37:31.881Z</news:publication_date>
+      <news:title>Oudejaarsdrukte op Marokkaanse wegen: verkeersbureau NARSA roept op tot waakzaamheid</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/oudejaarsdrukte-op-marokkaanse-wegen-verkeersbureau-narsa-roept-op-tot-waakzaamh-1798738348734.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/visumaanvraag-marokkaan-sneuvelt-advocaat-maakt-hem-12-jaar-ouder-dan-hij-is</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-31T17:07:16.225Z</news:publication_date>
+      <news:title>Visumaanvraag Marokkaan sneuvelt: advocaat maakt hem 12 jaar ouder dan hij is</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/visumaanvraag-marokkaan-sneuvelt-advocaat-maakt-hem-12-jaar-ouder-dan-hij-is-1798736533389.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/tanger-oncorad-voert-eerste-robotgestuurde-nieroperatie-van-afrika-uit</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-31T16:20:59.147Z</news:publication_date>
+      <news:title>Tanger: Oncorad voert eerste robotgestuurde nieroperatie van Afrika uit</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/tanger-oncorad-voert-eerste-robotgestuurde-nieroperatie-van-afrika-uit-1798732552603.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/nieuwe-tarieven-tram-en-busway-casablanca-vanaf-1-januari</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-31T15:49:39.372Z</news:publication_date>
+      <news:title>Nieuwe tarieven tram en busway Casablanca vanaf 1 januari</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/nieuwe-tarieven-tram-en-busway-casablanca-vanaf-1-januari-1798729470969.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/tiktokker-hamza-43-trekt-met-buurtbewoners-door-borgerhout-tegen-oudejaarsrellen</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-31T15:38:19.912Z</news:publication_date>
+      <news:title>Tiktokker Hamza (43) trekt met buurtbewoners door Borgerhout tegen oudejaarsrellen</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/tiktokker-hamza-43-trekt-met-buurtbewoners-door-borgerhout-tegen-oudejaarsrellen-1798731153791.jpg</image:loc></image:image>
+  </url>
+  <url>
     <loc>https://www.linkrsmarokko.com/nieuws/toeriste-betaalt-1-200-dirham-voor-hennatattoo-in-marrakech-vrouw-opgepakt</loc>
     <news:news>
       <news:publication>
@@ -313,53 +433,5 @@
       <news:title>Eén brief aan burgemeester Aboutaleb gaf de carrière van Meryem een nieuwe wending</news:title>
     </news:news>
     <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/een-brief-aan-burgemeester-aboutaleb-gaf-de-carriere-van-meryem-een-nieuwe-wendi-1798614176487.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/wisselkoers-euro-dirham-dirham-wint-terrein-tegenover-de-euro-en-de-dollar</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29T19:58:49.876Z</news:publication_date>
-      <news:title>Wisselkoers euro-dirham: dirham wint terrein tegenover de euro en de dollar</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/wisselkoers-euro-dirham-dirham-wint-terrein-tegenover-de-euro-en-de-dollar-1798572827218.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/vluchten-vanuit-israel-naar-marrakech-stijgen-met-112-procent-tickets-fors-goedk</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29T19:38:49.018Z</news:publication_date>
-      <news:title>Vluchten vanuit Israël naar Marrakech stijgen met 112 procent, tickets fors goedkoper</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/vluchten-vanuit-israel-naar-marrakech-stijgen-met-112-procent-tickets-fors-goedk-1798572789480.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/spaargeld-van-marokkanen-in-het-buitenland-moet-projecten-in-draa-tafilalet-fina</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29T18:39:19.209Z</news:publication_date>
-      <news:title>Spaargeld van Marokkanen in het buitenland moet projecten in Drâa-Tafilalet financieren</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/spaargeld-van-marokkanen-in-het-buitenland-moet-projecten-in-draa-tafilalet-fina-1798569213354.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/zoon-van-franse-verpleegster-overleden-na-ongeluk-in-marrakech-beroofd-terwijl-h</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29T16:13:06.259Z</news:publication_date>
-      <news:title>Zoon van Franse verpleegster overleden na ongeluk in Marrakech, beroofd terwijl hij op hulp wachtte</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/zoon-van-franse-verpleegster-overleden-na-ongeluk-in-marrakech-beroofd-terwijl-h-1798560483745.jpg</image:loc></image:image>
   </url>
 </urlset>
