@@ -3,6 +3,18 @@
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9"
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/marokkaanse-kinderen-in-nederland-anderhalf-keer-vaker-op-speciaal-basisonderwij</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-31T06:38:03.060Z</news:publication_date>
+      <news:title>Marokkaanse kinderen in Nederland anderhalf keer vaker op speciaal basisonderwijs</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/marokkaanse-kinderen-in-nederland-anderhalf-keer-vaker-op-speciaal-basisonderwij-1798698745558.jpg</image:loc></image:image>
+  </url>
+  <url>
     <loc>https://www.linkrsmarokko.com/nieuws/na-scheiding-slaapt-marokkaanse-vader-in-zijn-auto-zodat-dochter-in-huis-kan-bli</loc>
     <news:news>
       <news:publication>
@@ -385,17 +397,5 @@
       <news:title>Rapper Maes opgepakt in Marrakech: Frankrijk bedankt Marokko</news:title>
     </news:news>
     <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/rapper-maes-opgepakt-in-marrakech-frankrijk-bedankt-marokko-1798526049990.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/benkirane-vertelt-over-wodka-van-russische-ambassadeur-koning-mohammed-vi-moet-l</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29T06:39:12.843Z</news:publication_date>
-      <news:title>Benkirane vertelt over wodka van Russische ambassadeur, koning Mohammed VI moet lachen</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/benkirane-vertelt-over-wodka-van-russische-ambassadeur-koning-mohammed-vi-moet-l-1798526015452.jpg</image:loc></image:image>
   </url>
 </urlset>
