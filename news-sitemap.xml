@@ -3,6 +3,78 @@
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9"
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/marokkanen-in-libie-hopen-op-terugkeer-maar-hoge-boetes-blijven-het-grote-struik</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01T10:37:39.843Z</news:publication_date>
+      <news:title>Marokkanen in Libië hopen op terugkeer, maar hoge boetes blijven het grote struikelblok</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/marokkanen-in-libie-hopen-op-terugkeer-maar-hoge-boetes-blijven-het-grote-struik-1798799557544.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/nieuwe-douanedrempels-in-2027-tot-14-100-dirham-aan-bagage-zonder-oorsprongscert</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01T09:37:33.361Z</news:publication_date>
+      <news:title>Nieuwe douanedrempels in 2027: tot 14.100 dirham aan bagage zonder oorsprongscertificaat</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/nieuwe-douanedrempels-in-2027-tot-14-100-dirham-aan-bagage-zonder-oorsprongscert-1798795951155.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/appartement-kopen-in-marokko-check-deze-twee-kadasternummers-voor-je-tekent</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01T07:37:42.259Z</news:publication_date>
+      <news:title>Appartement kopen in Marokko? Check deze twee kadasternummers voor je tekent</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/appartement-kopen-in-marokko-check-deze-twee-kadasternummers-voor-je-tekent-1798788758791.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/italiaans-instituut-voorziet-nieuwe-diplomatieke-slag-van-marokko-om-sahara-doss</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01T07:08:06.188Z</news:publication_date>
+      <news:title>Italiaans instituut voorziet nieuwe diplomatieke slag van Marokko om Sahara-dossier bij VN te sluiten</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/italiaans-instituut-voorziet-nieuwe-diplomatieke-slag-van-marokko-om-sahara-doss-1798786983048.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/marokko-verdeelt-invoerquota-voor-eu-voedsel-veevoeder-en-olijfolie-op-de-lijst</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01T06:57:56.150Z</news:publication_date>
+      <news:title>Marokko verdeelt invoerquota voor EU-voedsel: veevoeder en olijfolie op de lijst</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/marokko-verdeelt-invoerquota-voor-eu-voedsel-veevoeder-en-olijfolie-op-de-lijst-1798785173440.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/na-38-jaar-in-nederland-toch-uitgezet-naar-marokko-ondanks-gezin</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01T06:37:55.249Z</news:publication_date>
+      <news:title>Na 38 jaar in Nederland toch uitgezet naar Marokko ondanks gezin</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/na-38-jaar-in-nederland-toch-uitgezet-naar-marokko-ondanks-gezin-1798785137582.jpg</image:loc></image:image>
+  </url>
+  <url>
     <loc>https://www.linkrsmarokko.com/nieuws/ashraf-sekkaki-opnieuw-opgepakt-in-marokko-na-korte-vrijlating</loc>
     <news:news>
       <news:publication>
@@ -361,77 +433,5 @@
       <news:title>Nieuwe kentekenplaten in Marokko: wie moet voor 31 december wisselen?</news:title>
     </news:news>
     <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/nieuwe-kentekenplaten-in-marokko-wie-moet-voor-31-december-wisselen-1798630369435.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/euro-naar-dirham-de-wisselkoersen-van-woensdag-30-december</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-30T10:38:17.472Z</news:publication_date>
-      <news:title>Euro naar dirham: de wisselkoersen van woensdag 30 december</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/euro-naar-dirham-de-wisselkoersen-van-woensdag-30-december-1798626794895.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/sami-ouaissa-twijfelt-nog-tussen-nederland-en-marokko</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-30T09:38:10.144Z</news:publication_date>
-      <news:title>Sami Ouaissa twijfelt nog tussen Nederland en Marokko</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/sami-ouaissa-twijfelt-nog-tussen-nederland-en-marokko-1798623187895.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/autobelasting-in-marokko-betaal-je-vignette-op-tijd-of-de-boete-loopt-op-tot-100</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-30T08:37:51.487Z</news:publication_date>
-      <news:title>Autobelasting in Marokko: betaal je vignette op tijd of de boete loopt op tot 100 procent</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/autobelasting-in-marokko-betaal-je-vignette-op-tijd-of-de-boete-loopt-op-tot-100-1798619568337.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/marokko-exporteert-voor-meer-dan-een-miljard-euro-groente-en-fruit-naar-spanje</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-30T07:49:12.898Z</news:publication_date>
-      <news:title>Marokko exporteert voor meer dan een miljard euro groente en fruit naar Spanje</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/marokko-exporteert-voor-meer-dan-een-miljard-euro-groente-en-fruit-naar-spanje-1798614248565.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/onrust-in-straat-van-hormuz-bedreigt-marokkaanse-economie-in-2027</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-30T07:29:12.174Z</news:publication_date>
-      <news:title>Onrust in Straat van Hormuz bedreigt Marokkaanse economie in 2027</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/onrust-in-straat-van-hormuz-bedreigt-marokkaanse-economie-in-2027-1798614217547.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/een-brief-aan-burgemeester-aboutaleb-gaf-de-carriere-van-meryem-een-nieuwe-wendi</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-30T07:09:11.088Z</news:publication_date>
-      <news:title>Eén brief aan burgemeester Aboutaleb gaf de carrière van Meryem een nieuwe wending</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/een-brief-aan-burgemeester-aboutaleb-gaf-de-carriere-van-meryem-een-nieuwe-wendi-1798614176487.jpg</image:loc></image:image>
   </url>
 </urlset>
