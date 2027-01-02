@@ -3,6 +3,18 @@
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9"
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/recordaantal-migranten-uit-algerije-bereikt-balearen-route-die-nu-een-land-heet</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01T20:34:22.252Z</news:publication_date>
+      <news:title>Recordaantal migranten uit Algerije bereikt Balearen: route die nu een land heet</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/recordaantal-migranten-uit-algerije-bereikt-balearen-route-die-nu-een-land-heet-1798835538050.jpg</image:loc></image:image>
+  </url>
+  <url>
     <loc>https://www.linkrsmarokko.com/nieuws/mechels-theehuis-thawmat-na-20-jaar-dicht-burgemeester-somers-sluit-zaak-een-maa</loc>
     <news:news>
       <news:publication>

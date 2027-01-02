@@ -32,6 +32,13 @@
     <priority>0.9</priority>
   </url>
   <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/recordaantal-migranten-uit-algerije-bereikt-balearen-route-die-nu-een-land-heet</loc>
+    <lastmod>2027-01-01T20:34:22.252Z</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/recordaantal-migranten-uit-algerije-bereikt-balearen-route-die-nu-een-land-heet-1798835538050.jpg</image:loc></image:image>
+  </url>
+  <url>
     <loc>https://www.linkrsmarokko.com/nieuws/mechels-theehuis-thawmat-na-20-jaar-dicht-burgemeester-somers-sluit-zaak-een-maa</loc>
     <lastmod>2027-01-01T19:37:45.960Z</lastmod>
     <changefreq>daily</changefreq>
@@ -903,14 +910,14 @@
     <loc>https://www.linkrsmarokko.com/nieuws/frankrijk-keert-kinderbijslag-uit-aan-3738-gezinnen-in-marokko</loc>
     <lastmod>2026-12-25T23:08:36.155Z</lastmod>
     <changefreq>daily</changefreq>
-    <priority>0.8</priority>
+    <priority>0.5</priority>
     <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/frankrijk-keert-kinderbijslag-uit-aan-3738-gezinnen-in-marokko-1798239813484.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://www.linkrsmarokko.com/nieuws/marokko-verhoogt-minimumpensioen-naar-1-700-dirham-vanaf-1-januari-2027</loc>
     <lastmod>2026-12-25T20:38:25.754Z</lastmod>
     <changefreq>daily</changefreq>
-    <priority>0.8</priority>
+    <priority>0.5</priority>
     <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/marokko-verhoogt-minimumpensioen-naar-1-700-dirham-vanaf-1-januari-2027-1798230803158.jpg</image:loc></image:image>
   </url>
   <url>
@@ -24796,6 +24803,13 @@
     <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/new-news-1770126982258.webp</image:loc></image:image>
   </url>
   <url>
+    <loc>https://www.linkrsmarokko.com/blogs/woonverzekering-afsluiten-in-marokko-als-buitenlander-praktische-gids-2026</loc>
+    <lastmod>2027-01-01T20:39:00.088Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/woonverzekering-afsluiten-in-marokko-als-buitenlander-praktische-gids-2026-1785323372975.jpg</image:loc></image:image>
+  </url>
+  <url>
     <loc>https://www.linkrsmarokko.com/blogs/dubbele-nationaliteit-marokko-nederland-regels-voor-mre-in-2026</loc>
     <lastmod>2026-12-08T02:44:53.480Z</lastmod>
     <changefreq>weekly</changefreq>
@@ -24822,13 +24836,6 @@
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
     <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/new-blog-1782379983286.png</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/blogs/woonverzekering-afsluiten-in-marokko-als-buitenlander-praktische-gids-2026</loc>
-    <lastmod>2026-10-12T18:29:36.571Z</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/woonverzekering-afsluiten-in-marokko-als-buitenlander-praktische-gids-2026-1785323372975.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://www.linkrsmarokko.com/blogs/werkvergunning-marokko-als-buitenlander-alles-wat-je-moet-weten</loc>
