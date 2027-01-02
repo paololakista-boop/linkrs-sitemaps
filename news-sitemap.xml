@@ -3,6 +3,42 @@
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9"
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/marokko-verhoogt-luxetaks-op-dure-auto-s-vanaf-1-januari-2027</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-02T07:28:17.582Z</news:publication_date>
+      <news:title>Marokko verhoogt luxetaks op dure auto&apos;s vanaf 1 januari 2027</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/marokko-verhoogt-luxetaks-op-dure-auto-s-vanaf-1-januari-2027-1798873394365.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/brandstofprijzen-in-marokko-dalen-opnieuw-op-1-januari-2027</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-02T07:08:16.559Z</news:publication_date>
+      <news:title>Brandstofprijzen in Marokko dalen opnieuw op 1 januari 2027</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/brandstofprijzen-in-marokko-dalen-opnieuw-op-1-januari-2027-1798873373351.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.linkrsmarokko.com/nieuws/marokko-levert-geen-eigen-burgers-uit-nederland-draagt-nu-strafzaken-over</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Linkrs Marokko</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-02T06:58:32.050Z</news:publication_date>
+      <news:title>Marokko levert geen eigen burgers uit: Nederland draagt nu strafzaken over</news:title>
+    </news:news>
+    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/marokko-levert-geen-eigen-burgers-uit-nederland-draagt-nu-strafzaken-over-1798871604603.jpg</image:loc></image:image>
+  </url>
+  <url>
     <loc>https://www.linkrsmarokko.com/nieuws/recordaantal-migranten-uit-algerije-bereikt-balearen-route-die-nu-een-land-heet</loc>
     <news:news>
       <news:publication>
@@ -421,29 +457,5 @@
       <news:title>Vueling opent directe vlucht Barcelona-Errachidia naar de poort van de woestijn</news:title>
     </news:news>
     <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/vueling-opent-directe-vlucht-barcelona-errachidia-naar-de-poort-van-de-woestijn-1798702384416.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/marokkaanse-scrubhandschoen-maakt-zineb-s-merk-your-saha-groot-nu-in-62-landen</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-31T07:38:07.491Z</news:publication_date>
-      <news:title>Marokkaanse scrubhandschoen maakt Zineb&apos;s merk Your Saha groot: nu in 62 landen</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/marokkaanse-scrubhandschoen-maakt-zineb-s-merk-your-saha-groot-nu-in-62-landen-1798702352803.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.linkrsmarokko.com/nieuws/marokkaanse-kinderen-in-nederland-anderhalf-keer-vaker-op-speciaal-basisonderwij</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Linkrs Marokko</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-31T06:38:03.060Z</news:publication_date>
-      <news:title>Marokkaanse kinderen in Nederland anderhalf keer vaker op speciaal basisonderwijs</news:title>
-    </news:news>
-    <image:image><image:loc>https://foxajoxeumtlouaaeffz.supabase.co/storage/v1/object/public/blog-images/blog-images/marokkaanse-kinderen-in-nederland-anderhalf-keer-vaker-op-speciaal-basisonderwij-1798698745558.jpg</image:loc></image:image>
   </url>
 </urlset>
